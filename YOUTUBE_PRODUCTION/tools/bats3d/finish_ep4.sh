@@ -22,6 +22,8 @@ for s in sb:
     n = 1 if sh.get('hold') else math.ceil(tm[s['file']]['duration'] * sh.get('fps', 8 if sh['full'] else 12)) + 1
     d = f"{R}/{'full' if sh['full'] else 'chars'}/{k}"
     have = len([f for f in os.listdir(d) if f.startswith('char_')]) if os.path.isdir(d) else 0
+    if os.path.exists(d + '/meta.json'):      # the renderer's own frame count (avoids float rounding mismatch)
+        n = json.load(open(d + '/meta.json'))['frames']
     left += max(0, n - have)
 print(left)
 PY
