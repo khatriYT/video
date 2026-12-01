@@ -62,29 +62,26 @@ Avoid: "Bats are going EXTINCT" (false; only some species collapsed) and anythin
 - top right: the big text.
 - Keep the bottom-right corner clear, because the video length badge covers it.
 
-### Prompt A: for an AI image generator (original style, not copying the reference's character)
-```
-YouTube thumbnail, 16:9, stylised 3D animation look (soft Pixar-like rendering, original design).
-Left foreground: close-up of a small brown hibernating bat hanging upside down, big dark glossy
-eyes looking at the viewer with a worried expression, white fuzzy fungus on its nose and ears,
-detailed fur, warm rim light. Right background: an empty farm cornfield at dusk with a magenta-orange
-sunset sky, a crop-duster plane spraying a white mist over the corn, a small red barn far away,
-no bats in the sky. High saturation, strong contrast, shallow depth of field on the bat.
-Leave the top-right third clear for big text. No text, no logos, no watermark.
-```
-Then add the text in an editor: "90%" in white, "GONE" in red, with a 12 px black outline.
+**Style: 2D stickman** (like the reference's flat, simple look). Original design: round-headed white stickman with a red scarf, plus a cartoon bat. Nothing is copied from the reference's character.
 
-### Prompt B: variant "IT HAPPENED" (cave)
-```
-YouTube thumbnail, 16:9, stylised 3D animation look. A young explorer with round glasses and a
-bucket hat, holding a headlamp, looks up in shock inside a blue-teal limestone cave; above them,
-a cluster of hibernating bats with white fuzzy noses hangs from the ceiling, lit by the headlamp
-beam. Volumetric light, dust in the air, high saturation, cinematic. Leave the right third clear
-for text. No text, no logos.
-```
+**Ready-made files** (in `14_Delivery/thumbnails/`, 1280×720 PNG):
+- `thumb_A_90pct_gone.png`: **"90% GONE"** (recommended)
+- `thumb_B_it_happened.png`: **"IT HAPPENED"**
+- `thumb_C_no_bats.png`: **"NO BATS?"**
 
-### Option C: render it ourselves from the episode's 3D scenes (most consistent with the video)
-Composite the HIB_FUNGUS_CU close-up (left) over the FARM_SPRAY plate (right) at 1280×720, then add the text. I can do this when you approve; it takes about 10 minutes and no quota-heavy steps.
+Upload all three to YouTube's Test & Compare.
+
+### Prompt for an AI image generator (if you want to redo it in another tool)
+```
+YouTube thumbnail, 16:9, flat 2D stickman cartoon style, thick black outlines, simple shapes.
+Left: a cute brown cartoon bat face with huge worried eyes and a white fuzzy fungus patch on its
+nose and muzzle, pointed ears, folded purple wings. Next to it a white round-headed stickman with a
+red scarf, a worried face, thin black stick body and limbs. Background: an empty golden farm field at
+sunset, purple-to-orange sky, big pale sun, a small red barn and white silo far away, a few dead
+stalks. High saturation, strong contrast. Leave the top-right area empty for big text.
+No text, no logos, no watermark.
+```
+Then add the text in an editor: "90%" in white and "GONE" in red (#E6301F), with a thick black outline.
 
 ## 6. Description (paste-ready)
 
@@ -139,7 +136,7 @@ bats and farming, bats pollination, tequila bats, agave bats, bracken cave, bats
 - [ ] Upload the 1080p master (`12_Exports/what_if_all_bats_disappeared_REVIEW.mp4`) with the `.srt` subtitles.
 - [ ] Set the altered or synthetic content disclosure if YouTube asks: the narration is a synthetic voice and the visuals are animation, not real footage.
 - [ ] Add an end screen (the last 12 s are the end card) linking the vultures episode and a playlist.
-- [ ] Run Test & Compare with "90% GONE", "IT HAPPENED" and "NO BATS?".
+- [ ] Run Test & Compare with the three thumbnails in `14_Delivery/thumbnails/`.
 - [ ] After 48 h, check CTR and average view duration. If CTR is under 4% with good retention, try alternative title 1.
 
 ## Sources (research for this plan)
