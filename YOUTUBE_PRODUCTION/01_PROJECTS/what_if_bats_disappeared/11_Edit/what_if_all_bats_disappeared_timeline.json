@@ -1,0 +1,1153 @@
+{
+ "fps": 24,
+ "resolution": "1920x1080",
+ "total_duration": 558.542,
+ "narration_offset": 0.12,
+ "scenes": [
+  {
+   "id": 1,
+   "file": "SC001",
+   "section": "Cold open",
+   "start": 0.0,
+   "duration": 10.057,
+   "narration": "February, 2006. A cave west of Albany, New York. A caver's light falls on a cluster of sleeping bats, and something is wrong.",
+   "visual": {
+    "type": "plate",
+    "shot": "HIB_ENTER",
+    "move": "push",
+    "tab": "FEBRUARY 2006 \u00b7 Cave near Albany, New York"
+   },
+   "clip": "../09_Animation/SC001.mp4",
+   "audio": "../10_Audio/narration/SC001.wav"
+  },
+  {
+   "id": 2,
+   "file": "SC002",
+   "section": "Cold open",
+   "start": 10.057,
+   "duration": 8.073,
+   "narration": "Their noses are dusted with white, as if they'd been dipped in powdered sugar. At first, nobody knew what it was.",
+   "visual": {
+    "type": "plate",
+    "shot": "HIB_FUNGUS_CU",
+    "move": "push"
+   },
+   "clip": "../09_Animation/SC002.mp4",
+   "audio": "../10_Audio/narration/SC002.wav"
+  },
+  {
+   "id": 3,
+   "file": "SC003",
+   "section": "Cold open",
+   "start": 18.13,
+   "duration": 5.598,
+   "narration": "Within a few winters, caves that had held thousands of bats were almost silent.",
+   "visual": {
+    "type": "plate",
+    "shot": "HIB_EMPTY",
+    "move": "pull",
+    "tab": "A FEW WINTERS LATER"
+   },
+   "clip": "../09_Animation/SC003.mp4",
+   "audio": "../10_Audio/narration/SC003.wav"
+  },
+  {
+   "id": 4,
+   "file": "SC004",
+   "section": "Cold open",
+   "start": 23.728,
+   "duration": 7.199,
+   "narration": "The white fuzz was a fungus. Since then, it has killed millions of bats across North America.",
+   "visual": {
+    "type": "card",
+    "card": "bignum",
+    "value": "MILLIONS",
+    "label": "bats killed by white-nose syndrome since 2006",
+    "tag": "STRONG",
+    "icons": "bats_fade"
+   },
+   "clip": "../09_Animation/SC004.mp4",
+   "audio": "../10_Audio/narration/SC004.wav"
+  },
+  {
+   "id": 5,
+   "file": "SC005",
+   "section": "Cold open",
+   "start": 30.927,
+   "duration": 10.483,
+   "narration": "Which means we don't have to imagine a world without bats. In parts of America, it has already started. And people paid a price nobody expected.",
+   "visual": {
+    "type": "plate",
+    "shot": "FARM_DUSK_WIDE",
+    "move": "push"
+   },
+   "clip": "../09_Animation/SC005.mp4",
+   "audio": "../10_Audio/narration/SC005.wav"
+  },
+  {
+   "id": 6,
+   "file": "SC006",
+   "section": "Cold open",
+   "start": 41.41,
+   "duration": 4.009,
+   "narration": "So what really happens when the bats disappear?",
+   "visual": {
+    "type": "plate",
+    "shot": "EMERGE_TITLE",
+    "move": "rise",
+    "text": {
+     "style": "title",
+     "main": "WHAT IF ALL BATS",
+     "sub": "DISAPPEARED?"
+    }
+   },
+   "clip": "../09_Animation/SC006.mp4",
+   "audio": "../10_Audio/narration/SC006.wav"
+  },
+  {
+   "id": 7,
+   "file": "SC007",
+   "section": "Cold open",
+   "start": 45.419,
+   "duration": 8.265,
+   "narration": "Welcome to The Disappearance Files, where we find out what the world loses when an animal nobody likes is suddenly gone.",
+   "visual": {
+    "type": "plate",
+    "shot": "EMERGE_PIP_WAVE",
+    "move": "push"
+   },
+   "clip": "../09_Animation/SC007.mp4",
+   "audio": "../10_Audio/narration/SC007.wav"
+  },
+  {
+   "id": 8,
+   "file": "SC008",
+   "section": "The night shift",
+   "start": 53.684,
+   "duration": 2.913,
+   "narration": "First, meet the night shift.",
+   "visual": {
+    "type": "plate",
+    "shot": "EMERGE_SUNSET",
+    "move": "push",
+    "text": {
+     "style": "chapter",
+     "main": "THE NIGHT SHIFT",
+     "sub": "Chapter 1"
+    }
+   },
+   "clip": "../09_Animation/SC008.mp4",
+   "audio": "../10_Audio/narration/SC008.wav"
+  },
+  {
+   "id": 9,
+   "file": "SC009",
+   "section": "The night shift",
+   "start": 56.597,
+   "duration": 8.117,
+   "narration": "There are more than fourteen hundred species of bats. That's roughly one in every five kinds of mammal on Earth.",
+   "visual": {
+    "type": "card",
+    "card": "fraction",
+    "value": "1 in 5",
+    "label": "mammal species is a bat \u00b7 1,400+ species",
+    "tag": "STRONG",
+    "icon": "bat"
+   },
+   "clip": "../09_Animation/SC009.mp4",
+   "audio": "../10_Audio/narration/SC009.wav"
+  },
+  {
+   "id": 10,
+   "file": "SC010",
+   "section": "The night shift",
+   "start": 64.714,
+   "duration": 7.667,
+   "narration": "They're also the only mammals that can truly fly. Look closely at a wing, and you'll see why. It's a hand.",
+   "visual": {
+    "type": "plate",
+    "shot": "STUDIO_WING",
+    "move": "push"
+   },
+   "clip": "../09_Animation/SC010.mp4",
+   "audio": "../10_Audio/narration/SC010.wav"
+  },
+  {
+   "id": 11,
+   "file": "SC011",
+   "section": "The night shift",
+   "start": 72.381,
+   "duration": 7.561,
+   "narration": "Long finger bones, with a thin, living skin stretched between them. A bat flies by moving its fingers.",
+   "visual": {
+    "type": "plate",
+    "shot": "STUDIO_XRAY",
+    "move": "hold",
+    "xray": true
+   },
+   "clip": "../09_Animation/SC011.mp4",
+   "audio": "../10_Audio/narration/SC011.wav"
+  },
+  {
+   "id": 12,
+   "file": "SC012",
+   "section": "The night shift",
+   "start": 79.942,
+   "duration": 6.857,
+   "narration": "Most bats hunt insects in the dark, using echolocation. They call out, and listen for the echo.",
+   "visual": {
+    "type": "plate",
+    "shot": "FARM_SONAR",
+    "move": "pan_r",
+    "fx": [
+     "sonar"
+    ]
+   },
+   "clip": "../09_Animation/SC012.mp4",
+   "audio": "../10_Audio/narration/SC012.wav"
+  },
+  {
+   "id": 13,
+   "file": "SC013",
+   "section": "The night shift",
+   "start": 86.799,
+   "duration": 6.346,
+   "narration": "Others eat fruit, or drink nectar. Out of all those species, only three drink blood.",
+   "visual": {
+    "type": "card",
+    "card": "diets",
+    "tag": "STRONG"
+   },
+   "clip": "../09_Animation/SC013.mp4",
+   "audio": "../10_Audio/narration/SC013.wav"
+  },
+  {
+   "id": 14,
+   "file": "SC014",
+   "section": "The night shift",
+   "start": 93.145,
+   "duration": 8.757,
+   "narration": "To see what we'd lose, follow three jobs that bats do every night: pest control, pollination, and planting forests.",
+   "visual": {
+    "type": "card",
+    "card": "jobs"
+   },
+   "clip": "../09_Animation/SC014.mp4",
+   "audio": "../10_Audio/narration/SC014.wav"
+  },
+  {
+   "id": 15,
+   "file": "SC015",
+   "section": "The white nose",
+   "start": 101.902,
+   "duration": 3.062,
+   "narration": "So what happened in that cave?",
+   "visual": {
+    "type": "plate",
+    "shot": "HIB_CHAPTER",
+    "move": "push",
+    "text": {
+     "style": "chapter",
+     "main": "THE WHITE NOSE",
+     "sub": "Chapter 2"
+    }
+   },
+   "clip": "../09_Animation/SC015.mp4",
+   "audio": "../10_Audio/narration/SC015.wav"
+  },
+  {
+   "id": 16,
+   "file": "SC016",
+   "section": "The white nose",
+   "start": 104.964,
+   "duration": 10.185,
+   "narration": "Bats in the northern United States survive winter by hibernating. They hang in cold caves for months, living on the fat they built up in autumn.",
+   "visual": {
+    "type": "plate",
+    "shot": "HIB_CLUSTER",
+    "move": "pan_l"
+   },
+   "clip": "../09_Animation/SC016.mp4",
+   "audio": "../10_Audio/narration/SC016.wav"
+  },
+  {
+   "id": 17,
+   "file": "SC017",
+   "section": "The white nose",
+   "start": 115.149,
+   "duration": 9.331,
+   "narration": "A hibernating bat's heart can slow from a few hundred beats a minute to about ten, and its body cools to nearly the temperature of the cave.",
+   "visual": {
+    "type": "plate",
+    "shot": "HIB_HEART",
+    "move": "push",
+    "meter": "HEART RATE",
+    "tag": "STRONG"
+   },
+   "clip": "../09_Animation/SC017.mp4",
+   "audio": "../10_Audio/narration/SC017.wav"
+  },
+  {
+   "id": 18,
+   "file": "SC018",
+   "section": "The white nose",
+   "start": 124.48,
+   "duration": 9.459,
+   "narration": "The fungus, called Pseudogymnoascus destructans, loves the cold. It grows on their noses, ears and wings while they sleep.",
+   "visual": {
+    "type": "plate",
+    "shot": "HIB_FUNGUS_CU2",
+    "move": "push",
+    "label": "Pseudogymnoascus destructans"
+   },
+   "clip": "../09_Animation/SC018.mp4",
+   "audio": "../10_Audio/narration/SC018.wav"
+  },
+  {
+   "id": 19,
+   "file": "SC019",
+   "section": "The white nose",
+   "start": 133.939,
+   "duration": 6.131,
+   "narration": "Infected bats keep waking up. Every time they do, they burn fat they can't replace.",
+   "visual": {
+    "type": "plate",
+    "shot": "HIB_WAKE",
+    "move": "hold",
+    "meter": "FAT RESERVES",
+    "tag": "STRONG"
+   },
+   "clip": "../09_Animation/SC019.mp4",
+   "audio": "../10_Audio/narration/SC019.wav"
+  },
+  {
+   "id": 20,
+   "file": "SC020",
+   "section": "The white nose",
+   "start": 140.07,
+   "duration": 3.123,
+   "narration": "By late winter, many have nothing left.",
+   "visual": {
+    "type": "plate",
+    "shot": "HIB_SNOW_EXIT",
+    "move": "push"
+   },
+   "clip": "../09_Animation/SC020.mp4",
+   "audio": "../10_Audio/narration/SC020.wav"
+  },
+  {
+   "id": 21,
+   "file": "SC021",
+   "section": "The white nose",
+   "start": 143.193,
+   "duration": 8.693,
+   "narration": "Little brown bats, northern long-eared bats and tricolored bats fell by more than ninety percent, in under ten years.",
+   "visual": {
+    "type": "card",
+    "card": "decline3",
+    "tag": "STRONG"
+   },
+   "clip": "../09_Animation/SC021.mp4",
+   "audio": "../10_Audio/narration/SC021.wav"
+  },
+  {
+   "id": 22,
+   "file": "SC022",
+   "section": "The white nose",
+   "start": 151.886,
+   "duration": 10.698,
+   "narration": "And the fungus kept spreading, county by county, state by state. It's now been confirmed in more than forty US states, and parts of Canada.",
+   "visual": {
+    "type": "card",
+    "card": "spread",
+    "tag": "STRONG"
+   },
+   "clip": "../09_Animation/SC022.mp4",
+   "audio": "../10_Audio/narration/SC022.wav"
+  },
+  {
+   "id": 23,
+   "file": "SC023",
+   "section": "The experiment nobody wanted",
+   "start": 162.584,
+   "duration": 7.307,
+   "narration": "That slow, steady spread created something scientists almost never get: a natural experiment.",
+   "visual": {
+    "type": "plate",
+    "shot": "FARM_DAY_CHAPTER",
+    "move": "push",
+    "text": {
+     "style": "chapter",
+     "main": "THE EXPERIMENT NOBODY WANTED",
+     "sub": "Chapter 3"
+    }
+   },
+   "clip": "../09_Animation/SC023.mp4",
+   "audio": "../10_Audio/narration/SC023.wav"
+  },
+  {
+   "id": 24,
+   "file": "SC024",
+   "section": "The experiment nobody wanted",
+   "start": 169.891,
+   "duration": 8.479,
+   "narration": "Economist Eyal Frank compared farming counties the fungus had reached with similar counties it hadn't reached yet.",
+   "visual": {
+    "type": "card",
+    "card": "paper",
+    "title": "The economic impacts of ecosystem disruptions: Costs from substituting biological pest control",
+    "who": "E. Frank \u00b7 Science \u00b7 2024",
+    "tag": "STRONG",
+    "split": true
+   },
+   "clip": "../09_Animation/SC024.mp4",
+   "audio": "../10_Audio/narration/SC024.wav"
+  },
+  {
+   "id": 25,
+   "file": "SC025",
+   "section": "The experiment nobody wanted",
+   "start": 178.37,
+   "duration": 5.342,
+   "narration": "Without bats eating their pests, farmers had to fight insects another way.",
+   "visual": {
+    "type": "plate",
+    "shot": "FARM_MOTHS",
+    "move": "push",
+    "fx": [
+     "moths"
+    ]
+   },
+   "clip": "../09_Animation/SC025.mp4",
+   "audio": "../10_Audio/narration/SC025.wav"
+  },
+  {
+   "id": 26,
+   "file": "SC026",
+   "section": "The experiment nobody wanted",
+   "start": 183.712,
+   "duration": 6.11,
+   "narration": "In the counties that lost their bats, insecticide use went up by thirty-one percent.",
+   "visual": {
+    "type": "plate",
+    "shot": "FARM_SPRAY",
+    "move": "pan_r",
+    "text": {
+     "style": "callout",
+     "main": "+31%",
+     "sub": "insecticide use"
+    },
+    "tag": "STRONG"
+   },
+   "clip": "../09_Animation/SC026.mp4",
+   "audio": "../10_Audio/narration/SC026.wav"
+  },
+  {
+   "id": 27,
+   "file": "SC027",
+   "section": "The experiment nobody wanted",
+   "start": 189.822,
+   "duration": 4.106,
+   "narration": "Then he looked at something far more serious: babies.",
+   "visual": {
+    "type": "card",
+    "card": "quiet",
+    "main": "Infant health"
+   },
+   "clip": "../09_Animation/SC027.mp4",
+   "audio": "../10_Audio/narration/SC027.wav"
+  },
+  {
+   "id": 28,
+   "file": "SC028",
+   "section": "The experiment nobody wanted",
+   "start": 193.928,
+   "duration": 7.775,
+   "narration": "In those same counties, infant deaths from internal causes, like illness, rose by about eight percent.",
+   "visual": {
+    "type": "card",
+    "card": "compare",
+    "left": [
+     "Before the fungus",
+     100
+    ],
+    "right": [
+     "After bats declined",
+     107.9
+    ],
+    "unit": "infant deaths (index)",
+    "tag": "STRONG"
+   },
+   "clip": "../09_Animation/SC028.mp4",
+   "audio": "../10_Audio/narration/SC028.wav"
+  },
+  {
+   "id": 29,
+   "file": "SC029",
+   "section": "The experiment nobody wanted",
+   "start": 201.703,
+   "duration": 11.167,
+   "narration": "His estimate: about thirteen hundred extra infant deaths, in two hundred and forty-five counties, between 2006 and 2017.",
+   "visual": {
+    "type": "card",
+    "card": "bignum",
+    "value": "\u22481,334",
+    "label": "additional infant deaths \u00b7 245 counties \u00b7 2006\u20132017",
+    "tag": "ESTIMATE",
+    "icons": "none"
+   },
+   "clip": "../09_Animation/SC029.mp4",
+   "audio": "../10_Audio/narration/SC029.wav"
+  },
+  {
+   "id": 30,
+   "file": "SC030",
+   "section": "The experiment nobody wanted",
+   "start": 212.87,
+   "duration": 11.637,
+   "narration": "It's one study, and it's a statistical estimate, not a list of names. But it was published in the journal Science, and the pattern follows the fungus, county by county.",
+   "visual": {
+    "type": "card",
+    "card": "paper",
+    "title": "Natural experiment: the fungus arrived in different counties in different years",
+    "who": "Infant deaths rose after bats declined, not before",
+    "tag": "ESTIMATE"
+   },
+   "clip": "../09_Animation/SC030.mp4",
+   "audio": "../10_Audio/narration/SC030.wav"
+  },
+  {
+   "id": 31,
+   "file": "SC031",
+   "section": "The experiment nobody wanted",
+   "start": 224.507,
+   "duration": 8.073,
+   "narration": "Farmers paid too. Lost crops and extra pesticide added up to an estimated twenty-seven billion dollars.",
+   "visual": {
+    "type": "plate",
+    "shot": "FARM_DAY_CORN",
+    "move": "pull",
+    "text": {
+     "style": "callout",
+     "main": "\u2248$26.9 billion",
+     "sub": "farm losses \u00b7 2006\u20132017"
+    },
+    "tag": "ESTIMATE"
+   },
+   "clip": "../09_Animation/SC031.mp4",
+   "audio": "../10_Audio/narration/SC031.wav"
+  },
+  {
+   "id": 32,
+   "file": "SC032",
+   "section": "The bug hunters",
+   "start": 232.58,
+   "duration": 4.001,
+   "narration": "So how much work were those bats really doing?",
+   "visual": {
+    "type": "plate",
+    "shot": "EMERGE_CHAPTER",
+    "move": "push",
+    "text": {
+     "style": "chapter",
+     "main": "THE BUG HUNTERS",
+     "sub": "Chapter 4"
+    }
+   },
+   "clip": "../09_Animation/SC032.mp4",
+   "audio": "../10_Audio/narration/SC032.wav"
+  },
+  {
+   "id": 33,
+   "file": "SC033",
+   "section": "The bug hunters",
+   "start": 236.581,
+   "duration": 12.467,
+   "narration": "Come to Texas, just before sunset. Bracken Cave holds somewhere between fifteen and twenty million Mexican free-tailed bats. It's the biggest bat colony known on Earth.",
+   "visual": {
+    "type": "plate",
+    "shot": "EMERGE_WIDE",
+    "move": "pull",
+    "tab": "BRACKEN CAVE \u00b7 Texas",
+    "swarm": "emerge"
+   },
+   "clip": "../09_Animation/SC033.mp4",
+   "audio": "../10_Audio/narration/SC033.wav"
+  },
+  {
+   "id": 34,
+   "file": "SC034",
+   "section": "The bug hunters",
+   "start": 249.048,
+   "duration": 5.939,
+   "narration": "On summer evenings, they pour out in a living river that can take hours to drain.",
+   "visual": {
+    "type": "plate",
+    "shot": "EMERGE_PIP",
+    "move": "push",
+    "swarm": "column"
+   },
+   "clip": "../09_Animation/SC034.mp4",
+   "audio": "../10_Audio/narration/SC034.wav"
+  },
+  {
+   "id": 35,
+   "file": "SC035",
+   "section": "The bug hunters",
+   "start": 254.987,
+   "duration": 7.774,
+   "narration": "And they're hungry. A nursing mother can eat insects weighing more than half her own body weight, in a single night.",
+   "visual": {
+    "type": "plate",
+    "shot": "EMERGE_HUNGRY",
+    "move": "push",
+    "swarm": "column",
+    "text": {
+     "style": "callout",
+     "main": "39\u201373%",
+     "sub": "of body weight in insects per night \u00b7 nursing mothers"
+    },
+    "tag": "STRONG"
+   },
+   "clip": "../09_Animation/SC035.mp4",
+   "audio": "../10_Audio/narration/SC035.wav"
+  },
+  {
+   "id": 36,
+   "file": "SC036",
+   "section": "The bug hunters",
+   "start": 262.761,
+   "duration": 11.102,
+   "narration": "They climb hundreds of metres into the sky to hunt moths migrating on the wind. Many of those moths are corn earworms, one of America's worst crop pests.",
+   "visual": {
+    "type": "plate",
+    "shot": "SKY_HUNT",
+    "move": "rise",
+    "swarm": "high",
+    "fx": [
+     "moths"
+    ]
+   },
+   "clip": "../09_Animation/SC036.mp4",
+   "audio": "../10_Audio/narration/SC036.wav"
+  },
+  {
+   "id": 37,
+   "file": "SC037",
+   "section": "The bug hunters",
+   "start": 273.863,
+   "duration": 9.907,
+   "narration": "In eight Texas counties, scientists valued the bats' pest control for cotton farmers at about seven hundred and forty thousand dollars a year.",
+   "visual": {
+    "type": "plate",
+    "shot": "COTTON_DUSK",
+    "move": "pan_l",
+    "text": {
+     "style": "callout",
+     "main": "\u2248$741,000 / year",
+     "sub": "cotton \u00b7 8 Texas counties"
+    },
+    "tag": "ESTIMATE"
+   },
+   "clip": "../09_Animation/SC037.mp4",
+   "audio": "../10_Audio/narration/SC037.wav"
+  },
+  {
+   "id": 38,
+   "file": "SC038",
+   "section": "The bug hunters",
+   "start": 283.77,
+   "duration": 8.414,
+   "narration": "In Illinois, researchers tried something simple. At night, they covered patches of corn with nets, so bats couldn't get in.",
+   "visual": {
+    "type": "plate",
+    "shot": "CORN_NET",
+    "move": "push"
+   },
+   "clip": "../09_Animation/SC038.mp4",
+   "audio": "../10_Audio/narration/SC038.wav"
+  },
+  {
+   "id": 39,
+   "file": "SC039",
+   "section": "The bug hunters",
+   "start": 292.184,
+   "duration": 7.797,
+   "narration": "Under the nets, there were nearly sixty percent more earworms, and fifty-six percent more damaged kernels.",
+   "visual": {
+    "type": "card",
+    "card": "corn_compare",
+    "tag": "STRONG"
+   },
+   "clip": "../09_Animation/SC039.mp4",
+   "audio": "../10_Audio/narration/SC039.wav"
+  },
+  {
+   "id": 40,
+   "file": "SC040",
+   "section": "The bug hunters",
+   "start": 299.981,
+   "duration": 10.847,
+   "narration": "Across North America, one estimate puts bats' pest control at more than three point seven billion dollars a year, and possibly over twenty billion.",
+   "visual": {
+    "type": "card",
+    "card": "range",
+    "lo": 3.7,
+    "mid": 22.9,
+    "hi": 53,
+    "unit": "billion $ / year",
+    "label": "Value of bats to North American farms",
+    "tag": "ESTIMATE"
+   },
+   "clip": "../09_Animation/SC040.mp4",
+   "audio": "../10_Audio/narration/SC040.wav"
+  },
+  {
+   "id": 41,
+   "file": "SC041",
+   "section": "The bug hunters",
+   "start": 310.828,
+   "duration": 5.705,
+   "narration": "For corn alone, worldwide, it may be worth more than a billion dollars a year.",
+   "visual": {
+    "type": "plate",
+    "shot": "CORN_NIGHT_BATS",
+    "move": "pan_r",
+    "text": {
+     "style": "callout",
+     "main": "> $1 billion / year",
+     "sub": "corn, worldwide"
+    },
+    "tag": "ESTIMATE"
+   },
+   "clip": "../09_Animation/SC041.mp4",
+   "audio": "../10_Audio/narration/SC041.wav"
+  },
+  {
+   "id": 42,
+   "file": "SC042",
+   "section": "The bug hunters",
+   "start": 316.533,
+   "duration": 9.418,
+   "narration": "And mosquitoes? Bats do eat them. But for most bats, mosquitoes are a side dish. The main course is moths and beetles.",
+   "visual": {
+    "type": "card",
+    "card": "menu",
+    "tag": "DEBATED"
+   },
+   "clip": "../09_Animation/SC042.mp4",
+   "audio": "../10_Audio/narration/SC042.wav"
+  },
+  {
+   "id": 43,
+   "file": "SC043",
+   "section": "The night gardeners",
+   "start": 325.951,
+   "duration": 3.979,
+   "narration": "Pest control is only one of their jobs.",
+   "visual": {
+    "type": "plate",
+    "shot": "AGAVE_CHAPTER",
+    "move": "push",
+    "text": {
+     "style": "chapter",
+     "main": "THE NIGHT GARDENERS",
+     "sub": "Chapter 5"
+    }
+   },
+   "clip": "../09_Animation/SC043.mp4",
+   "audio": "../10_Audio/narration/SC043.wav"
+  },
+  {
+   "id": 44,
+   "file": "SC044",
+   "section": "The night gardeners",
+   "start": 329.93,
+   "duration": 5.769,
+   "narration": "More than five hundred kinds of plants rely on bats to pollinate their flowers.",
+   "visual": {
+    "type": "plate",
+    "shot": "AGAVE_WIDE",
+    "move": "pull",
+    "text": {
+     "style": "callout",
+     "main": "500+",
+     "sub": "plant species pollinated by bats"
+    },
+    "tag": "STRONG"
+   },
+   "clip": "../09_Animation/SC044.mp4",
+   "audio": "../10_Audio/narration/SC044.wav"
+  },
+  {
+   "id": 45,
+   "file": "SC045",
+   "section": "The night gardeners",
+   "start": 335.699,
+   "duration": 10.078,
+   "narration": "In the deserts of Mexico, the lesser long-nosed bat pushes its face into agave flowers to drink nectar, and comes out dusted with pollen.",
+   "visual": {
+    "type": "plate",
+    "shot": "AGAVE_BAT_CU",
+    "move": "agave_bat"
+   },
+   "clip": "../09_Animation/SC045.mp4",
+   "audio": "../10_Audio/narration/SC045.wav"
+  },
+  {
+   "id": 46,
+   "file": "SC046",
+   "section": "The night gardeners",
+   "start": 345.777,
+   "duration": 9.438,
+   "narration": "Agave is the plant tequila comes from. Tequila farms grow agave from clones, so they don't actually need bats to make tequila.",
+   "visual": {
+    "type": "plate",
+    "shot": "AGAVE_FARM",
+    "move": "pan_r"
+   },
+   "clip": "../09_Animation/SC046.mp4",
+   "audio": "../10_Audio/narration/SC046.wav"
+  },
+  {
+   "id": 47,
+   "file": "SC047",
+   "section": "The night gardeners",
+   "start": 355.215,
+   "duration": 14.473,
+   "narration": "But clones have almost no genetic variety. Bat pollination keeps wild agave diverse, and better able to survive new diseases. Some growers now let part of their crop flower, just for the bats.",
+   "visual": {
+    "type": "plate",
+    "shot": "AGAVE_BLUE_HOUR",
+    "move": "pull",
+    "tag": "STRONG"
+   },
+   "clip": "../09_Animation/SC047.mp4",
+   "audio": "../10_Audio/narration/SC047.wav"
+  },
+  {
+   "id": 48,
+   "file": "SC048",
+   "section": "The night gardeners",
+   "start": 369.688,
+   "duration": 19.55,
+   "narration": "The lesser long-nosed bat is also a comeback story. In 1988, fewer than a thousand were known, at just fourteen roosts. Thirty years later there were about two hundred thousand, and it became the first bat ever taken off the US endangered list because it had recovered.",
+   "visual": {
+    "type": "plate",
+    "shot": "AGAVE_RECOVERY",
+    "move": "pull",
+    "swarm": "agave",
+    "text": {
+     "style": "callout",
+     "main": "<1,000 \u2192 \u2248200,000",
+     "sub": "lesser long-nosed bats \u00b7 1988 \u2192 2018"
+    },
+    "tag": "STRONG"
+   },
+   "clip": "../09_Animation/SC048.mp4",
+   "audio": "../10_Audio/narration/SC048.wav"
+  },
+  {
+   "id": 49,
+   "file": "SC049",
+   "section": "The night gardeners",
+   "start": 389.238,
+   "duration": 11.614,
+   "narration": "In Southeast Asia, durian, the famously smelly king of fruits, is pollinated mainly by cave nectar bats. Farms farther from bat caves get less fruit.",
+   "visual": {
+    "type": "plate",
+    "shot": "DURIAN_NIGHT",
+    "move": "push",
+    "tag": "STRONG"
+   },
+   "clip": "../09_Animation/SC049.mp4",
+   "audio": "../10_Audio/narration/SC049.wav"
+  },
+  {
+   "id": 50,
+   "file": "SC050",
+   "section": "The night gardeners",
+   "start": 400.852,
+   "duration": 8.755,
+   "narration": "And fruit bats plant forests. They eat fruit in one place, and drop the seeds somewhere else, often in open, cleared land.",
+   "visual": {
+    "type": "plate",
+    "shot": "TROPIC_FIG",
+    "move": "pan_l"
+   },
+   "clip": "../09_Animation/SC050.mp4",
+   "audio": "../10_Audio/narration/SC050.wav"
+  },
+  {
+   "id": 51,
+   "file": "SC051",
+   "section": "The night gardeners",
+   "start": 409.607,
+   "duration": 7.07,
+   "narration": "Many of those seeds are pioneer plants: the first trees that turn a bare clearing back into forest.",
+   "visual": {
+    "type": "plate",
+    "shot": "CLEARING_GROW",
+    "move": "push",
+    "grow": true
+   },
+   "clip": "../09_Animation/SC051.mp4",
+   "audio": "../10_Audio/narration/SC051.wav"
+  },
+  {
+   "id": 52,
+   "file": "SC052",
+   "section": "Aren't bats dangerous?",
+   "start": 416.677,
+   "duration": 7.073,
+   "narration": "Of course, bats have a scary reputation. Some carry viruses that can make people sick.",
+   "visual": {
+    "type": "plate",
+    "shot": "MOON_CHAPTER",
+    "move": "push",
+    "text": {
+     "style": "chapter",
+     "main": "AREN'T BATS DANGEROUS?",
+     "sub": "Chapter 6"
+    }
+   },
+   "clip": "../09_Animation/SC052.mp4",
+   "audio": "../10_Audio/narration/SC052.wav"
+  },
+  {
+   "id": 53,
+   "file": "SC053",
+   "section": "Aren't bats dangerous?",
+   "start": 423.75,
+   "duration": 4.083,
+   "narration": "So why not just get rid of them? People have tried.",
+   "visual": {
+    "type": "plate",
+    "shot": "MOON_SILHOUETTE",
+    "move": "hold"
+   },
+   "clip": "../09_Animation/SC053.mp4",
+   "audio": "../10_Audio/narration/SC053.wav"
+  },
+  {
+   "id": 54,
+   "file": "SC054",
+   "section": "Aren't bats dangerous?",
+   "start": 427.833,
+   "duration": 16.629,
+   "narration": "In Peru, vampire bats spread rabies to livestock, and colonies have been culled for years. A study of twenty colonies found culling didn't reduce rabies exposure. Where bats were culled now and then, exposure actually went up.",
+   "visual": {
+    "type": "card",
+    "card": "paper",
+    "title": "Culling did not reduce rabies exposure in vampire bats",
+    "who": "Streicker et al. \u00b7 Proc. R. Soc. B \u00b7 2012 \u00b7 20 colonies, Peru",
+    "tag": "STRONG"
+   },
+   "clip": "../09_Animation/SC054.mp4",
+   "audio": "../10_Audio/narration/SC054.wav"
+  },
+  {
+   "id": 55,
+   "file": "SC055",
+   "section": "Aren't bats dangerous?",
+   "start": 444.462,
+   "duration": 12.595,
+   "narration": "In Uganda, after miners caught Marburg virus in a gold mine, the bats there were wiped out. Years later, bats moved back in, and more of them carried the virus than before.",
+   "visual": {
+    "type": "plate",
+    "shot": "MINE_RETURN",
+    "move": "push",
+    "tag": "STRONG"
+   },
+   "clip": "../09_Animation/SC055.mp4",
+   "audio": "../10_Audio/narration/SC055.wav"
+  },
+  {
+   "id": 56,
+   "file": "SC056",
+   "section": "Aren't bats dangerous?",
+   "start": 457.057,
+   "duration": 12.789,
+   "narration": "Scientists suspect culling leaves behind more young bats that have never met the virus, so it can spread faster. For people, the safest bat is usually one that's left alone.",
+   "visual": {
+    "type": "card",
+    "card": "cull_cycle",
+    "tag": "HYPOTHESIS"
+   },
+   "clip": "../09_Animation/SC056.mp4",
+   "audio": "../10_Audio/narration/SC056.wav"
+  },
+  {
+   "id": 57,
+   "file": "SC057",
+   "section": "A world without bats",
+   "start": 469.846,
+   "duration": 3.382,
+   "narration": "So, what if all bats disappeared?",
+   "visual": {
+    "type": "plate",
+    "shot": "FARM_DUSK_EMPTY",
+    "move": "push",
+    "text": {
+     "style": "chapter",
+     "main": "A WORLD WITHOUT BATS",
+     "sub": "Chapter 7"
+    }
+   },
+   "clip": "../09_Animation/SC057.mp4",
+   "audio": "../10_Audio/narration/SC057.wav"
+  },
+  {
+   "id": 58,
+   "file": "SC058",
+   "section": "A world without bats",
+   "start": 473.228,
+   "duration": 6.003,
+   "narration": "Night skies would fill with crop pests, and farmers would fight them with more chemicals.",
+   "visual": {
+    "type": "plate",
+    "shot": "FARM_SPRAY2",
+    "move": "pan_l",
+    "fx": [
+     "moths"
+    ]
+   },
+   "clip": "../09_Animation/SC058.mp4",
+   "audio": "../10_Audio/narration/SC058.wav"
+  },
+  {
+   "id": 59,
+   "file": "SC059",
+   "section": "A world without bats",
+   "start": 479.231,
+   "duration": 5.619,
+   "narration": "Wild agave and durian flowers would wait for pollinators that never come.",
+   "visual": {
+    "type": "plate",
+    "shot": "AGAVE_NIGHT_EMPTY",
+    "move": "push"
+   },
+   "clip": "../09_Animation/SC059.mp4",
+   "audio": "../10_Audio/narration/SC059.wav"
+  },
+  {
+   "id": 60,
+   "file": "SC060",
+   "section": "A world without bats",
+   "start": 484.85,
+   "duration": 4.915,
+   "narration": "Cleared land in the tropics would take longer to grow back into forest.",
+   "visual": {
+    "type": "plate",
+    "shot": "CLEARING_BARE",
+    "move": "pull"
+   },
+   "clip": "../09_Animation/SC060.mp4",
+   "audio": "../10_Audio/narration/SC060.wav"
+  },
+  {
+   "id": 61,
+   "file": "SC061",
+   "section": "A world without bats",
+   "start": 489.765,
+   "duration": 6.771,
+   "narration": "And as those American counties showed, some of that cost lands on people, even on babies.",
+   "visual": {
+    "type": "plate",
+    "shot": "FARM_HOUSE_NIGHT",
+    "move": "push"
+   },
+   "clip": "../09_Animation/SC061.mp4",
+   "audio": "../10_Audio/narration/SC061.wav"
+  },
+  {
+   "id": 62,
+   "file": "SC062",
+   "section": "A world without bats",
+   "start": 496.536,
+   "duration": 15.646,
+   "narration": "But there is some good news. In parts of New York, some little brown bat colonies stopped crashing. They seem to be resisting the fungus. Recovery will be slow, though. A little brown bat usually raises just one pup a year.",
+   "visual": {
+    "type": "plate",
+    "shot": "HIB_HOPE",
+    "move": "push",
+    "tag": "DEBATED"
+   },
+   "clip": "../09_Animation/SC062.mp4",
+   "audio": "../10_Audio/narration/SC062.wav"
+  },
+  {
+   "id": 63,
+   "file": "SC063",
+   "section": "A world without bats",
+   "start": 512.182,
+   "duration": 16.777,
+   "narration": "Wind farms also kill bats: estimates for the United States run from hundreds of thousands to more than a million a year. But just pausing the turbines on low-wind nights, when bats fly most, can cut those deaths by about sixty percent.",
+   "visual": {
+    "type": "plate",
+    "shot": "WIND_RIDGE",
+    "move": "pan_r",
+    "text": {
+     "style": "callout",
+     "main": "\u2248 \u221260%",
+     "sub": "bat deaths with curtailment"
+    },
+    "tag": "ESTIMATE"
+   },
+   "clip": "../09_Animation/SC063.mp4",
+   "audio": "../10_Audio/narration/SC063.wav"
+  },
+  {
+   "id": 64,
+   "file": "SC064",
+   "section": "A world without bats",
+   "start": 528.959,
+   "duration": 6.707,
+   "narration": "Bat-friendly farms, protected caves and dark skies give the survivors room to come back.",
+   "visual": {
+    "type": "plate",
+    "shot": "FARM_BATHOUSE",
+    "move": "push"
+   },
+   "clip": "../09_Animation/SC064.mp4",
+   "audio": "../10_Audio/narration/SC064.wav"
+  },
+  {
+   "id": 65,
+   "file": "SC065",
+   "section": "A world without bats",
+   "start": 535.666,
+   "duration": 7.667,
+   "narration": "Bats aren't spooky. They're the night shift that keeps our fields, our forests and our families safer while we sleep.",
+   "visual": {
+    "type": "plate",
+    "shot": "EMERGE_MOON_PIP",
+    "move": "rise",
+    "swarm": "moon"
+   },
+   "clip": "../09_Animation/SC065.mp4",
+   "audio": "../10_Audio/narration/SC065.wav"
+  },
+  {
+   "id": 66,
+   "file": "SC066",
+   "section": "A world without bats",
+   "start": 543.333,
+   "duration": 15.209,
+   "narration": "Thanks for watching The Disappearance Files.",
+   "visual": {
+    "type": "plate",
+    "shot": "EMERGE_END",
+    "move": "pull",
+    "text": {
+     "style": "end",
+     "main": "THE DISAPPEARANCE FILES",
+     "sub": "Episode 4 \u00b7 Bats",
+     "y": 610
+    }
+   },
+   "clip": "../09_Animation/SC066.mp4",
+   "audio": "../10_Audio/narration/SC066.wav"
+  }
+ ]
+}
