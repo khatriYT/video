@@ -162,7 +162,8 @@ def s14(sc):
         cv.paint([("ellipse", 1440, 640, 12 * (1 - ph), 10 * (1 - ph))], "#A8643A", None, outline=2, flat=True)
     s2 = mk("S14", sh[1], lambda: envs.blurred(envs.plate_cafe(power=False), (500, 380, 1300, 830), 16),
             "cafe_dark_soft3", a2, CAFE_DARK, Cam((1.0, 960, 540), (1.08, 1100, 560)))
-    return [s1, s2]
+    from sc_ch1 import choice_hold
+    return [s1, s2, choice_hold("S14", sh[2], a, b, ill_radiator, ill_torch)]
 
 
 # ==================================================================== S15: fact, radiator water

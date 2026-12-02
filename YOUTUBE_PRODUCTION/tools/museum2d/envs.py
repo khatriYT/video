@@ -847,3 +847,233 @@ def plate_gallery_night(upper=False):
                  "#CFE8FF", None, outline=0, flat=True, alpha=0.5)
         cv.flat([("rrect", cx - 170, 380, cx + 170, 640, 4)], "#9FD0FF", alpha=0.08)
     return _done(cv, NIGHT_LIGHT, bloom=None)
+
+
+# ================================================================ glass-dome roof at dawn (S53-S59), from the approved style frame
+ROOF_LIGHT = ("#A4A8BE", [(1500, 560, 800, "#FFC8A0", 0.3)])
+ROOF_FIRE = ("#A4A8BE", [(330, 820, 620, "#FF9A40", 1.0), (1500, 560, 800, "#FFC8A0", 0.3)])
+L_ROOF = Light(key_dir=(0.6, -0.5), key_col="#FFC49A", shadow_col="#2A2E58", rim_dir=(0.8, -0.4), rim_col="#FFB0A0",
+               rim_k=0.8)
+
+
+def roof_back():
+    cv = Canvas(seed=56)
+    r = random.Random(56)
+    cv.vgrad([(0, "#3E4660"), (0.35, "#7A7C92"), (0.5, "#C89A9A"), (0.56, "#F0B48A"), (0.62, "#8A7C8C")], 0, 700)
+    cv.soft([("ellipse", 1500, 600, 300, 60)], "#FFD9A0", blur=60, alpha=0.6, add=True)
+    # distant city, 3 layers of haze
+    for li, (base, col, hz) in enumerate(((520, "#6A6478", 0.5), (575, "#4E4A5E", 0.3), (630, "#36344A", 0.1))):
+        x = -40
+        while x < 1960:
+            bw = r.randint(60, 160)
+            bh = r.randint(40, 170) * (1 + li * 0.3)
+            cv.flat([("rrect", x, base - bh, x + bw, 720, 3)], col)
+            if li == 2:
+                for wy in range(int(base - bh + 14), 700, 26):
+                    for wx in range(x + 10, x + bw - 10, 22):
+                        if r.random() < 0.15:
+                            cv.flat([("rrect", wx, wy, wx + 8, wy + 12, 1)], "#FFC87A", alpha=0.7)
+            x += bw + r.randint(4, 30)
+        cv.haze("#9A8AA0", hz * 0.4, 0, 700)
+    L = Light(key_dir=(0.6, -0.5), key_col="#FFC49A", shadow_col="#2A2E58", rim_dir=(0.8, -0.4), rim_col="#FFB0A0",
+              rim_k=0.8)
+    # glass dome on a drum (right)
+    dx, dy, dr = 1430, 560, 360
+    cv.paint([("rrect", dx - dr - 30, dy, dx + dr + 30, 720, 6)], "#C8BEB0", L, outline=4, tex=0.06)
+    for i in range(-5, 6):
+        cv.flat([("rrect", dx + i * 64 - 10, dy + 20, dx + i * 64 + 10, 710, 4)], "#A8A090")
+    cv.paint([("ellipse", dx, dy, dr, dr * 0.92), ("rrect", dx - dr - 10, dy, dx + dr + 10, dy + 400, 0, "sub")],
+             "#6E8AA8", L, outline=5, alpha=0.95)
+    cv.soft([("ellipse", dx - 120, dy - 200, 130, 80)], "#FFE2C8", blur=30, alpha=0.4, add=True)
+    for a in range(-80, 81, 16):
+        rad = math.radians(a)
+        pts = [(dx + math.sin(rad) * dr * math.sin(math.radians(t)), dy - dr * 0.92 * math.cos(math.radians(t)) * 1)
+               for t in range(0, 91, 5)]
+        pts = [(dx + math.sin(rad) * dr * math.sin(math.radians(t)), dy - dr * 0.92 * math.cos(math.radians(t)))
+               for t in range(0, 91, 5)]
+        cv.flat([("line", pts, 4)], "#2A3040")
+    for t in (20, 40, 60, 75):
+        yy = dy - dr * 0.92 * math.cos(math.radians(t))
+        hw = dr * math.sin(math.radians(t))
+        cv.flat([("line", [(dx - hw + 4, yy), (dx + hw - 4, yy)], 4)], "#2A3040")
+    cv.paint([("ellipse", dx, dy - dr * 0.92, 30, 18)], "#3A3E50", L, outline=4)
+    # roof deck + parapet
+    cv.paint([("rrect", -20, 700, 1940, 760, 0)], "#B8AEA6", L, outline=4, tex=0.08)
+    for x in range(0, 1920, 64):
+        cv.flat([("rrect", x + 6, 712, x + 34, 750, 4)], "#9A908A")
+    cv.paint([("poly", [(-20, 760), (1940, 760), (1940, 1100), (-20, 1100)])], "#6E6A72", L, outline=3, tex=0.1)
+    for i in range(-12, 26):
+        cv.flat([("line", [(960 + i * 60, 760), (960 + i * 200, 1080)], 2)], "#5E5A64")
+    return cv
+
+
+def plate_roof(fire=False):
+    return _done(roof_back(), ROOF_FIRE if fire else ROOF_LIGHT, bloom=(0.85, 30, 0.3))
+
+
+# ================================================================ Aztec gallery (S39-S41)
+AZTEC_LIGHT = ("#4E5480", [(960, 520, 520, "#FFD08A", 0.7)])
+
+
+def plate_aztec():
+    cv = Canvas(seed=25)
+    r = random.Random(25)
+    L = L_room(key=(0.3, -0.9), key_col="#FFE0A8", rim_col="#5A8AD0")
+    cv.vgrad([(0, "#3A2A2E"), (1, "#2E2226")])
+    for y in range(40, 700, 110):   # stepped-fret frieze bands in terracotta / turquoise
+        cv.flat([("rrect", 0, y, 1920, y + 18, 0)], "#7A3A2A")
+        for x in range(0, 1920, 120):
+            cv.flat([("line", [(x, y + 18), (x, y + 60), (x + 60, y + 60), (x + 60, y + 36), (x + 30, y + 36)], 8)],
+                    "#2A8A8A" if (x // 120) % 2 else "#B8643A")
+    cv.paint([("ellipse", 300, 360, 200, 200)], "#8E8476", L, outline=6, tex=0.12)   # sun-stone style disc
+    for rr in (160, 110, 60):
+        cv.flat([("ellipse", 300, 360, rr, rr), ("ellipse", 300, 360, rr - 10, rr - 10, "sub")], "#5E5850")
+    for i in range(16):
+        a = i / 16 * 2 * math.pi
+        cv.flat([("poly", [(300 + math.cos(a) * 170, 360 + math.sin(a) * 170), (300 + math.cos(a + 0.12) * 196,
+                                                                              360 + math.sin(a + 0.12) * 196),
+                           (300 + math.cos(a - 0.12) * 196, 360 + math.sin(a - 0.12) * 196)])], "#5E5850")
+    floor_tiles(cv, 760, col="#3A2E30", line="#30262A")
+    # plinth + glass case for the blade (centre) and a wall label
+    cv.paint([("rrect", 780, 640, 1140, 900, 8)], "#2A2228", L, outline=5)
+    cv.paint([("rrect", 790, 380, 1130, 640, 4), ("rrect", 796, 386, 1124, 634, 4, "sub")], "#CFE8FF", None,
+             outline=0, flat=True, alpha=0.55)
+    cv.flat([("rrect", 790, 380, 1130, 640, 4)], "#9FD0FF", alpha=0.08)
+    cv.paint([("rrect", 1300, 420, 1560, 560, 6)], "#E8E0CC", L, outline=4)
+    for i in range(4):
+        cv.flat([("rrect", 1326, 450 + i * 26, 1326 + r.randint(120, 200), 460 + i * 26, 3)], "#6A5E50")
+    return _done(cv, AZTEC_LIGHT, bloom=None)
+
+
+def obsidian_blade(cv, L, x, y, s=1.0, glint=0.0):
+    """Leaf-shaped obsidian blade on a small stand, point to the right."""
+    cv.paint([("rrect", x - 70 * s, y + 10 * s, x + 70 * s, y + 30 * s, 6 * s)], "#5A4A3A", L, outline=4 * s)
+    cv.paint([("poly", [(x - 110 * s, y), (x - 40 * s, y - 34 * s), (x + 90 * s, y - 20 * s), (x + 150 * s, y - 6 * s),
+                        (x + 90 * s, y + 6 * s), (x - 40 * s, y + 10 * s)])], "#14121C", L, outline=4 * s)
+    cv.paint([("rrect", x - 170 * s, y - 14 * s, x - 100 * s, y + 8 * s, 6 * s)], "#7A5A3A", L, outline=4 * s)
+    cv.flat([("line", [(x - 30 * s, y - 24 * s), (x + 120 * s, y - 10 * s)], 3 * s)], "#6A7AA8", alpha=0.7)
+    if glint > 0:
+        gx = x - 40 * s + 170 * s * glint
+        cv.soft([("ellipse", gx, y - 16 * s, 30 * s, 8 * s)], "#FFFFFF", blur=6 * s, alpha=0.9, add=True)
+
+
+# ================================================================ staff kitchen (S47)
+KITCHEN_LIGHT = ("#6A7090", [(960, 300, 800, "#FFE8C0", 0.45)])
+
+
+def plate_kitchen():
+    cv = Canvas(seed=26)
+    L = L_room(key=(-0.5, -0.8), key_col="#FFE8C8", rim_col="#8AA8E0")
+    cv.vgrad([(0, "#5A6A6E"), (1, "#4A585C")])
+    for x in range(0, 1920, 100):
+        for y in range(300, 700, 100):
+            cv.paint([("rrect", x + 3, y + 3, x + 97, y + 97, 4)], "#D8E2DC", L, outline=2, tex=0.03, rim=0)
+    cv.paint([("rrect", 120, 60, 1100, 300, 8)], "#7A8E8A", L, outline=5, tex=0.06)   # wall cupboards
+    for x in (120, 450, 780):
+        cv.paint([("rrect", x + 10, 70, x + 320, 290, 6)], "#8AA09C", L, outline=4)
+        cv.paint([("rrect", x + 290, 160, x + 302, 210, 4)], "#C0C6D0", L, outline=2)
+    cv.paint([("rrect", 0, 680, 1920, 720, 4)], "#B8AEA0", L, outline=5)   # worktop
+    cv.paint([("rrect", 0, 720, 1920, 1080, 0)], "#6A7E7A", L, outline=4, tex=0.05)
+    for x in range(0, 1920, 320):
+        cv.paint([("rrect", x + 10, 740, x + 310, 1070, 6)], "#7A8E8A", L, outline=4)
+    cv.paint([("rrect", 1400, 120, 1700, 560, 8)], "#4A4E58", L, outline=5)   # kitchen door with porthole
+    cv.paint([("ellipse", 1550, 280, 80, 80)], "#26324E", None, outline=5, flat=True)
+    return _done(cv, KITCHEN_LIGHT, bloom=None)
+
+
+def jar(cv, L, x, y, s=1.0, label="#D7263D"):
+    cv.paint([("rrect", x - 40 * s, y - 120 * s, x + 40 * s, y, 14 * s)], "#B8783A", L, outline=4 * s)
+    cv.paint([("rrect", x - 44 * s, y - 140 * s, x + 44 * s, y - 114 * s, 6 * s)], label, L, outline=4 * s)
+    cv.flat([("rrect", x - 40 * s, y - 84 * s, x + 40 * s, y - 40 * s, 0)], "#F2E6C8")
+
+
+# ================================================================ staff stairwell (S54)
+WELL_LIGHT = ("#5A6080", [(960, 200, 700, "#C8D8FF", 0.4)])
+
+
+def plate_stairwell():
+    cv = Canvas(seed=27)
+    L = L_room(key=(0, -1), key_col="#E0E8FF", rim_col="#8AA8E0")
+    cv.vgrad([(0, "#3A3E50"), (1, "#22242E")])
+    for i in range(7):   # switchback flights receding downward, seen from above
+        y = 140 + i * 130
+        w = 1500 - i * 140
+        x0 = 960 - w / 2
+        cv.paint([("rrect", x0, y, x0 + w, y + 110, 6)], "#8E8A86" if i % 2 else "#7E7A76", L, outline=4, tex=0.06)
+        for j in range(8):
+            cv.flat([("line", [(x0 + j * w / 8, y), (x0 + j * w / 8, y + 110)], 3)], "#5E5A56")
+        cv.paint([("rrect", x0 - 20, y - 14, x0 + w + 20, y, 4)], "#C0392B", L, outline=3)   # handrail
+    cv.haze("#1A1C26", 0.25, 600, 1080)
+    return _done(cv, WELL_LIGHT, bloom=None)
+
+
+# ================================================================ aerial: city at dawn, smoke column far away (S57, S59, S60)
+AIR_LIGHT = ("#B0B0C4", [(1500, 700, 900, "#FFC8A0", 0.35)])
+
+
+def museum_far(cv, L):
+    # the museum with its glass dome, centre
+    cv.paint([("rrect", 760, 700, 1160, 900, 4)], "#C8BEB0", L, outline=4, tex=0.06)
+    for i in range(8):
+        cv.flat([("rrect", 780 + i * 48, 730, 800 + i * 48, 890, 2)], "#A8A090")
+    cv.paint([("ellipse", 960, 700, 150, 120), ("rrect", 790, 700, 1130, 830, 0, "sub")], "#6E8AA8", L, outline=4)
+    for a in range(-80, 81, 20):
+        rad = math.radians(a)
+        cv.flat([("line", [(960 + math.sin(rad) * 150 * math.sin(math.radians(t)), 700 - 120 * math.cos(math.radians(t)))
+                           for t in range(0, 91, 10)], 2)], "#2A3040")
+
+
+def plate_aerial():
+    cv = Canvas(seed=28)
+    r = random.Random(28)
+    L = L_room(key=(0.6, -0.5), key_col="#FFC49A", rim_col="#FFB0A0")
+    cv.vgrad([(0, "#4A5270"), (0.4, "#8A88A0"), (0.55, "#E0A890"), (0.6, "#7A7088"), (1, "#3A3446")])
+    for li, (base, col, n) in enumerate(((620, "#7A7488", 40), (720, "#5E5A70", 30), (980, "#46425A", 22))):
+        x = -60
+        while x < 1980:
+            bw, bh = r.randint(60, 140) * (1 + li * 0.4), r.randint(60, 220) * (1 + li * 0.5)
+            cv.flat([("rrect", x, base - bh, x + bw, 1100, 3)], col)
+            x += bw + r.randint(4, 30)
+        cv.haze("#9A8AA0", 0.12, 0, 1080)
+        if li == 1:
+            museum_far(cv, L)
+    return _done(cv, AIR_LIGHT, bloom=(0.85, 30, 0.3))
+
+
+# ================================================================ helicopter interior (S58, S59, S61)
+HELI_LIGHT = ("#9098B0", [(1400, 300, 900, "#FFD8B0", 0.45)])
+
+
+def plate_heli_interior():
+    cv = Canvas(seed=29)
+    L = L_room(key=(0.6, -0.6), key_col="#FFD8B0", rim_col="#8AA8E0")
+    cv.vgrad([(0, "#3A4048"), (1, "#2A2E36")])
+    cv.paint([("rrect", 1100, 120, 1800, 640, 120)], "#1A1E26", L, outline=8)   # big side window
+    cv.vgrad([(0, "#7A88A8"), (0.6, "#E8B090"), (1, "#6A6478")], 140, 620)
+    cv.paint([("rrect", -40, -40, 1960, 1120, 0), ("rrect", 1120, 140, 1780, 620, 110, "sub")], "#4A525E", L,
+             outline=8, tex=0.06, size_hint=300)
+    for x in range(80, 1000, 160):   # quilted wall + seats
+        cv.flat([("line", [(x, 0), (x, 700)], 3)], "#3A424E")
+    cv.paint([("rrect", 60, 640, 1060, 760, 20)], "#6A2A2A", L, outline=6, tex=0.1)
+    cv.paint([("rrect", 60, 420, 1060, 650, 20)], "#7A3434", L, outline=6, tex=0.1)
+    cv.paint([("rrect", -20, 760, 1940, 1100, 0)], "#2A2E34", L, outline=5)
+    return _done(cv, HELI_LIGHT, bloom=None)
+
+
+def helicopter(cv, L, x, y, s=1.0, t=0.0, col="#C0392B"):
+    """Side-view rescue helicopter, nose right; rotor blur animated by t."""
+    cv.paint([("capsule", (x - 260 * s, y - 30 * s), (x - 60 * s, y - 20 * s), 22 * s, 30 * s)], col, L,
+             outline=5 * s)   # tail boom
+    cv.paint([("poly", [(x - 300 * s, y - 90 * s), (x - 250 * s, y - 30 * s), (x - 280 * s, y - 30 * s)])], col, L,
+             outline=5 * s)
+    cv.paint([("ellipse", x + 40 * s, y, 140 * s, 80 * s)], col, L, outline=6 * s)
+    cv.paint([("ellipse", x + 110 * s, y - 20 * s, 60 * s, 44 * s)], "#9FD0FF", L, outline=4 * s)
+    cv.paint([("rrect", x - 40 * s, y - 40 * s, x + 30 * s, y + 30 * s, 8 * s)], "#26324E", None, outline=4 * s,
+             flat=True)
+    cv.flat([("line", [(x - 60 * s, y + 96 * s), (x + 140 * s, y + 96 * s)], 8 * s),
+             ("line", [(x - 20 * s, y + 70 * s), (x - 30 * s, y + 96 * s)], 6 * s),
+             ("line", [(x + 100 * s, y + 70 * s), (x + 110 * s, y + 96 * s)], 6 * s)], "#2A2E36")
+    cv.paint([("rrect", x + 20 * s, y - 100 * s, x + 60 * s, y - 76 * s, 6 * s)], "#3A3E48", L, outline=4 * s)
+    w = 300 * s * (0.6 + 0.4 * abs(math.sin(t * 40)))
+    cv.soft([("ellipse", x + 40 * s, y - 104 * s, w, 10 * s)], "#2A2E36", blur=4 * s, alpha=0.8)
+    cv.soft([("ellipse", x - 280 * s, y - 50 * s, 40 * s, 40 * s)], "#2A2E36", blur=6 * s, alpha=0.6)

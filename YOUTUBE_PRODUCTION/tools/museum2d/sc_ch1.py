@@ -415,3 +415,13 @@ def s11(sc):
         actor(cv, L_ROOM, 1420, 1060, 1.35, "okafor", t, expr="deadpan", facing=-1, pose=dict(look=(-0.6, 1)))
     s2 = mk("S11", sh[1], envs.plate_cafe, "cafe", a2, envs.CAFE_LIGHT, Cam((1.05, 960, 600), (1.12, 960, 620)))
     return [s1, s2]
+
+
+def choice_hold(sid, sh, a_txt, b_txt, ill_a, ill_b):
+    """The A/B cards held in silence for pause_after_s, clock ticking (brief: choice scenes)."""
+    import cards as _cards
+
+    def a(cv, t, u):
+        _cards.choice_cards(cv, t + 5.0, a_txt, b_txt, ill_a, ill_b)
+        _cards.clock_tick(cv, 960, 760, t + 5.0, 1.2)
+    return mk(sid, sh, envs.plate_card_backdrop, "card_bg", a, None, Cam((1.03, 960, 540), (1.07, 960, 540)))

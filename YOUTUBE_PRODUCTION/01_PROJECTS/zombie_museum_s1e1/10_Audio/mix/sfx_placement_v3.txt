@@ -1,0 +1,103 @@
+S01 visor clank @ 0.70
+S01 heavy breathing @ 1.00
+S02 groans rising @ 5.70
+S02 rope post tink @ 12.50
+S02 rope post tink @ 13.60
+S02 rope post tink @ 14.60
+S03 phone buzz @ 15.69
+S04 rewind whoosh @ 20.55
+S04 title hit @ 20.90
+S05 alarm bells @ 26.69
+S05 label gun clatter @ 31.04
+S06 shutter motors @ 33.83
+S06 kids shouting @ 37.44
+S07 door slam @ 46.26
+S07 lock clicks @ 46.81
+S08 phone buzz chorus @ 49.84
+S09 counter clicks @ 58.30
+S10 stamp @ 70.75
+S11 low sting @ 78.78
+S12 power-down thunk @ 84.73
+S12: no generator for 'silence' (skipped)
+S13 metal knock @ 96.21
+S13 metal knock @ 96.66
+S13 metal knock @ 97.11
+S13 metal knock @ 97.57
+S14 clock tick x2 @ 106.55
+S15 stamp @ 108.70
+S16 paper unroll @ 120.71
+S16 drawer slide @ 117.48
+S17 bubbling @ 131.35
+S17 stamp @ 134.50
+S18 mug clink @ 138.42
+S19 knock knock knock @ 142.33
+S20 knocks @ 143.78
+S20 handle rattle @ 145.77
+S21 clock tick x2 @ 152.22
+S22 creak @ 154.22
+S23 relieved exhale @ 157.91
+S24 HUD recalc tone @ 168.45
+S25 crinkle @ 174.70
+S25 crinkle @ 179.87
+S25 counter clicks @ 177.08
+S26 vent scrape @ 184.84
+S26 vent scrape @ 193.59
+S26 counter ticks @ 190.68
+S26 groans @ 187.75
+S27 glass creak @ 198.95
+S27 groans @ 196.51
+S28 glass shatter @ 201.79
+S28 crowd roar @ 203.56
+S29 case smash @ 210.76
+S29 buckle clanks @ 211.71
+S29 heroic sting @ 213.37
+S30 clank steps @ 215.02
+S30 clank steps @ 224.53
+S30 stamp @ 215.12
+S30 stamp @ 219.78
+S32 wheezing @ 234.81
+S32 shout @ 238.26
+S33 armour clatter @ 241.31
+S33 shutter slam @ 248.62
+S34 exhale laugh @ 250.51
+S35 distant shuffling @ 255.99
+S35 soft groans @ 256.49
+S36 lantern hiss @ 263.74
+S37 footsteps @ 273.75
+S37 low growl @ 277.62
+S38 heavy clank @ 282.29
+S39 soft shimmer @ 289.25
+S40 stamp @ 291.28
+S41 heartbeat @ 303.04
+S42 single thud @ 308.52
+S42: no generator for 'silence' (skipped)
+S42 Priya cheers @ 309.39
+S43 thud @ 311.51
+S43 groan @ 311.71
+S44 clock tick x2 @ 322.41
+S45 grunt @ 324.51
+S45 footsteps @ 325.75
+S46 stomach growl @ 333.42
+S47 cupboard creak @ 341.75
+S47 spoon clinks @ 344.35
+S48 scrape @ 349.55
+S48 alarm beep @ 352.46
+S49 wind @ 361.59
+S49 bubbling @ 364.90
+S50 phone buzz @ 368.21
+S52 clock tick x2 @ 392.93
+S53 crackle @ 394.93
+S54 groans @ 399.95
+S54 bolt rattle @ 402.89
+S55 rope creak @ 405.83
+S55 grunts @ 410.31
+S56 hatch bangs @ 411.81
+S56 hatch bangs @ 413.05
+S56 fire whoomp @ 414.30
+S57 rotor thump fades in @ 418.76
+S58 rotor roar @ 420.73
+S58 hatch burst @ 425.73
+S59 rotor @ 427.03
+S60 lamp click @ 436.36
+S60 stinger @ 436.95
+S62 title hit @ 447.52

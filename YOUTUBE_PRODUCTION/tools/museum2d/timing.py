@@ -1,4 +1,4 @@
-"""Re-time museum_scenes.json to the real narration -> museum_scenes_timed_v1.json.
+"""Re-time museum_scenes.json to the real narration -> museum_scenes_timed_v2.json.
 
 scene = LEAD + narration + TAIL (+ pause_after_s of silence). The scene time is split across its shots
 (equal shares, the choice-card shot also carries the 2 s silent hold). Any shot longer than MAX_SHOT is split
@@ -29,7 +29,7 @@ def build():
         n = len(s["shots"])
         shares = [speak / n] * n
         if s["type"] == "choice":
-            shares[0] += pause            # silent hold on the A/B cards
+            pass                          # silent hold on the A/B cards is added below as its own shot
         elif sid == "S62":
             pass                          # end screen added below as its own exempt shot
         else:
@@ -42,6 +42,11 @@ def build():
                 shots.append(dict(id=f"{sid}_{i + 1}{'abcdefgh'[p] if parts > 1 else ''}", shot=i + 1, part=p,
                                   parts=parts, desc=desc, start=round(st, 3), dur=round(d / parts, 3)))
                 st += d / parts
+        if s["type"] == "choice" and pause:
+            shots.append(dict(id=f"{sid}_hold", shot=len(s["shots"]) + 1, part=0, parts=1,
+                              desc="Choice cards hold: ticking clock, music and narration silent",
+                              start=round(st, 3), dur=pause, hold=True))
+            st += pause
         if sid == "S62":
             shots.append(dict(id="S62_end", shot=len(s["shots"]) + 1, part=0, parts=1, desc="End screen (exempt hold)",
                               start=round(st, 3), dur=pause, exempt=True))
@@ -54,7 +59,7 @@ def build():
     res = dict(src)
     res.pop("scenes")
     res.update(voice="am_fenrir (Kokoro v1.0, local)", total_s=round(t, 3), scenes=out)
-    p = os.path.join(PROJ, "museum_scenes_timed_v1.json")
+    p = os.path.join(PROJ, "museum_scenes_timed_v2.json")
     json.dump(res, open(p, "w"), indent=1, ensure_ascii=False)
     return res
 

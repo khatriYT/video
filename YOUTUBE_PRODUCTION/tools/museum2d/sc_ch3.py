@@ -109,7 +109,8 @@ def s21(sc):
         lens = flashlight(cv, L_TORCH, (200 + wobble(t, 9, 3) * 10, 980), 60, 3.0)
     s2 = mk("S21", sh[1], eg_door_soft, "egypt_door_soft", a2, envs.EGYPT_TORCH, Cam((1.0, 960, 540),
                                                                                      (1.06, 960, 560)))
-    return [s1, s2]
+    from sc_ch1 import choice_hold
+    return [s1, s2, choice_hold("S21", sh[2], a_txt, b_txt, ill_open, ill_barricade)]
 
 
 @scene("S22")

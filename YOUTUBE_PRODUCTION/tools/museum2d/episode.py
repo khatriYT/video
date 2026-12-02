@@ -11,10 +11,16 @@ import time
 
 from anim import RENDERS, ROOT, SHOTS, concat, ease_out, render_shot
 
-TIMED = json.load(open(os.path.join(ROOT, "museum_scenes_timed_v1.json")))
+TIMED = json.load(open(os.path.join(ROOT, "museum_scenes_timed_v2.json")))
 SC = {s["id"]: s for s in TIMED["scenes"]}
 ORDER = [s["id"] for s in TIMED["scenes"]]
 REGISTRY = {}
+# scenes re-cut after their first render get a new version; earlier files are kept, never overwritten
+VERSIONS = {"S14": 2, "S21": 2}
+
+
+def ver(sid):
+    return VERSIONS.get(sid, 1)
 
 
 def scene(sid):
@@ -89,7 +95,7 @@ def make_overlay(sid, shot_start, texts=None, stamp=None, extra=None):
 def _render_one(args):
     sid, idx, preview = args
     shot = build_scene(sid)[idx]
-    out = os.path.join(SHOTS, f"{shot.name}_v1.mp4")
+    out = os.path.join(SHOTS, f"{shot.name}_v{ver(sid)}.mp4")
     if os.path.exists(out) and not preview:
         return out, 0.0
     t = time.time()
@@ -115,8 +121,8 @@ def render_scenes(sids, preview=False, procs=4):
     if preview:
         return
     for sid in sids:
-        paths = [os.path.join(SHOTS, f"{sh.name}_v1.mp4") for sh in build_scene(sid)]
-        out = os.path.join(RENDERS, f"{sid}_v1.mp4")
+        paths = [os.path.join(SHOTS, f"{sh.name}_v{ver(sid)}.mp4") for sh in build_scene(sid)]
+        out = os.path.join(RENDERS, f"{sid}_v{ver(sid)}.mp4")
         if not os.path.exists(out):
             concat(paths, out)
         print("scene", out, flush=True)
