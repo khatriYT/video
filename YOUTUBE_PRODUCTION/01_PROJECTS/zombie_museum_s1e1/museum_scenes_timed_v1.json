@@ -1,0 +1,3671 @@
+{
+ "episode": "ZOMBIE_MUSEUM_S1E1",
+ "title": "Zombie Outbreak: 30 Days Locked Inside a History Museum (ANIMATED)",
+ "script_version": "v1",
+ "est_total_runtime_s": 543.5,
+ "narration_words": 1187,
+ "timing_note": "Re-time to real narration audio.",
+ "sources": {
+  "F1": {
+   "claim": "About 1 gallon (~3.8 L) of water per person per day for drinking and sanitation (Ready.gov)",
+   "url": "https://ready.gov/water"
+  },
+  "F2": {
+   "claim": "Never use water from radiators or boilers in a home heating system for drinking (CDC)",
+   "url": "https://www.cdc.gov/water-emergency/about/?pg=9"
+  },
+  "F3": {
+   "claim": "Bring clear water to a rolling boil for 1 minute to kill germs (CDC)",
+   "url": "https://www.cdc.gov/natural-disasters/psa-toolkit/boil-water-advisory.html"
+  },
+  "F4": {
+   "claim": "15th-century field armour weighed 30-50 kg; walking in it cost 2.1-2.3x the energy (Askew et al., Proc. R. Soc. B)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3248716"
+  },
+  "F5": {
+   "claim": "Researcher Graham Askew: exhausted armoured French knights possibly one reason they lost at Agincourt (NBC News)",
+   "url": "https://www.nbcnews.com/news/amp/wbna43816744"
+  },
+  "F6": {
+   "claim": "Obsidian edges ~3 nm thick, finer than steel scalpels; obsidian scalpels still used in some surgery (CNN, BBC Science Focus)",
+   "url": "https://amp.cnn.com/cnn/2015/04/02/health/surgery-scalpels-obsidian/index.html"
+  }
+ },
+ "voice": "am_fenrir (Kokoro v1.0, local)",
+ "total_s": 469.724,
+ "scenes": [
+  {
+   "chapter": "Hook: Day 11",
+   "day": 11,
+   "type": "hook",
+   "narration": "Day eleven. You're wearing thirty kilos of five-hundred-year-old steel.",
+   "shots": [
+    "Black screen, sound only: a metal visor clanks shut",
+    "Inside-helmet POV through the eye slit: breath fogging, a museum ceiling above"
+   ],
+   "hud": {
+    "water": 45,
+    "food": 70,
+    "barricade": 15
+   },
+   "onscreen": [
+    "DAY 11"
+   ],
+   "sfx": [
+    "visor clank",
+    "heavy breathing"
+   ],
+   "music": "Z1 dread drone",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S01",
+   "est_duration_s": 4.17,
+   "est_start": "0:00",
+   "start": 0.0,
+   "narration_s": 4.053,
+   "narration_offset": 1.2,
+   "dur": 5.703,
+   "audio": "10_Audio/narration/S01_v1.wav",
+   "shot_list": [
+    {
+     "id": "S01_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Black screen, sound only: a metal visor clanks shut",
+     "start": 0.0,
+     "dur": 2.852
+    },
+    {
+     "id": "S01_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Inside-helmet POV through the eye slit: breath fogging, a museum ceiling above",
+     "start": 2.852,
+     "dur": 2.852
+    }
+   ]
+  },
+  {
+   "chapter": "Hook: Day 11",
+   "day": 11,
+   "type": "hook",
+   "narration": "Below you, forty of the dead are climbing the grand staircase of the city's history museum. And the only thing between you and them is a velvet rope.",
+   "shots": [
+    "Reveal: hero at the top of a marble staircase in mismatched plate armour and a red scarf",
+    "Overhead: a crowd of grey-green figures pushing up the stairs",
+    "Close-up: one red velvet rope on brass posts, wobbling"
+   ],
+   "hud": {
+    "water": 45,
+    "food": 70,
+    "barricade": 15
+   },
+   "onscreen": [
+    "40"
+   ],
+   "sfx": [
+    "groans rising",
+    "rope post tink"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S02",
+   "est_duration_s": 11.93,
+   "est_start": "0:04",
+   "start": 5.703,
+   "narration_s": 9.088,
+   "narration_offset": 0.2,
+   "dur": 9.738,
+   "audio": "10_Audio/narration/S02_v1.wav",
+   "shot_list": [
+    {
+     "id": "S02_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Reveal: hero at the top of a marble staircase in mismatched plate armour and a red scarf",
+     "start": 5.703,
+     "dur": 3.246
+    },
+    {
+     "id": "S02_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Overhead: a crowd of grey-green figures pushing up the stairs",
+     "start": 8.949,
+     "dur": 3.246
+    },
+    {
+     "id": "S02_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Close-up: one red velvet rope on brass posts, wobbling",
+     "start": 12.195,
+     "dur": 3.246
+    }
+   ]
+  },
+  {
+   "chapter": "Hook: Day 11",
+   "day": 11,
+   "type": "hook",
+   "narration": "Nineteen days until the rooftop pick-up. Three people. And no way down.",
+   "shots": [
+    "Phone screen alert: 'ROOFTOP EVACUATION: DAY 30'",
+    "Mr. Okafor and Priya behind the hero, looking up at him"
+   ],
+   "hud": {
+    "water": 45,
+    "food": 70,
+    "barricade": 15
+   },
+   "onscreen": [
+    "19 DAYS LEFT"
+   ],
+   "sfx": [
+    "phone buzz"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S03",
+   "est_duration_s": 5.4,
+   "est_start": "0:16",
+   "start": 15.441,
+   "narration_s": 4.459,
+   "narration_offset": 0.2,
+   "dur": 5.109,
+   "audio": "10_Audio/narration/S03_v1.wav",
+   "shot_list": [
+    {
+     "id": "S03_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Phone screen alert: 'ROOFTOP EVACUATION: DAY 30'",
+     "start": 15.441,
+     "dur": 2.554
+    },
+    {
+     "id": "S03_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Mr. Okafor and Priya behind the hero, looking up at him",
+     "start": 17.995,
+     "dur": 2.554
+    }
+   ]
+  },
+  {
+   "chapter": "Hook: Day 11",
+   "day": 11,
+   "type": "story",
+   "narration": "Eleven days ago, you were an intern.",
+   "shots": [
+    "Freeze frame, colour drains; title sting 'ZOMBIE OUTBREAK · 30 DAYS · THE MUSEUM'"
+   ],
+   "hud": {
+    "water": 45,
+    "food": 70,
+    "barricade": 15
+   },
+   "onscreen": [
+    "ZOMBIE OUTBREAK · 30 DAYS · THE MUSEUM"
+   ],
+   "sfx": [
+    "rewind whoosh",
+    "title hit"
+   ],
+   "music": "Z1 hit",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S04",
+   "est_duration_s": 3.36,
+   "est_start": "0:21",
+   "start": 20.55,
+   "narration_s": 1.899,
+   "narration_offset": 0.2,
+   "dur": 2.549,
+   "audio": "10_Audio/narration/S04_v1.wav",
+   "shot_list": [
+    {
+     "id": "S04_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Freeze frame, colour drains; title sting 'ZOMBIE OUTBREAK · 30 DAYS · THE MUSEUM'",
+     "start": 20.55,
+     "dur": 2.549
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the doors close",
+   "day": 0,
+   "type": "story",
+   "narration": "Day zero. Four fifty-five p.m. You're in the basement archive, labelling a tray of Stone Age blades, when every alarm in the building goes off at once.",
+   "shots": [
+    "Basement archive: shelves of boxes, hero with a label gun and a tray of flint blades",
+    "Red alarm light floods the room",
+    "Hero drops the label gun"
+   ],
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "DAY 0",
+    "4:55 PM"
+   ],
+   "sfx": [
+    "alarm bells",
+    "label gun clatter"
+   ],
+   "music": "Z2 panic pulse",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S05",
+   "est_duration_s": 11.93,
+   "est_start": "0:24",
+   "start": 23.099,
+   "narration_s": 9.835,
+   "narration_offset": 0.2,
+   "dur": 10.485,
+   "audio": "10_Audio/narration/S05_v1.wav",
+   "shot_list": [
+    {
+     "id": "S05_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Basement archive: shelves of boxes, hero with a label gun and a tray of flint blades",
+     "start": 23.099,
+     "dur": 3.495
+    },
+    {
+     "id": "S05_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Red alarm light floods the room",
+     "start": 26.594,
+     "dur": 3.495
+    },
+    {
+     "id": "S05_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero drops the label gun",
+     "start": 30.089,
+     "dur": 3.495
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the doors close",
+   "day": 0,
+   "type": "story",
+   "narration": "Upstairs, the steel shutters are already coming down. Mr. Okafor, head of security, sixty-one, bad knee, is pushing the last school group out through the side door.",
+   "shots": [
+    "Lobby: shutters rolling down over the glass front",
+    "Mr. Okafor limping, waving children out the side exit",
+    "Character card: 'MR. OKAFOR · SECURITY · 61 · BAD KNEE'"
+   ],
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "MR. OKAFOR"
+   ],
+   "sfx": [
+    "shutter motors",
+    "kids shouting"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S06",
+   "est_duration_s": 11.52,
+   "est_start": "0:36",
+   "start": 33.584,
+   "narration_s": 10.155,
+   "narration_offset": 0.2,
+   "dur": 10.805,
+   "audio": "10_Audio/narration/S06_v1.wav",
+   "shot_list": [
+    {
+     "id": "S06_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Lobby: shutters rolling down over the glass front",
+     "start": 33.584,
+     "dur": 3.602
+    },
+    {
+     "id": "S06_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Mr. Okafor limping, waving children out the side exit",
+     "start": 37.186,
+     "dur": 3.602
+    },
+    {
+     "id": "S06_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Character card: 'MR. OKAFOR · SECURITY · 61 · BAD KNEE'",
+     "start": 40.787,
+     "dur": 3.602
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the doors close",
+   "day": 0,
+   "type": "story",
+   "narration": "Then he sees what's waiting in the street. He slams the door. Locks it. And looks at you.",
+   "shots": [
+    "Through the side door: silhouettes running, something wrong with how they move",
+    "Door slams, keys turn",
+    "Okafor and hero lock eyes across the lobby"
+   ],
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "door slam",
+    "lock clicks"
+   ],
+   "music": "music cut",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S07",
+   "est_duration_s": 7.85,
+   "est_start": "0:48",
+   "start": 44.389,
+   "narration_s": 4.8,
+   "narration_offset": 0.2,
+   "dur": 5.45,
+   "audio": "10_Audio/narration/S07_v1.wav",
+   "shot_list": [
+    {
+     "id": "S07_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Through the side door: silhouettes running, something wrong with how they move",
+     "start": 44.389,
+     "dur": 1.817
+    },
+    {
+     "id": "S07_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Door slams, keys turn",
+     "start": 46.206,
+     "dur": 1.817
+    },
+    {
+     "id": "S07_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Okafor and hero lock eyes across the lobby",
+     "start": 48.022,
+     "dur": 1.817
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the doors close",
+   "day": 0,
+   "type": "story",
+   "narration": "Every phone in the building buzzes with the same alert. City centre lost. Rooftop evacuations begin in thirty days.",
+   "shots": [
+    "Ten phones lighting up on the floor and benches",
+    "Alert text: 'CITY CENTRE LOST. ROOFTOP EVACUATION IN 30 DAYS.'"
+   ],
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "30 DAYS"
+   ],
+   "sfx": [
+    "phone buzz chorus"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S08",
+   "est_duration_s": 8.26,
+   "est_start": "0:56",
+   "start": 49.839,
+   "narration_s": 7.616,
+   "narration_offset": 0.2,
+   "dur": 8.266,
+   "audio": "10_Audio/narration/S08_v1.wav",
+   "shot_list": [
+    {
+     "id": "S08_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Ten phones lighting up on the floor and benches",
+     "start": 49.839,
+     "dur": 4.133
+    },
+    {
+     "id": "S08_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Alert text: 'CITY CENTRE LOST. ROOFTOP EVACUATION IN 30 DAYS.'",
+     "start": 53.972,
+     "dur": 4.133
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the doors close",
+   "day": 0,
+   "type": "story",
+   "narration": "So you count. The café: ninety-six small bottles of water. Forty-eight litres. Two hundred sandwiches that'll go bad in days. The gift shop: three hundred bags of crisps and a box of fudge.",
+   "shots": [
+    "Inventory overlay over the café: bottles stack up into a counter '96'",
+    "Sandwiches with a ticking clock icon",
+    "Gift shop shelves: crisps '300', fudge box"
+   ],
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "WATER 48 L",
+    "FOOD ~3 WEEKS"
+   ],
+   "sfx": [
+    "counter clicks"
+   ],
+   "music": "Z3 survival planning",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S09",
+   "est_duration_s": 13.97,
+   "est_start": "1:04",
+   "start": 58.105,
+   "narration_s": 11.84,
+   "narration_offset": 0.2,
+   "dur": 12.49,
+   "audio": "10_Audio/narration/S09_v1.wav",
+   "shot_list": [
+    {
+     "id": "S09_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Inventory overlay over the café: bottles stack up into a counter '96'",
+     "start": 58.105,
+     "dur": 4.163
+    },
+    {
+     "id": "S09_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Sandwiches with a ticking clock icon",
+     "start": 62.268,
+     "dur": 4.163
+    },
+    {
+     "id": "S09_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Gift shop shelves: crisps '300', fudge box",
+     "start": 66.432,
+     "dur": 4.163
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the doors close",
+   "day": 0,
+   "type": "fact",
+   "narration": "Emergency planners say one person needs about a gallon of water a day. Almost four litres, to drink and stay clean.",
+   "shots": [
+    "Fact card with 'REAL' stamp: one person icon next to a 3.8 L jug",
+    "Two person icons, two jugs"
+   ],
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "REAL",
+    "~4 L / PERSON / DAY"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F1"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S10",
+   "est_duration_s": 9.07,
+   "est_start": "1:18",
+   "start": 70.595,
+   "narration_s": 7.531,
+   "narration_offset": 0.2,
+   "dur": 8.181,
+   "audio": "10_Audio/narration/S10_v1.wav",
+   "shot_list": [
+    {
+     "id": "S10_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Fact card with 'REAL' stamp: one person icon next to a 3.8 L jug",
+     "start": 70.595,
+     "dur": 4.09
+    },
+    {
+     "id": "S10_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Two person icons, two jugs",
+     "start": 74.686,
+     "dur": 4.09
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the doors close",
+   "day": 0,
+   "type": "story",
+   "narration": "Two people. Forty-eight litres. That's six days of water. And you need thirty.",
+   "shots": [
+    "Calendar: 6 days lit, 24 days greyed out",
+    "Hero and Okafor staring at the bottles"
+   ],
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "6 DAYS OF WATER"
+   ],
+   "sfx": [
+    "low sting"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S11",
+   "est_duration_s": 5.81,
+   "est_start": "1:27",
+   "start": 78.776,
+   "narration_s": 4.501,
+   "narration_offset": 0.2,
+   "dur": 5.151,
+   "audio": "10_Audio/narration/S11_v1.wav",
+   "shot_list": [
+    {
+     "id": "S11_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Calendar: 6 days lit, 24 days greyed out",
+     "start": 78.776,
+     "dur": 2.576
+    },
+    {
+     "id": "S11_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero and Okafor staring at the bottles",
+     "start": 81.352,
+     "dur": 2.576
+    }
+   ]
+  },
+  {
+   "chapter": "Day 3-6: the radiator",
+   "day": 3,
+   "type": "story",
+   "narration": "Day three. The power dies. The café fridges go quiet. You eat sandwiches for breakfast, lunch and dinner, because tomorrow they'll be poison.",
+   "shots": [
+    "Lights cut out building-wide, emergency lights only",
+    "Fridge hum stops",
+    "Montage: hero and Okafor eating sandwiches, three meals, faces increasingly sick of them"
+   ],
+   "hud": {
+    "water": 60,
+    "food": 80,
+    "barricade": 100
+   },
+   "onscreen": [
+    "DAY 3"
+   ],
+   "sfx": [
+    "power-down thunk",
+    "silence"
+   ],
+   "music": "Z4 tense quiet",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S12",
+   "est_duration_s": 9.89,
+   "est_start": "1:33",
+   "start": 83.927,
+   "narration_s": 8.597,
+   "narration_offset": 0.2,
+   "dur": 9.247,
+   "audio": "10_Audio/narration/S12_v1.wav",
+   "shot_list": [
+    {
+     "id": "S12_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Lights cut out building-wide, emergency lights only",
+     "start": 83.927,
+     "dur": 3.082
+    },
+    {
+     "id": "S12_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Fridge hum stops",
+     "start": 87.009,
+     "dur": 3.082
+    },
+    {
+     "id": "S12_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Montage: hero and Okafor eating sandwiches, three meals, faces increasingly sick of them",
+     "start": 90.092,
+     "dur": 3.082
+    }
+   ]
+  },
+  {
+   "chapter": "Day 3-6: the radiator",
+   "day": 5,
+   "type": "story",
+   "narration": "Day five. Twelve bottles left. Mr. Okafor taps the big iron radiator under the window. \"There's fifty litres in there,\" he says.",
+   "shots": [
+    "Twelve bottles in a row",
+    "Okafor knocks on a cast-iron radiator, it rings hollow-full",
+    "Hero looks tempted"
+   ],
+   "hud": {
+    "water": 15,
+    "food": 75,
+    "barricade": 100
+   },
+   "onscreen": [
+    "DAY 5",
+    "12 BOTTLES"
+   ],
+   "sfx": [
+    "metal knock"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S13",
+   "est_duration_s": 9.48,
+   "est_start": "1:43",
+   "start": 93.174,
+   "narration_s": 8.469,
+   "narration_offset": 0.2,
+   "dur": 9.119,
+   "audio": "10_Audio/narration/S13_v1.wav",
+   "shot_list": [
+    {
+     "id": "S13_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Twelve bottles in a row",
+     "start": 93.174,
+     "dur": 3.04
+    },
+    {
+     "id": "S13_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Okafor knocks on a cast-iron radiator, it rings hollow-full",
+     "start": 96.214,
+     "dur": 3.04
+    },
+    {
+     "id": "S13_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero looks tempted",
+     "start": 99.253,
+     "dur": 3.04
+    }
+   ]
+  },
+  {
+   "chapter": "Day 3-6: the radiator",
+   "day": 5,
+   "type": "choice",
+   "narration": "Do you drain the radiator? Or go looking for water somewhere else?",
+   "shots": [
+    "Choice cards: A 'DRAIN THE RADIATOR' / B 'FIND ANOTHER SOURCE'",
+    "Close-up: the radiator valve, a drip of rusty water"
+   ],
+   "hud": {
+    "water": 15,
+    "food": 75,
+    "barricade": 100
+   },
+   "onscreen": [
+    "A: DRAIN THE RADIATOR",
+    "B: FIND ANOTHER SOURCE"
+   ],
+   "sfx": [
+    "clock tick x2"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 2.0,
+   "id": "S14",
+   "est_duration_s": 7.4,
+   "est_start": "1:52",
+   "start": 102.293,
+   "narration_s": 3.605,
+   "narration_offset": 0.2,
+   "dur": 6.255,
+   "audio": "10_Audio/narration/S14_v1.wav",
+   "shot_list": [
+    {
+     "id": "S14_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Choice cards: A 'DRAIN THE RADIATOR' / B 'FIND ANOTHER SOURCE'",
+     "start": 102.293,
+     "dur": 4.127
+    },
+    {
+     "id": "S14_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Close-up: the radiator valve, a drip of rusty water",
+     "start": 106.421,
+     "dur": 2.127
+    }
+   ]
+  },
+  {
+   "chapter": "Day 3-6: the radiator",
+   "day": 5,
+   "type": "fact",
+   "narration": "Don't drink it. Health officials warn never to drink water from radiators or boilers in a heating system. It can make you sick.",
+   "shots": [
+    "Fact card 'REAL': radiator with a red X",
+    "Hero pushes the bucket away"
+   ],
+   "hud": {
+    "water": 15,
+    "food": 75,
+    "barricade": 100
+   },
+   "onscreen": [
+    "REAL"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F2"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S15",
+   "est_duration_s": 9.89,
+   "est_start": "2:00",
+   "start": 108.548,
+   "narration_s": 7.68,
+   "narration_offset": 0.2,
+   "dur": 8.33,
+   "audio": "10_Audio/narration/S15_v1.wav",
+   "shot_list": [
+    {
+     "id": "S15_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Fact card 'REAL': radiator with a red X",
+     "start": 108.548,
+     "dur": 4.165
+    },
+    {
+     "id": "S15_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero pushes the bucket away",
+     "start": 112.713,
+     "dur": 4.165
+    }
+   ]
+  },
+  {
+   "chapter": "Day 3-6: the radiator",
+   "day": 5,
+   "type": "story",
+   "narration": "So you go down to the archive. And in a drawer of old building plans, you find something nobody upstairs remembers. A Victorian rainwater tank, under the courtyard. Still full.",
+   "shots": [
+    "Torchlight on plan drawers",
+    "Unrolled blueprint: 'RAINWATER CISTERN, 1889' under the courtyard",
+    "Hero's grin in torchlight"
+   ],
+   "hud": {
+    "water": 15,
+    "food": 75,
+    "barricade": 100
+   },
+   "onscreen": [
+    "1889"
+   ],
+   "sfx": [
+    "paper unroll",
+    "drawer slide"
+   ],
+   "music": "Z5 discovery",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S16",
+   "est_duration_s": 12.74,
+   "est_start": "2:09",
+   "start": 116.878,
+   "narration_s": 10.837,
+   "narration_offset": 0.2,
+   "dur": 11.487,
+   "audio": "10_Audio/narration/S16_v1.wav",
+   "shot_list": [
+    {
+     "id": "S16_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Torchlight on plan drawers",
+     "start": 116.878,
+     "dur": 3.829
+    },
+    {
+     "id": "S16_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Unrolled blueprint: 'RAINWATER CISTERN, 1889' under the courtyard",
+     "start": 120.707,
+     "dur": 3.829
+    },
+    {
+     "id": "S16_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero's grin in torchlight",
+     "start": 124.536,
+     "dur": 3.829
+    }
+   ]
+  },
+  {
+   "chapter": "Day 3-6: the radiator",
+   "day": 6,
+   "type": "fact",
+   "narration": "It's not clean. But it's water. You boil it on the café's gas hob. A rolling boil for one full minute kills the germs that could kill you.",
+   "shots": [
+    "Bucket hauled up through a floor hatch, murky water",
+    "Pot on blue gas flame, timer '1:00' counting down",
+    "Fact card 'REAL': '1 MINUTE ROLLING BOIL'"
+   ],
+   "hud": {
+    "water": 60,
+    "food": 70,
+    "barricade": 100
+   },
+   "onscreen": [
+    "REAL",
+    "BOIL 1 MIN"
+   ],
+   "sfx": [
+    "bubbling",
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F3"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S17",
+   "est_duration_s": 12.34,
+   "est_start": "2:22",
+   "start": 128.365,
+   "narration_s": 8.32,
+   "narration_offset": 0.2,
+   "dur": 8.97,
+   "audio": "10_Audio/narration/S17_v1.wav",
+   "shot_list": [
+    {
+     "id": "S17_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Bucket hauled up through a floor hatch, murky water",
+     "start": 128.365,
+     "dur": 2.99
+    },
+    {
+     "id": "S17_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Pot on blue gas flame, timer '1:00' counting down",
+     "start": 131.355,
+     "dur": 2.99
+    },
+    {
+     "id": "S17_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Fact card 'REAL': '1 MINUTE ROLLING BOIL'",
+     "start": 134.345,
+     "dur": 2.99
+    }
+   ]
+  },
+  {
+   "chapter": "Day 3-6: the radiator",
+   "day": 6,
+   "type": "story",
+   "narration": "Day six. Water solved. For now.",
+   "shots": [
+    "Hero and Okafor clink tin mugs of steaming water"
+   ],
+   "hud": {
+    "water": 70,
+    "food": 70,
+    "barricade": 100
+   },
+   "onscreen": [
+    "DAY 6"
+   ],
+   "sfx": [
+    "mug clink"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S18",
+   "est_duration_s": 2.95,
+   "est_start": "2:35",
+   "start": 137.335,
+   "narration_s": 1.835,
+   "narration_offset": 0.2,
+   "dur": 2.485,
+   "audio": "10_Audio/narration/S18_v1.wav",
+   "shot_list": [
+    {
+     "id": "S18_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero and Okafor clink tin mugs of steaming water",
+     "start": 137.335,
+     "dur": 2.485
+    }
+   ]
+  },
+  {
+   "chapter": "Day 3-6: the radiator",
+   "day": 6,
+   "type": "rehook",
+   "narration": "That night, something in the Egyptian gallery starts knocking.",
+   "shots": [
+    "Dark Egyptian gallery, sarcophagi in display cases",
+    "A door at the back: 'STORAGE · STAFF ONLY'",
+    "Three slow knocks shake dust off the frame"
+   ],
+   "hud": {
+    "water": 70,
+    "food": 70,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "knock knock knock"
+   ],
+   "music": "music cut, then Z1",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S19",
+   "est_duration_s": 4.17,
+   "est_start": "2:37",
+   "start": 139.82,
+   "narration_s": 3.115,
+   "narration_offset": 0.2,
+   "dur": 3.765,
+   "audio": "10_Audio/narration/S19_v1.wav",
+   "shot_list": [
+    {
+     "id": "S19_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Dark Egyptian gallery, sarcophagi in display cases",
+     "start": 139.82,
+     "dur": 1.255
+    },
+    {
+     "id": "S19_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "A door at the back: 'STORAGE · STAFF ONLY'",
+     "start": 141.075,
+     "dur": 1.255
+    },
+    {
+     "id": "S19_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Three slow knocks shake dust off the frame",
+     "start": 142.33,
+     "dur": 1.255
+    }
+   ]
+  },
+  {
+   "chapter": "Day 7: the storage room",
+   "day": 7,
+   "type": "story",
+   "narration": "Knock. Knock. Knock. From behind a door marked 'Storage. Staff only.'",
+   "shots": [
+    "Hero and Okafor creeping with a torch",
+    "Close-up: the door handle rattles"
+   ],
+   "hud": {
+    "water": 70,
+    "food": 70,
+    "barricade": 100
+   },
+   "onscreen": [
+    "DAY 7"
+   ],
+   "sfx": [
+    "knocks",
+    "handle rattle"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S20",
+   "est_duration_s": 5.4,
+   "est_start": "2:42",
+   "start": 143.585,
+   "narration_s": 3.712,
+   "narration_offset": 0.2,
+   "dur": 4.362,
+   "audio": "10_Audio/narration/S20_v1.wav",
+   "shot_list": [
+    {
+     "id": "S20_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero and Okafor creeping with a torch",
+     "start": 143.585,
+     "dur": 2.181
+    },
+    {
+     "id": "S20_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Close-up: the door handle rattles",
+     "start": 145.766,
+     "dur": 2.181
+    }
+   ]
+  },
+  {
+   "chapter": "Day 7: the storage room",
+   "day": 7,
+   "type": "choice",
+   "narration": "Do you open it? Or barricade it and pretend you never heard a thing?",
+   "shots": [
+    "Choice cards: A 'OPEN THE DOOR' / B 'BARRICADE IT'",
+    "Close-up: the hero's torch trembling on the door handle"
+   ],
+   "hud": {
+    "water": 70,
+    "food": 70,
+    "barricade": 100
+   },
+   "onscreen": [
+    "A: OPEN IT",
+    "B: BARRICADE IT"
+   ],
+   "sfx": [
+    "clock tick x2"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 2.0,
+   "id": "S21",
+   "est_duration_s": 8.21,
+   "est_start": "2:47",
+   "start": 147.947,
+   "narration_s": 3.627,
+   "narration_offset": 0.2,
+   "dur": 6.277,
+   "audio": "10_Audio/narration/S21_v1.wav",
+   "shot_list": [
+    {
+     "id": "S21_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Choice cards: A 'OPEN THE DOOR' / B 'BARRICADE IT'",
+     "start": 147.947,
+     "dur": 4.139
+    },
+    {
+     "id": "S21_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Close-up: the hero's torch trembling on the door handle",
+     "start": 152.086,
+     "dur": 2.139
+    }
+   ]
+  },
+  {
+   "chapter": "Day 7: the storage room",
+   "day": 7,
+   "type": "story",
+   "narration": "You open it.",
+   "shots": [
+    "Door swings open into darkness, torch beam shaking"
+   ],
+   "hud": {
+    "water": 70,
+    "food": 70,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "creak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S22",
+   "est_duration_s": 1.72,
+   "est_start": "2:55",
+   "start": 154.224,
+   "narration_s": 0.832,
+   "narration_offset": 0.2,
+   "dur": 1.482,
+   "audio": "10_Audio/narration/S22_v1.wav",
+   "shot_list": [
+    {
+     "id": "S22_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Door swings open into darkness, torch beam shaking",
+     "start": 154.224,
+     "dur": 1.482
+    }
+   ]
+  },
+  {
+   "chapter": "Day 7: the storage room",
+   "day": 7,
+   "type": "story",
+   "narration": "Inside, between two wooden coffins, is a twelve-year-old girl with a gift-shop bag full of fudge. Her name is Priya. She hid from her school trip on Day Zero, and nobody came back for her.",
+   "shots": [
+    "Torch finds a small girl in a school blazer between two wooden coffin crates, fudge in hand",
+    "Character card: 'PRIYA · 12 · HID ON DAY 0'",
+    "Flashback: Priya slipping away from a school line into the gallery"
+   ],
+   "hud": {
+    "water": 70,
+    "food": 70,
+    "barricade": 100
+   },
+   "onscreen": [
+    "PRIYA"
+   ],
+   "sfx": [
+    "relieved exhale"
+   ],
+   "music": "Z6 warmth",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S23",
+   "est_duration_s": 14.79,
+   "est_start": "2:57",
+   "start": 155.706,
+   "narration_s": 11.499,
+   "narration_offset": 0.2,
+   "dur": 12.149,
+   "audio": "10_Audio/narration/S23_v1.wav",
+   "shot_list": [
+    {
+     "id": "S23_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Torch finds a small girl in a school blazer between two wooden coffin crates, fudge in hand",
+     "start": 155.706,
+     "dur": 4.05
+    },
+    {
+     "id": "S23_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Character card: 'PRIYA · 12 · HID ON DAY 0'",
+     "start": 159.756,
+     "dur": 4.05
+    },
+    {
+     "id": "S23_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Flashback: Priya slipping away from a school line into the gallery",
+     "start": 163.805,
+     "dur": 4.05
+    }
+   ]
+  },
+  {
+   "chapter": "Day 7: the storage room",
+   "day": 7,
+   "type": "story",
+   "narration": "Three people now. The water maths gets worse. But Priya can climb anything, and she isn't scared of the dark.",
+   "shots": [
+    "Water HUD recalculates with a third person icon",
+    "Priya scrambling up a bookcase to grab a high box",
+    "Priya walking calmly into a dark corridor, torch off"
+   ],
+   "hud": {
+    "water": 55,
+    "food": 65,
+    "barricade": 100
+   },
+   "onscreen": [
+    "3 PEOPLE"
+   ],
+   "sfx": [
+    "HUD recalc tone"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S24",
+   "est_duration_s": 8.66,
+   "est_start": "3:12",
+   "start": 167.855,
+   "narration_s": 5.995,
+   "narration_offset": 0.2,
+   "dur": 6.645,
+   "audio": "10_Audio/narration/S24_v1.wav",
+   "shot_list": [
+    {
+     "id": "S24_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Water HUD recalculates with a third person icon",
+     "start": 167.855,
+     "dur": 2.215
+    },
+    {
+     "id": "S24_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya scrambling up a bookcase to grab a high box",
+     "start": 170.07,
+     "dur": 2.215
+    },
+    {
+     "id": "S24_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya walking calmly into a dark corridor, torch off",
+     "start": 172.285,
+     "dur": 2.215
+    }
+   ]
+  },
+  {
+   "chapter": "Day 7: the storage room",
+   "day": 8,
+   "type": "story",
+   "narration": "Day eight. Food maths. Three hundred bags of crisps sounds like a lot. Split three ways over thirty days, it's about three bags a day each. And almost nothing else.",
+   "shots": [
+    "Gift shop floor: crisps sorted into three piles",
+    "Calendar with '3 BAGS/DAY' written on each square",
+    "Priya sadly eating one crisp at a time",
+    "Hero doing sums on a gift-shop receipt"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 55,
+    "barricade": 100
+   },
+   "onscreen": [
+    "DAY 8",
+    "3 BAGS / DAY"
+   ],
+   "sfx": [
+    "crinkle",
+    "counter clicks"
+   ],
+   "music": "Z3 survival planning",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S25",
+   "est_duration_s": 12.74,
+   "est_start": "3:20",
+   "start": 174.5,
+   "narration_s": 9.685,
+   "narration_offset": 0.2,
+   "dur": 10.335,
+   "audio": "10_Audio/narration/S25_v1.wav",
+   "shot_list": [
+    {
+     "id": "S25_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Gift shop floor: crisps sorted into three piles",
+     "start": 174.5,
+     "dur": 2.584
+    },
+    {
+     "id": "S25_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Calendar with '3 BAGS/DAY' written on each square",
+     "start": 177.084,
+     "dur": 2.584
+    },
+    {
+     "id": "S25_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya sadly eating one crisp at a time",
+     "start": 179.668,
+     "dur": 2.584
+    },
+    {
+     "id": "S25_4",
+     "shot": 4,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero doing sums on a gift-shop receipt",
+     "start": 182.251,
+     "dur": 2.584
+    }
+   ]
+  },
+  {
+   "chapter": "Day 7: the storage room",
+   "day": 9,
+   "type": "story",
+   "narration": "Day nine. Priya squeezes into the air vent above the lobby and counts them. On Day One there were six at the glass. On Day Five, fifteen. Tonight, she stops counting at forty.",
+   "shots": [
+    "Priya crawling through a vent with a torch in her teeth",
+    "POV through the vent grille: the crowd behind the lobby glass",
+    "Overlay counter: 6 → 15 → 40",
+    "Priya backing out of the vent, eyes wide"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 55,
+    "barricade": 60
+   },
+   "onscreen": [
+    "DAY 9",
+    "6 → 15 → 40"
+   ],
+   "sfx": [
+    "vent scrape",
+    "counter ticks",
+    "groans"
+   ],
+   "music": "Z1 dread",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S26",
+   "est_duration_s": 13.97,
+   "est_start": "3:33",
+   "start": 184.835,
+   "narration_s": 11.029,
+   "narration_offset": 0.2,
+   "dur": 11.679,
+   "audio": "10_Audio/narration/S26_v1.wav",
+   "shot_list": [
+    {
+     "id": "S26_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya crawling through a vent with a torch in her teeth",
+     "start": 184.835,
+     "dur": 2.92
+    },
+    {
+     "id": "S26_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "POV through the vent grille: the crowd behind the lobby glass",
+     "start": 187.755,
+     "dur": 2.92
+    },
+    {
+     "id": "S26_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Overlay counter: 6 → 15 → 40",
+     "start": 190.675,
+     "dur": 2.92
+    },
+    {
+     "id": "S26_4",
+     "shot": 4,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya backing out of the vent, eyes wide",
+     "start": 193.594,
+     "dur": 2.92
+    }
+   ]
+  },
+  {
+   "chapter": "Day 10-11: the armour",
+   "day": 10,
+   "type": "story",
+   "narration": "Day ten. The front doors were never built for this. The glass starts to crack.",
+   "shots": [
+    "Lobby from inside: hands and faces pressed to the glass behind the shutter gaps",
+    "Crack spreading across the glass"
+   ],
+   "hud": {
+    "water": 55,
+    "food": 60,
+    "barricade": 40
+   },
+   "onscreen": [
+    "DAY 10",
+    "BARRICADE 40%"
+   ],
+   "sfx": [
+    "glass creak",
+    "groans"
+   ],
+   "music": "Z2 panic pulse",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S27",
+   "est_duration_s": 6.62,
+   "est_start": "3:47",
+   "start": 196.514,
+   "narration_s": 4.224,
+   "narration_offset": 0.2,
+   "dur": 4.874,
+   "audio": "10_Audio/narration/S27_v1.wav",
+   "shot_list": [
+    {
+     "id": "S27_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Lobby from inside: hands and faces pressed to the glass behind the shutter gaps",
+     "start": 196.514,
+     "dur": 2.437
+    },
+    {
+     "id": "S27_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Crack spreading across the glass",
+     "start": 198.951,
+     "dur": 2.437
+    }
+   ]
+  },
+  {
+   "chapter": "Day 10-11: the armour",
+   "day": 11,
+   "type": "story",
+   "narration": "Day eleven, the lobby falls. The dead pour in. The only way up is the grand staircase, and the only weapons are behind glass.",
+   "shots": [
+    "Glass bursts inward (no gore)",
+    "The dead flood the lobby",
+    "Hero running up the staircase toward a gallery sign 'MEDIEVAL HALL'",
+    "Okafor shoving Priya up the stairs ahead of him"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 60,
+    "barricade": 10
+   },
+   "onscreen": [
+    "DAY 11"
+   ],
+   "sfx": [
+    "glass shatter",
+    "crowd roar"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S28",
+   "est_duration_s": 10.3,
+   "est_start": "3:54",
+   "start": 201.388,
+   "narration_s": 8.021,
+   "narration_offset": 0.2,
+   "dur": 8.671,
+   "audio": "10_Audio/narration/S28_v1.wav",
+   "shot_list": [
+    {
+     "id": "S28_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Glass bursts inward (no gore)",
+     "start": 201.388,
+     "dur": 2.168
+    },
+    {
+     "id": "S28_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "The dead flood the lobby",
+     "start": 203.556,
+     "dur": 2.168
+    },
+    {
+     "id": "S28_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero running up the staircase toward a gallery sign 'MEDIEVAL HALL'",
+     "start": 205.724,
+     "dur": 2.168
+    },
+    {
+     "id": "S28_4",
+     "shot": 4,
+     "part": 0,
+     "parts": 1,
+     "desc": "Okafor shoving Priya up the stairs ahead of him",
+     "start": 207.891,
+     "dur": 2.168
+    }
+   ]
+  },
+  {
+   "chapter": "Day 10-11: the armour",
+   "day": 11,
+   "type": "story",
+   "narration": "So you break into the Medieval Hall and put on a full suit of plate armour.",
+   "shots": [
+    "Hero smashes a display case with a fire extinguisher",
+    "Speed-montage: buckling on armour piece by piece",
+    "Hero stands fully armoured, red scarf poking out, heroic pose"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 60,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "case smash",
+    "buckle clanks",
+    "heroic sting"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S29",
+   "est_duration_s": 7.03,
+   "est_start": "4:04",
+   "start": 210.059,
+   "narration_s": 4.309,
+   "narration_offset": 0.2,
+   "dur": 4.959,
+   "audio": "10_Audio/narration/S29_v1.wav",
+   "shot_list": [
+    {
+     "id": "S29_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero smashes a display case with a fire extinguisher",
+     "start": 210.059,
+     "dur": 1.653
+    },
+    {
+     "id": "S29_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Speed-montage: buckling on armour piece by piece",
+     "start": 211.712,
+     "dur": 1.653
+    },
+    {
+     "id": "S29_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero stands fully armoured, red scarf poking out, heroic pose",
+     "start": 213.365,
+     "dur": 1.653
+    }
+   ]
+  },
+  {
+   "chapter": "Day 10-11: the armour",
+   "day": 11,
+   "type": "fact",
+   "narration": "Big mistake. A fifteenth-century suit of field armour weighed thirty to fifty kilos. When scientists put volunteers in armour on treadmills, walking took more than twice the energy.",
+   "shots": [
+    "Hero takes two steps and wheezes",
+    "Fact card 'REAL': armoured figure on a treadmill with a breathing mask, energy bar doubling",
+    "Weight label '30-50 KG'",
+    "Hero's sweaty face inside the helmet, visor fogged",
+    "Armour plates clanking with every slow step"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 60,
+    "barricade": 10
+   },
+   "onscreen": [
+    "REAL",
+    "30-50 KG",
+    "2x ENERGY"
+   ],
+   "sfx": [
+    "clank steps",
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F4"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S30",
+   "est_duration_s": 11.93,
+   "est_start": "4:11",
+   "start": 215.018,
+   "narration_s": 11.243,
+   "narration_offset": 0.2,
+   "dur": 11.893,
+   "audio": "10_Audio/narration/S30_v1.wav",
+   "shot_list": [
+    {
+     "id": "S30_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero takes two steps and wheezes",
+     "start": 215.018,
+     "dur": 2.379
+    },
+    {
+     "id": "S30_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Fact card 'REAL': armoured figure on a treadmill with a breathing mask, energy bar doubling",
+     "start": 217.397,
+     "dur": 2.379
+    },
+    {
+     "id": "S30_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Weight label '30-50 KG'",
+     "start": 219.775,
+     "dur": 2.379
+    },
+    {
+     "id": "S30_4",
+     "shot": 4,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero's sweaty face inside the helmet, visor fogged",
+     "start": 222.154,
+     "dur": 2.379
+    },
+    {
+     "id": "S30_5",
+     "shot": 5,
+     "part": 0,
+     "parts": 1,
+     "desc": "Armour plates clanking with every slow step",
+     "start": 224.532,
+     "dur": 2.379
+    }
+   ]
+  },
+  {
+   "chapter": "Day 10-11: the armour",
+   "day": 11,
+   "type": "fact",
+   "narration": "One of those scientists even thinks exhausted, armoured knights may be one reason the French lost the Battle of Agincourt.",
+   "shots": [
+    "Quick illustrated inset: knights trudging through mud, exhausted",
+    "Muddy battlefield wide shot, English archers in light kit vs heavy knights",
+    "Back to the hero, bent over, wheezing"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 60,
+    "barricade": 10
+   },
+   "onscreen": [
+    "AGINCOURT, 1415"
+   ],
+   "sfx": [],
+   "music": null,
+   "sources": [
+    "F5"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S31",
+   "est_duration_s": 8.66,
+   "est_start": "4:23",
+   "start": 226.911,
+   "narration_s": 7.253,
+   "narration_offset": 0.2,
+   "dur": 7.903,
+   "audio": "10_Audio/narration/S31_v1.wav",
+   "shot_list": [
+    {
+     "id": "S31_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Quick illustrated inset: knights trudging through mud, exhausted",
+     "start": 226.911,
+     "dur": 2.634
+    },
+    {
+     "id": "S31_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Muddy battlefield wide shot, English archers in light kit vs heavy knights",
+     "start": 229.545,
+     "dur": 2.634
+    },
+    {
+     "id": "S31_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Back to the hero, bent over, wheezing",
+     "start": 232.18,
+     "dur": 2.634
+    }
+   ]
+  },
+  {
+   "chapter": "Day 10-11: the armour",
+   "day": 11,
+   "type": "story",
+   "narration": "Four minutes in, you can barely breathe. Mr. Okafor shouts up the stairs. \"Lose the legs!\"",
+   "shots": [
+    "Hero bent double at the top of the stairs",
+    "Okafor at the bottom of the upper flight, cupping his mouth"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 60,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "wheezing",
+    "shout"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S32",
+   "est_duration_s": 7.03,
+   "est_start": "4:32",
+   "start": 234.814,
+   "narration_s": 5.845,
+   "narration_offset": 0.2,
+   "dur": 6.495,
+   "audio": "10_Audio/narration/S32_v1.wav",
+   "shot_list": [
+    {
+     "id": "S32_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero bent double at the top of the stairs",
+     "start": 234.814,
+     "dur": 3.248
+    },
+    {
+     "id": "S32_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Okafor at the bottom of the upper flight, cupping his mouth",
+     "start": 238.062,
+     "dur": 3.248
+    }
+   ]
+  },
+  {
+   "chapter": "Day 10-11: the armour",
+   "day": 11,
+   "type": "story",
+   "narration": "You keep the helmet, the chest plate and the arm guards. Arms are what they grab. And you hold the staircase until the second shutter drops.",
+   "shots": [
+    "Leg armour clatters down the stairs",
+    "Hero, lighter, pushing back grabbing arms with armoured forearms",
+    "Priya hits a red button; a fire shutter slams down between hero and the horde"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 60,
+    "barricade": 70
+   },
+   "onscreen": [
+    "BARRICADE 70%"
+   ],
+   "sfx": [
+    "armour clatter",
+    "shutter slam"
+   ],
+   "music": "Z7 relief",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S33",
+   "est_duration_s": 11.11,
+   "est_start": "4:39",
+   "start": 241.309,
+   "narration_s": 8.149,
+   "narration_offset": 0.2,
+   "dur": 8.799,
+   "audio": "10_Audio/narration/S33_v1.wav",
+   "shot_list": [
+    {
+     "id": "S33_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Leg armour clatters down the stairs",
+     "start": 241.309,
+     "dur": 2.933
+    },
+    {
+     "id": "S33_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero, lighter, pushing back grabbing arms with armoured forearms",
+     "start": 244.242,
+     "dur": 2.933
+    },
+    {
+     "id": "S33_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya hits a red button; a fire shutter slams down between hero and the horde",
+     "start": 247.175,
+     "dur": 2.933
+    }
+   ]
+  },
+  {
+   "chapter": "Day 10-11: the armour",
+   "day": 11,
+   "type": "story",
+   "narration": "The velvet rope didn't stop them. The shutter did.",
+   "shots": [
+    "The velvet rope lying trampled on the floor; hero sits against the shutter, laughing breathlessly"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 60,
+    "barricade": 70
+   },
+   "onscreen": [],
+   "sfx": [
+    "exhale laugh"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S34",
+   "est_duration_s": 4.17,
+   "est_start": "4:50",
+   "start": 250.108,
+   "narration_s": 2.645,
+   "narration_offset": 0.2,
+   "dur": 3.295,
+   "audio": "10_Audio/narration/S34_v1.wav",
+   "shot_list": [
+    {
+     "id": "S34_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "The velvet rope lying trampled on the floor; hero sits against the shutter, laughing breathlessly",
+     "start": 250.108,
+     "dur": 3.295
+    }
+   ]
+  },
+  {
+   "chapter": "Day 10-11: the armour",
+   "day": 12,
+   "type": "story",
+   "narration": "Day twelve. The second floor is yours. The ground floor is theirs. All night you hear them below, walking past the dinosaurs and the Roman coins, going nowhere.",
+   "shots": [
+    "Cutaway floor plan: top floors lit blue (yours), ground floor red (theirs)",
+    "Night: figures drifting past glass cases downstairs",
+    "Hero lying awake on a gallery bench, staring at the ceiling",
+    "Close-up: a Roman coin case, a shadow passing over it"
+   ],
+   "hud": {
+    "water": 45,
+    "food": 55,
+    "barricade": 70
+   },
+   "onscreen": [
+    "DAY 12"
+   ],
+   "sfx": [
+    "distant shuffling",
+    "soft groans"
+   ],
+   "music": "Z4 tense quiet",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S35",
+   "est_duration_s": 11.93,
+   "est_start": "4:54",
+   "start": 253.403,
+   "narration_s": 9.685,
+   "narration_offset": 0.2,
+   "dur": 10.335,
+   "audio": "10_Audio/narration/S35_v1.wav",
+   "shot_list": [
+    {
+     "id": "S35_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Cutaway floor plan: top floors lit blue (yours), ground floor red (theirs)",
+     "start": 253.403,
+     "dur": 2.584
+    },
+    {
+     "id": "S35_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Night: figures drifting past glass cases downstairs",
+     "start": 255.987,
+     "dur": 2.584
+    },
+    {
+     "id": "S35_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero lying awake on a gallery bench, staring at the ceiling",
+     "start": 258.571,
+     "dur": 2.584
+    },
+    {
+     "id": "S35_4",
+     "shot": 4,
+     "part": 0,
+     "parts": 1,
+     "desc": "Close-up: a Roman coin case, a shadow passing over it",
+     "start": 261.154,
+     "dur": 2.584
+    }
+   ]
+  },
+  {
+   "chapter": "Day 10-11: the armour",
+   "day": 12,
+   "type": "story",
+   "narration": "Mr. Okafor can't sleep either. Thirty years he's guarded this building. \"Every night I walked past these things,\" he says. \"Never thought I'd need them.\"",
+   "shots": [
+    "Okafor sitting by a lantern, rubbing his knee",
+    "Okafor's torch passing over a shield, a spear, a sarcophagus",
+    "Priya asleep on his coat",
+    "Hero listening, sitting up"
+   ],
+   "hud": {
+    "water": 45,
+    "food": 55,
+    "barricade": 70
+   },
+   "onscreen": [],
+   "sfx": [
+    "lantern hiss"
+   ],
+   "music": "Z6 warmth",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S36",
+   "est_duration_s": 10.7,
+   "est_start": "5:06",
+   "start": 263.738,
+   "narration_s": 9.365,
+   "narration_offset": 0.2,
+   "dur": 10.015,
+   "audio": "10_Audio/narration/S36_v1.wav",
+   "shot_list": [
+    {
+     "id": "S36_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Okafor sitting by a lantern, rubbing his knee",
+     "start": 263.738,
+     "dur": 2.504
+    },
+    {
+     "id": "S36_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Okafor's torch passing over a shield, a spear, a sarcophagus",
+     "start": 266.242,
+     "dur": 2.504
+    },
+    {
+     "id": "S36_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya asleep on his coat",
+     "start": 268.746,
+     "dur": 2.504
+    },
+    {
+     "id": "S36_4",
+     "shot": 4,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero listening, sitting up",
+     "start": 271.249,
+     "dur": 2.504
+    }
+   ]
+  },
+  {
+   "chapter": "Day 14: the black knife",
+   "day": 14,
+   "type": "rehook",
+   "narration": "Day fourteen. Priya comes back from the café white as a ghost. There's one inside. Right next to the water.",
+   "shots": [
+    "Priya running into frame, pale",
+    "Through the café door porthole: one shambling figure beside the water pots"
+   ],
+   "hud": {
+    "water": 35,
+    "food": 50,
+    "barricade": 70
+   },
+   "onscreen": [
+    "DAY 14"
+   ],
+   "sfx": [
+    "footsteps",
+    "low growl"
+   ],
+   "music": "Z1 dread",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S37",
+   "est_duration_s": 8.66,
+   "est_start": "5:17",
+   "start": 273.753,
+   "narration_s": 6.485,
+   "narration_offset": 0.2,
+   "dur": 7.135,
+   "audio": "10_Audio/narration/S37_v1.wav",
+   "shot_list": [
+    {
+     "id": "S37_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya running into frame, pale",
+     "start": 273.753,
+     "dur": 3.568
+    },
+    {
+     "id": "S37_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Through the café door porthole: one shambling figure beside the water pots",
+     "start": 277.321,
+     "dur": 3.568
+    }
+   ]
+  },
+  {
+   "chapter": "Day 14: the black knife",
+   "day": 14,
+   "type": "story",
+   "narration": "The display swords are blunt. Too heavy. Too loud. You need something silent and sharp.",
+   "shots": [
+    "Hero lifts a huge display sword, it clanks on the floor",
+    "Hero shushes himself"
+   ],
+   "hud": {
+    "water": 35,
+    "food": 50,
+    "barricade": 70
+   },
+   "onscreen": [],
+   "sfx": [
+    "heavy clank"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S38",
+   "est_duration_s": 6.62,
+   "est_start": "5:25",
+   "start": 280.888,
+   "narration_s": 5.035,
+   "narration_offset": 0.2,
+   "dur": 5.685,
+   "audio": "10_Audio/narration/S38_v1.wav",
+   "shot_list": [
+    {
+     "id": "S38_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero lifts a huge display sword, it clanks on the floor",
+     "start": 280.888,
+     "dur": 2.843
+    },
+    {
+     "id": "S38_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero shushes himself",
+     "start": 283.731,
+     "dur": 2.843
+    }
+   ]
+  },
+  {
+   "chapter": "Day 14: the black knife",
+   "day": 14,
+   "type": "story",
+   "narration": "Priya points at a case in the Aztec gallery. A small black knife.",
+   "shots": [
+    "Priya pointing, torchlight on a glass case",
+    "Close-up: a glossy black obsidian blade on a stand"
+   ],
+   "hud": {
+    "water": 35,
+    "food": 50,
+    "barricade": 70
+   },
+   "onscreen": [],
+   "sfx": [
+    "soft shimmer"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S39",
+   "est_duration_s": 5.81,
+   "est_start": "5:32",
+   "start": 286.573,
+   "narration_s": 3.904,
+   "narration_offset": 0.2,
+   "dur": 4.554,
+   "audio": "10_Audio/narration/S39_v1.wav",
+   "shot_list": [
+    {
+     "id": "S39_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya pointing, torchlight on a glass case",
+     "start": 286.573,
+     "dur": 2.277
+    },
+    {
+     "id": "S39_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Close-up: a glossy black obsidian blade on a stand",
+     "start": 288.85,
+     "dur": 2.277
+    }
+   ]
+  },
+  {
+   "chapter": "Day 14: the black knife",
+   "day": 14,
+   "type": "fact",
+   "narration": "Obsidian. Volcanic glass. A fresh obsidian edge can be just a few nanometres thick, finer than a steel surgical scalpel. Some surgeons still use obsidian blades today.",
+   "shots": [
+    "Fact card 'REAL': microscope comparison, jagged steel edge vs smooth obsidian edge",
+    "Label '~3 NANOMETRES'",
+    "Aztec gallery wall label beside the blade, torchlight"
+   ],
+   "hud": {
+    "water": 35,
+    "food": 50,
+    "barricade": 70
+   },
+   "onscreen": [
+    "REAL",
+    "~3 nm EDGE"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F6"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S40",
+   "est_duration_s": 11.52,
+   "est_start": "5:38",
+   "start": 291.127,
+   "narration_s": 11.264,
+   "narration_offset": 0.2,
+   "dur": 11.914,
+   "audio": "10_Audio/narration/S40_v1.wav",
+   "shot_list": [
+    {
+     "id": "S40_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Fact card 'REAL': microscope comparison, jagged steel edge vs smooth obsidian edge",
+     "start": 291.127,
+     "dur": 3.971
+    },
+    {
+     "id": "S40_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Label '~3 NANOMETRES'",
+     "start": 295.098,
+     "dur": 3.971
+    },
+    {
+     "id": "S40_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Aztec gallery wall label beside the blade, torchlight",
+     "start": 299.07,
+     "dur": 3.971
+    }
+   ]
+  },
+  {
+   "chapter": "Day 14: the black knife",
+   "day": 14,
+   "type": "story",
+   "narration": "But it's glass. Hit anything hard and it shatters. You get one chance.",
+   "shots": [
+    "Hero holds the blade up to the light; a hairline reflection",
+    "Café door, slowly opening"
+   ],
+   "hud": {
+    "water": 35,
+    "food": 50,
+    "barricade": 70
+   },
+   "onscreen": [
+    "1 CHANCE"
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S41",
+   "est_duration_s": 5.81,
+   "est_start": "5:49",
+   "start": 303.041,
+   "narration_s": 3.883,
+   "narration_offset": 0.2,
+   "dur": 4.533,
+   "audio": "10_Audio/narration/S41_v1.wav",
+   "shot_list": [
+    {
+     "id": "S41_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero holds the blade up to the light; a hairline reflection",
+     "start": 303.041,
+     "dur": 2.267
+    },
+    {
+     "id": "S41_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Café door, slowly opening",
+     "start": 305.308,
+     "dur": 2.267
+    }
+   ]
+  },
+  {
+   "chapter": "Day 14: the black knife",
+   "day": 14,
+   "type": "story",
+   "narration": "You take it. And the café is yours again.",
+   "shots": [
+    "Cut away to the outside of the café door: a shadow lunges, one thud (no on-screen violence)",
+    "Hero steps out, blade intact, gives Priya a thumbs up"
+   ],
+   "hud": {
+    "water": 45,
+    "food": 50,
+    "barricade": 70
+   },
+   "onscreen": [],
+   "sfx": [
+    "single thud",
+    "silence",
+    "Priya cheers"
+   ],
+   "music": "Z7 relief",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S42",
+   "est_duration_s": 4.17,
+   "est_start": "5:55",
+   "start": 307.574,
+   "narration_s": 2.389,
+   "narration_offset": 0.2,
+   "dur": 3.039,
+   "audio": "10_Audio/narration/S42_v1.wav",
+   "shot_list": [
+    {
+     "id": "S42_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Cut away to the outside of the café door: a shadow lunges, one thud (no on-screen violence)",
+     "start": 307.574,
+     "dur": 1.52
+    },
+    {
+     "id": "S42_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero steps out, blade intact, gives Priya a thumbs up",
+     "start": 309.094,
+     "dur": 1.52
+    }
+   ]
+  },
+  {
+   "chapter": "Day 17-21: dry",
+   "day": 17,
+   "type": "story",
+   "narration": "Day seventeen. Mr. Okafor's knee finally gives out on the stairs. \"Leave me on the second floor,\" he says. \"I'll hold the door.\"",
+   "shots": [
+    "Okafor collapses on a step, clutching his knee",
+    "Okafor, determined, gripping a museum halberd"
+   ],
+   "hud": {
+    "water": 40,
+    "food": 45,
+    "barricade": 65
+   },
+   "onscreen": [
+    "DAY 17"
+   ],
+   "sfx": [
+    "thud",
+    "groan"
+   ],
+   "music": "Z6 warmth (sad)",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S43",
+   "est_duration_s": 9.89,
+   "est_start": "5:59",
+   "start": 310.613,
+   "narration_s": 8.085,
+   "narration_offset": 0.2,
+   "dur": 8.735,
+   "audio": "10_Audio/narration/S43_v1.wav",
+   "shot_list": [
+    {
+     "id": "S43_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Okafor collapses on a step, clutching his knee",
+     "start": 310.613,
+     "dur": 4.367
+    },
+    {
+     "id": "S43_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Okafor, determined, gripping a museum halberd",
+     "start": 314.981,
+     "dur": 4.367
+    }
+   ]
+  },
+  {
+   "chapter": "Day 17-21: dry",
+   "day": 17,
+   "type": "choice",
+   "narration": "Leave him where he can fight? Or carry him with you?",
+   "shots": [
+    "Choice cards: A 'LEAVE HIM TO HOLD THE DOOR' / B 'CARRY HIM'"
+   ],
+   "hud": {
+    "water": 40,
+    "food": 45,
+    "barricade": 65
+   },
+   "onscreen": [
+    "A: LEAVE HIM",
+    "B: CARRY HIM"
+   ],
+   "sfx": [
+    "clock tick x2"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 2.0,
+   "id": "S44",
+   "est_duration_s": 6.99,
+   "est_start": "6:09",
+   "start": 319.348,
+   "narration_s": 2.411,
+   "narration_offset": 0.2,
+   "dur": 5.061,
+   "audio": "10_Audio/narration/S44_v1.wav",
+   "shot_list": [
+    {
+     "id": "S44_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Choice cards: A 'LEAVE HIM TO HOLD THE DOOR' / B 'CARRY HIM'",
+     "start": 319.348,
+     "dur": 2.53
+    },
+    {
+     "id": "S44_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Choice cards: A 'LEAVE HIM TO HOLD THE DOOR' / B 'CARRY HIM'",
+     "start": 321.879,
+     "dur": 2.53
+    }
+   ]
+  },
+  {
+   "chapter": "Day 17-21: dry",
+   "day": 17,
+   "type": "story",
+   "narration": "You carry him. Priya carries his torch.",
+   "shots": [
+    "Hero hauls Okafor's arm over his shoulder",
+    "Priya leading with the torch held high"
+   ],
+   "hud": {
+    "water": 40,
+    "food": 45,
+    "barricade": 65
+   },
+   "onscreen": [],
+   "sfx": [
+    "grunt",
+    "footsteps"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S45",
+   "est_duration_s": 3.36,
+   "est_start": "6:16",
+   "start": 324.409,
+   "narration_s": 2.027,
+   "narration_offset": 0.2,
+   "dur": 2.677,
+   "audio": "10_Audio/narration/S45_v1.wav",
+   "shot_list": [
+    {
+     "id": "S45_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero hauls Okafor's arm over his shoulder",
+     "start": 324.409,
+     "dur": 1.339
+    },
+    {
+     "id": "S45_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya leading with the torch held high",
+     "start": 325.748,
+     "dur": 1.339
+    }
+   ]
+  },
+  {
+   "chapter": "Day 17-21: dry",
+   "day": 19,
+   "type": "story",
+   "narration": "Day nineteen. The crisps are gone. In the twentieth-century gallery there's a glass case of old wartime ration tins, sealed for decades. You look at them for a long time. You don't risk it.",
+   "shots": [
+    "Empty crisp packets on the floor",
+    "Glass case of dented old tins, museum label",
+    "Hero's stomach growls; he walks away from the case",
+    "Close-up of a faded label on a ration tin"
+   ],
+   "hud": {
+    "water": 40,
+    "food": 15,
+    "barricade": 65
+   },
+   "onscreen": [
+    "DAY 19",
+    "FOOD 15%"
+   ],
+   "sfx": [
+    "stomach growl"
+   ],
+   "music": "Z5 lonely",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S46",
+   "est_duration_s": 14.38,
+   "est_start": "6:19",
+   "start": 327.086,
+   "narration_s": 11.413,
+   "narration_offset": 0.2,
+   "dur": 12.063,
+   "audio": "10_Audio/narration/S46_v1.wav",
+   "shot_list": [
+    {
+     "id": "S46_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Empty crisp packets on the floor",
+     "start": 327.086,
+     "dur": 3.016
+    },
+    {
+     "id": "S46_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Glass case of dented old tins, museum label",
+     "start": 330.102,
+     "dur": 3.016
+    },
+    {
+     "id": "S46_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero's stomach growls; he walks away from the case",
+     "start": 333.118,
+     "dur": 3.016
+    },
+    {
+     "id": "S46_4",
+     "shot": 4,
+     "part": 0,
+     "parts": 1,
+     "desc": "Close-up of a faded label on a ration tin",
+     "start": 336.133,
+     "dur": 3.016
+    }
+   ]
+  },
+  {
+   "chapter": "Day 17-21: dry",
+   "day": 20,
+   "type": "story",
+   "narration": "So Priya raids the staff kitchen the dead walked straight past. Two jars of peanut butter. A tin of biscuits. A bag of rice. A week, if you're careful.",
+   "shots": [
+    "Priya slipping along a corridor in socks",
+    "Staff kitchen cupboard: two jars, a biscuit tin, a rice bag",
+    "Three people sharing peanut butter off spoons",
+    "Priya freezing as a figure shuffles past the kitchen door"
+   ],
+   "hud": {
+    "water": 40,
+    "food": 40,
+    "barricade": 65
+   },
+   "onscreen": [
+    "+7 DAYS FOOD"
+   ],
+   "sfx": [
+    "cupboard creak",
+    "spoon clinks"
+   ],
+   "music": "Z7 relief",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S47",
+   "est_duration_s": 12.34,
+   "est_start": "6:34",
+   "start": 339.149,
+   "narration_s": 9.749,
+   "narration_offset": 0.2,
+   "dur": 10.399,
+   "audio": "10_Audio/narration/S47_v1.wav",
+   "shot_list": [
+    {
+     "id": "S47_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya slipping along a corridor in socks",
+     "start": 339.149,
+     "dur": 2.6
+    },
+    {
+     "id": "S47_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Staff kitchen cupboard: two jars, a biscuit tin, a rice bag",
+     "start": 341.749,
+     "dur": 2.6
+    },
+    {
+     "id": "S47_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Three people sharing peanut butter off spoons",
+     "start": 344.349,
+     "dur": 2.6
+    },
+    {
+     "id": "S47_4",
+     "shot": 4,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya freezing as a figure shuffles past the kitchen door",
+     "start": 346.948,
+     "dur": 2.6
+    }
+   ]
+  },
+  {
+   "chapter": "Day 17-21: dry",
+   "day": 21,
+   "type": "story",
+   "narration": "Day twenty-one. The rain stops. The tank under the courtyard is almost dry. Fourteen litres left. Three people. Barely a day.",
+   "shots": [
+    "Bucket scraping the bottom of the cistern",
+    "Water HUD blinking red",
+    "Three cups, one inch of water each"
+   ],
+   "hud": {
+    "water": 8,
+    "food": 35,
+    "barricade": 60
+   },
+   "onscreen": [
+    "DAY 21",
+    "14 L LEFT"
+   ],
+   "sfx": [
+    "scrape",
+    "alarm beep"
+   ],
+   "music": "Z2 panic pulse",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S48",
+   "est_duration_s": 9.07,
+   "est_start": "6:46",
+   "start": 349.548,
+   "narration_s": 8.085,
+   "narration_offset": 0.2,
+   "dur": 8.735,
+   "audio": "10_Audio/narration/S48_v1.wav",
+   "shot_list": [
+    {
+     "id": "S48_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Bucket scraping the bottom of the cistern",
+     "start": 349.548,
+     "dur": 2.912
+    },
+    {
+     "id": "S48_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Water HUD blinking red",
+     "start": 352.46,
+     "dur": 2.912
+    },
+    {
+     "id": "S48_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Three cups, one inch of water each",
+     "start": 355.371,
+     "dur": 2.912
+    }
+   ]
+  },
+  {
+   "chapter": "Day 17-21: dry",
+   "day": 21,
+   "type": "story",
+   "narration": "Priya finds the answer on the roof. Rain caught in the gutters of the glass dome, a few centimetres deep, all the way round. You boil every drop.",
+   "shots": [
+    "Priya on the roof waving down through the dome glass",
+    "Gutter ring around the dome glinting with water",
+    "Pot boiling on the gas hob again"
+   ],
+   "hud": {
+    "water": 40,
+    "food": 35,
+    "barricade": 60
+   },
+   "onscreen": [],
+   "sfx": [
+    "wind",
+    "bubbling"
+   ],
+   "music": "Z5 discovery",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S49",
+   "est_duration_s": 11.93,
+   "est_start": "6:55",
+   "start": 358.283,
+   "narration_s": 9.28,
+   "narration_offset": 0.2,
+   "dur": 9.93,
+   "audio": "10_Audio/narration/S49_v1.wav",
+   "shot_list": [
+    {
+     "id": "S49_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya on the roof waving down through the dome glass",
+     "start": 358.283,
+     "dur": 3.31
+    },
+    {
+     "id": "S49_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Gutter ring around the dome glinting with water",
+     "start": 361.593,
+     "dur": 3.31
+    },
+    {
+     "id": "S49_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Pot boiling on the gas hob again",
+     "start": 364.903,
+     "dur": 3.31
+    }
+   ]
+  },
+  {
+   "chapter": "Day 24: the signal",
+   "day": 24,
+   "type": "rehook",
+   "narration": "Day twenty-four. A new alert on the phones. Rooftop pick-ups confirmed. Day thirty, six a.m. Signal with fire or smoke, or they fly past.",
+   "shots": [
+    "Phone alert close-up: 'DAY 30, 06:00. SIGNAL WITH FIRE OR SMOKE.'",
+    "Three faces lit by the phone",
+    "Hero marking '6:00' on the wall with charcoal"
+   ],
+   "hud": {
+    "water": 40,
+    "food": 30,
+    "barricade": 55
+   },
+   "onscreen": [
+    "DAY 24",
+    "6:00 AM"
+   ],
+   "sfx": [
+    "phone buzz"
+   ],
+   "music": "Z3 survival planning",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S50",
+   "est_duration_s": 10.7,
+   "est_start": "7:07",
+   "start": 368.213,
+   "narration_s": 9.92,
+   "narration_offset": 0.2,
+   "dur": 10.57,
+   "audio": "10_Audio/narration/S50_v1.wav",
+   "shot_list": [
+    {
+     "id": "S50_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Phone alert close-up: 'DAY 30, 06:00. SIGNAL WITH FIRE OR SMOKE.'",
+     "start": 368.213,
+     "dur": 3.523
+    },
+    {
+     "id": "S50_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Three faces lit by the phone",
+     "start": 371.736,
+     "dur": 3.523
+    },
+    {
+     "id": "S50_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero marking '6:00' on the wall with charcoal",
+     "start": 375.26,
+     "dur": 3.523
+    }
+   ]
+  },
+  {
+   "chapter": "Day 24: the signal",
+   "day": 24,
+   "type": "story",
+   "narration": "You're in a building full of things that burn. But it's a museum. Every one of them is history.",
+   "shots": [
+    "Wide pan through galleries: a wooden ship model, old flags, painted chairs, a tapestry",
+    "Hero looks conflicted"
+   ],
+   "hud": {
+    "water": 40,
+    "food": 30,
+    "barricade": 55
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S51",
+   "est_duration_s": 8.26,
+   "est_start": "7:18",
+   "start": 378.783,
+   "narration_s": 5.163,
+   "narration_offset": 0.2,
+   "dur": 5.813,
+   "audio": "10_Audio/narration/S51_v1.wav",
+   "shot_list": [
+    {
+     "id": "S51_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Wide pan through galleries: a wooden ship model, old flags, painted chairs, a tapestry",
+     "start": 378.783,
+     "dur": 2.907
+    },
+    {
+     "id": "S51_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero looks conflicted",
+     "start": 381.69,
+     "dur": 2.907
+    }
+   ]
+  },
+  {
+   "chapter": "Day 24: the signal",
+   "day": 24,
+   "type": "choice",
+   "narration": "Burn a three-hundred-year-old ship model to save three lives? Or a pile of gift-shop T-shirts that might not light at all?",
+   "shots": [
+    "Choice cards: A 'THE SHIP MODEL' / B 'GIFT-SHOP T-SHIRTS'",
+    "Priya holding up a T-shirt reading 'I LOVE HISTORY'",
+    "Close-up of the ship model's tiny painted sailors"
+   ],
+   "hud": {
+    "water": 40,
+    "food": 30,
+    "barricade": 55
+   },
+   "onscreen": [
+    "A: THE SHIP",
+    "B: THE T-SHIRTS"
+   ],
+   "sfx": [
+    "clock tick x2"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 2.0,
+   "id": "S52",
+   "est_duration_s": 11.07,
+   "est_start": "7:26",
+   "start": 384.596,
+   "narration_s": 7.68,
+   "narration_offset": 0.2,
+   "dur": 10.33,
+   "audio": "10_Audio/narration/S52_v1.wav",
+   "shot_list": [
+    {
+     "id": "S52_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Choice cards: A 'THE SHIP MODEL' / B 'GIFT-SHOP T-SHIRTS'",
+     "start": 384.596,
+     "dur": 4.777
+    },
+    {
+     "id": "S52_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya holding up a T-shirt reading 'I LOVE HISTORY'",
+     "start": 389.373,
+     "dur": 2.777
+    },
+    {
+     "id": "S52_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Close-up of the ship model's tiny painted sailors",
+     "start": 392.149,
+     "dur": 2.777
+    }
+   ]
+  },
+  {
+   "chapter": "Day 24: the signal",
+   "day": 24,
+   "type": "story",
+   "narration": "You burn the T-shirts first. Then the café chairs. Then, last of all, the ship.",
+   "shots": [
+    "Test fire on the roof: T-shirts smoulder",
+    "Café chairs stacked",
+    "Hero carrying the ship model up the ladder, apologetic face"
+   ],
+   "hud": {
+    "water": 40,
+    "food": 30,
+    "barricade": 55
+   },
+   "onscreen": [],
+   "sfx": [
+    "crackle"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S53",
+   "est_duration_s": 6.62,
+   "est_start": "7:37",
+   "start": 394.926,
+   "narration_s": 4.373,
+   "narration_offset": 0.2,
+   "dur": 5.023,
+   "audio": "10_Audio/narration/S53_v1.wav",
+   "shot_list": [
+    {
+     "id": "S53_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Test fire on the roof: T-shirts smoulder",
+     "start": 394.926,
+     "dur": 1.674
+    },
+    {
+     "id": "S53_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Café chairs stacked",
+     "start": 396.6,
+     "dur": 1.674
+    },
+    {
+     "id": "S53_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero carrying the ship model up the ladder, apologetic face",
+     "start": 398.275,
+     "dur": 1.674
+    }
+   ]
+  },
+  {
+   "chapter": "Day 27-30: the roof",
+   "day": 27,
+   "type": "story",
+   "narration": "Day twenty-seven. The dead find the staff stairwell. The roof hatch is the last door left.",
+   "shots": [
+    "Stairwell below crowded with climbing figures",
+    "The roof hatch: one bolt, rattling"
+   ],
+   "hud": {
+    "water": 35,
+    "food": 25,
+    "barricade": 20
+   },
+   "onscreen": [
+    "DAY 27",
+    "BARRICADE 20%"
+   ],
+   "sfx": [
+    "groans",
+    "bolt rattle"
+   ],
+   "music": "Z1 dread",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S54",
+   "est_duration_s": 7.03,
+   "est_start": "7:44",
+   "start": 399.949,
+   "narration_s": 5.227,
+   "narration_offset": 0.2,
+   "dur": 5.877,
+   "audio": "10_Audio/narration/S54_v1.wav",
+   "shot_list": [
+    {
+     "id": "S54_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Stairwell below crowded with climbing figures",
+     "start": 399.949,
+     "dur": 2.939
+    },
+    {
+     "id": "S54_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "The roof hatch: one bolt, rattling",
+     "start": 402.888,
+     "dur": 2.939
+    }
+   ]
+  },
+  {
+   "chapter": "Day 27-30: the roof",
+   "day": 29,
+   "type": "story",
+   "narration": "Day twenty-nine. You drag everything up. The water. The fire. The armour. Mr. Okafor.",
+   "shots": [
+    "Rope hauling the water pot up",
+    "Fire pile on the roof",
+    "Helmet and chest plate thrown up",
+    "Hero and Priya pulling Okafor through the hatch"
+   ],
+   "hud": {
+    "water": 30,
+    "food": 20,
+    "barricade": 20
+   },
+   "onscreen": [
+    "DAY 29"
+   ],
+   "sfx": [
+    "rope creak",
+    "grunts"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S55",
+   "est_duration_s": 6.21,
+   "est_start": "7:51",
+   "start": 405.826,
+   "narration_s": 5.333,
+   "narration_offset": 0.2,
+   "dur": 5.983,
+   "audio": "10_Audio/narration/S55_v1.wav",
+   "shot_list": [
+    {
+     "id": "S55_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Rope hauling the water pot up",
+     "start": 405.826,
+     "dur": 1.496
+    },
+    {
+     "id": "S55_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Fire pile on the roof",
+     "start": 407.322,
+     "dur": 1.496
+    },
+    {
+     "id": "S55_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Helmet and chest plate thrown up",
+     "start": 408.818,
+     "dur": 1.496
+    },
+    {
+     "id": "S55_4",
+     "shot": 4,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero and Priya pulling Okafor through the hatch",
+     "start": 410.313,
+     "dur": 1.496
+    }
+   ]
+  },
+  {
+   "chapter": "Day 27-30: the roof",
+   "day": 30,
+   "type": "story",
+   "narration": "Day thirty. Five fifty-eight a.m. The hatch is shaking. You light the fire.",
+   "shots": [
+    "Dawn roof, grey sky",
+    "Hatch bouncing under blows, hero sitting on it",
+    "Priya lights the pile; black smoke surges",
+    "Okafor bracing the hatch with the halberd"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 20,
+    "barricade": 5
+   },
+   "onscreen": [
+    "DAY 30",
+    "5:58 AM"
+   ],
+   "sfx": [
+    "hatch bangs",
+    "fire whoomp"
+   ],
+   "music": "Z8 climax build",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S56",
+   "est_duration_s": 6.21,
+   "est_start": "7:57",
+   "start": 411.809,
+   "narration_s": 4.331,
+   "narration_offset": 0.2,
+   "dur": 4.981,
+   "audio": "10_Audio/narration/S56_v1.wav",
+   "shot_list": [
+    {
+     "id": "S56_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Dawn roof, grey sky",
+     "start": 411.809,
+     "dur": 1.245
+    },
+    {
+     "id": "S56_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hatch bouncing under blows, hero sitting on it",
+     "start": 413.054,
+     "dur": 1.245
+    },
+    {
+     "id": "S56_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya lights the pile; black smoke surges",
+     "start": 414.3,
+     "dur": 1.245
+    },
+    {
+     "id": "S56_4",
+     "shot": 4,
+     "part": 0,
+     "parts": 1,
+     "desc": "Okafor bracing the hatch with the halberd",
+     "start": 415.545,
+     "dur": 1.245
+    }
+   ]
+  },
+  {
+   "chapter": "Day 27-30: the roof",
+   "day": 30,
+   "type": "story",
+   "narration": "Black smoke climbs into a grey sky. And then, rotors.",
+   "shots": [
+    "Smoke column from far away",
+    "A helicopter silhouette turning toward the smoke"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 20,
+    "barricade": 5
+   },
+   "onscreen": [],
+   "sfx": [
+    "rotor thump fades in"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S57",
+   "est_duration_s": 4.58,
+   "est_start": "8:03",
+   "start": 416.79,
+   "narration_s": 3.285,
+   "narration_offset": 0.2,
+   "dur": 3.935,
+   "audio": "10_Audio/narration/S57_v1.wav",
+   "shot_list": [
+    {
+     "id": "S57_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Smoke column from far away",
+     "start": 416.79,
+     "dur": 1.968
+    },
+    {
+     "id": "S57_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "A helicopter silhouette turning toward the smoke",
+     "start": 418.757,
+     "dur": 1.968
+    }
+   ]
+  },
+  {
+   "chapter": "Day 27-30: the roof",
+   "day": 30,
+   "type": "story",
+   "narration": "Priya goes first. Then Mr. Okafor. You climb in last, still wearing a medieval helmet.",
+   "shots": [
+    "Priya pulled aboard",
+    "Okafor lifted in",
+    "Hero climbs in, helmet on, as the hatch bursts open behind him"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 20,
+    "barricade": 0
+   },
+   "onscreen": [],
+   "sfx": [
+    "rotor roar",
+    "hatch burst"
+   ],
+   "music": "Z8 peak",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S58",
+   "est_duration_s": 6.62,
+   "est_start": "8:08",
+   "start": 420.725,
+   "narration_s": 5.653,
+   "narration_offset": 0.2,
+   "dur": 6.303,
+   "audio": "10_Audio/narration/S58_v1.wav",
+   "shot_list": [
+    {
+     "id": "S58_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Priya pulled aboard",
+     "start": 420.725,
+     "dur": 2.101
+    },
+    {
+     "id": "S58_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Okafor lifted in",
+     "start": 422.826,
+     "dur": 2.101
+    },
+    {
+     "id": "S58_3",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero climbs in, helmet on, as the hatch bursts open behind him",
+     "start": 424.927,
+     "dur": 2.101
+    }
+   ]
+  },
+  {
+   "chapter": "Day 27-30: the roof",
+   "day": 30,
+   "type": "rehook",
+   "narration": "As you lift off, Priya grabs your arm and points down through the glass dome.",
+   "shots": [
+    "Helicopter rising; Priya's face pressed to the window, pointing",
+    "Wide: the helicopter rising over the museum dome, smoke trailing"
+   ],
+   "hud": null,
+   "onscreen": [],
+   "sfx": [
+    "rotor"
+   ],
+   "music": "Z9 cliffhanger",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S59",
+   "est_duration_s": 6.62,
+   "est_start": "8:14",
+   "start": 427.028,
+   "narration_s": 4.224,
+   "narration_offset": 0.2,
+   "dur": 4.874,
+   "audio": "10_Audio/narration/S59_v1.wav",
+   "shot_list": [
+    {
+     "id": "S59_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Helicopter rising; Priya's face pressed to the window, pointing",
+     "start": 427.028,
+     "dur": 2.437
+    },
+    {
+     "id": "S59_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Wide: the helicopter rising over the museum dome, smoke trailing",
+     "start": 429.465,
+     "dur": 2.437
+    }
+   ]
+  },
+  {
+   "chapter": "Day 27-30: the roof",
+   "day": 30,
+   "type": "rehook",
+   "narration": "Down in the basement archive, where all this started, a light just switched on. Someone else is still in the museum.",
+   "shots": [
+    "Zoom down through the dome into the building, to a basement window",
+    "A desk lamp clicks on in the archive; a shadow passes"
+   ],
+   "hud": null,
+   "onscreen": [
+    "SOMEONE ELSE IS INSIDE"
+   ],
+   "sfx": [
+    "lamp click",
+    "stinger"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S60",
+   "est_duration_s": 9.07,
+   "est_start": "8:21",
+   "start": 431.902,
+   "narration_s": 6.656,
+   "narration_offset": 0.2,
+   "dur": 7.306,
+   "audio": "10_Audio/narration/S60_v1.wav",
+   "shot_list": [
+    {
+     "id": "S60_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Zoom down through the dome into the building, to a basement window",
+     "start": 431.902,
+     "dur": 3.653
+    },
+    {
+     "id": "S60_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "A desk lamp clicks on in the archive; a shadow passes",
+     "start": 435.555,
+     "dur": 3.653
+    }
+   ]
+  },
+  {
+   "chapter": "End",
+   "day": null,
+   "type": "outro",
+   "narration": "So be honest. Would you have opened that storage room door on Day Seven? Tell me in the comments.",
+   "shots": [
+    "Hero in the helicopter, helmet off, looking at camera",
+    "Choice cards A/B from Day 7 reappear small"
+   ],
+   "hud": null,
+   "onscreen": [
+    "A or B?"
+   ],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S61",
+   "est_duration_s": 8.26,
+   "est_start": "8:30",
+   "start": 439.208,
+   "narration_s": 5.461,
+   "narration_offset": 0.2,
+   "dur": 6.111,
+   "audio": "10_Audio/narration/S61_v1.wav",
+   "shot_list": [
+    {
+     "id": "S61_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Hero in the helicopter, helmet off, looking at camera",
+     "start": 439.208,
+     "dur": 3.056
+    },
+    {
+     "id": "S61_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Choice cards A/B from Day 7 reappear small",
+     "start": 442.264,
+     "dur": 3.056
+    }
+   ]
+  },
+  {
+   "chapter": "End",
+   "day": null,
+   "type": "outro",
+   "narration": "Next time: Zombie Outbreak, Episode Two. Back into the museum.",
+   "shots": [
+    "Basement archive door slowly opening",
+    "End screen 20 s: next-episode slot, subscribe slot, museum at night behind"
+   ],
+   "hud": null,
+   "onscreen": [
+    "NEXT: EP. 2"
+   ],
+   "sfx": [
+    "title hit"
+   ],
+   "music": "Z9 end-screen loop",
+   "sources": [],
+   "pause_after_s": 20.0,
+   "id": "S62",
+   "est_duration_s": 24.58,
+   "est_start": "8:38",
+   "start": 445.319,
+   "narration_s": 3.755,
+   "narration_offset": 0.2,
+   "dur": 24.405,
+   "audio": "10_Audio/narration/S62_v1.wav",
+   "shot_list": [
+    {
+     "id": "S62_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Basement archive door slowly opening",
+     "start": 445.319,
+     "dur": 2.203
+    },
+    {
+     "id": "S62_2",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "End screen 20 s: next-episode slot, subscribe slot, museum at night behind",
+     "start": 447.522,
+     "dur": 2.203
+    },
+    {
+     "id": "S62_end",
+     "shot": 3,
+     "part": 0,
+     "parts": 1,
+     "desc": "End screen (exempt hold)",
+     "start": 449.724,
+     "dur": 20.0,
+     "exempt": true
+    }
+   ]
+  }
+ ]
+}

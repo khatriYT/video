@@ -52,9 +52,11 @@ class Light:
 
 
 class Canvas:
-    def __init__(self, W=1920, H=1080, S=2, seed=1):
+    def __init__(self, W=1920, H=1080, S=2, seed=1, transparent=False):
+        """transparent=True: an actor layer. img is then premultiplied colour and self.alpha tracks coverage."""
         self.W, self.H, self.S = W, H, S
         self.img = np.zeros((H * S, W * S, 3), np.float32)
+        self.alpha = np.zeros((H * S, W * S), np.float32) if transparent else None
         self.rnd = random.Random(seed)
 
     # ---------------------------------------------------------------- masks
@@ -116,6 +118,14 @@ class Canvas:
                 d.rounded_rectangle([T(x0_, y0_), T(x1_, y1_)], radius=r * S, fill=fill)
         return np.asarray(m, np.float32) / 255.0, (x0, y0, x1, y1)
 
+    def _dilate(self, m, r):
+        """Round dilation by r px: small radii use an exact max filter, large ones blur + threshold (O(n))."""
+        if r <= 4:
+            om = Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(int(r) * 2 + 1))
+            return np.asarray(om, np.float32) / 255.0
+        b = self._blur(m, r * 0.5)
+        return smooth(0.012, 0.045, b)
+
     def _blur(self, a, r):
         if r <= 0:
             return a
@@ -140,6 +150,9 @@ class Canvas:
             reg[:] = reg * (1 - a) + color[None, None, :] * a
         else:
             reg[:] = reg * (1 - a) + color * a
+        if self.alpha is not None:
+            ar = self.alpha[y0:y1, x0:x1]
+            ar[:] = ar * (1 - alpha) + alpha
 
     # ---------------------------------------------------------------- paint
     def paint(self, prims, base, light=None, outline=5.0, shade=1.0, rim=1.0, alpha=1.0, flat=False,
@@ -150,8 +163,7 @@ class Canvas:
         if m is None:
             return
         if outline > 0:
-            om = Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(int(outline * S) * 2 + 1))
-            om = np.asarray(om, np.float32) / 255.0
+            om = self._dilate(m, outline * S)
             self._comp(bb, om * alpha, C(outline_col))
         base_c = C(base)
         if flat or light is None:
@@ -162,13 +174,22 @@ class Canvas:
         h, w = m.shape
         sz = size_hint or (min(np.count_nonzero(m.sum(1) > 0), np.count_nonzero(m.sum(0) > 0)) / S)
         R = max(2.0, sz * 0.22) * S
-        b = self._blur(m, R * 0.6)
+        # the shading field is low-frequency: compute it on a reduced mask when the band is wide
+        f = int(max(1, min(8, R // 6)))
+        if f > 1:
+            ms = np.asarray(Image.fromarray((m * 255).astype(np.uint8)).reduce(f), np.float32) / 255.0
+        else:
+            ms = m
+        Rf = R / f
+        b = self._blur(ms, Rf * 0.6)
         kx, ky = light.key
-        d = R * 0.9
+        d = Rf * 0.9
         t = self._shift(b, -kx * d, -ky * d) - self._shift(b, kx * d, ky * d)   # >0 on the lit side
+        if f > 1:
+            ti = Image.fromarray(np.clip(t * 127.5 + 127.5, 0, 255).astype(np.uint8)).resize((w, h), Image.BILINEAR)
+            t = (np.asarray(ti, np.float32) - 127.5) / 127.5
         hi_t = smooth(0.13, 0.27, t) * shade
         sh_t = smooth(0.11, 0.26, -t) * shade
-        core = smooth(0.0, 0.12, -(self._shift(b, kx * d * 1.6, ky * d * 1.6) - b)) * 0.0
         sh_col = base_c * 0.72 * 0.72 + C(light.shadow_col) * 0.28 * 0.8
         hi_col = np.clip(base_c * 0.75 + C(light.key_col) * 0.35 + 0.06, 0, 1)
         col = base_c[None, None, :] * np.ones((h, w, 1), np.float32)
@@ -207,6 +228,9 @@ class Canvas:
         else:
             a = m[..., None]
             reg[:] = reg * (1 - a) + C(color)[None, None, :] * a
+            if self.alpha is not None:
+                ar = self.alpha[y0:y1, x0:x1]
+                ar[:] = ar * (1 - m) + m
 
     # ---------------------------------------------------------------- full-frame passes
     def vgrad(self, stops, y0=0, y1=None):
@@ -271,6 +295,32 @@ class Canvas:
         arr = np.asarray(lay, np.float32) / 255.0
         a = arr[..., 3:4]
         self.img = self.img * (1 - a) + arr[..., :3] * a
+        if self.alpha is not None:
+            self.alpha = self.alpha * (1 - a[..., 0]) + a[..., 0]
+
+    def blit(self, spr, x, y, alpha=1.0):
+        """Paste a cached sprite (premultiplied rgb, alpha at canvas scale S) with its anchor at (x, y) frame px."""
+        rgb, a, (ax, ay) = spr
+        S = self.S
+        h, w = a.shape
+        x0, y0 = int(round(x * S - ax)), int(round(y * S - ay))
+        X0, Y0, X1, Y1 = max(0, x0), max(0, y0), min(self.img.shape[1], x0 + w), min(self.img.shape[0], y0 + h)
+        if X1 <= X0 or Y1 <= Y0:
+            return
+        sa = a[Y0 - y0:Y1 - y0, X0 - x0:X1 - x0] * alpha
+        sr = rgb[Y0 - y0:Y1 - y0, X0 - x0:X1 - x0] * alpha
+        reg = self.img[Y0:Y1, X0:X1]
+        reg[:] = reg * (1 - sa[..., None]) + sr
+        if self.alpha is not None:
+            ar = self.alpha[Y0:Y1, X0:X1]
+            ar[:] = ar * (1 - sa) + sa
+
+    def layer(self):
+        """Fast 2x2 box downsample -> (premultiplied rgb float HxWx3, alpha HxW) at output size (actor layers)."""
+        S, H, W = self.S, self.H, self.W
+        rgb = self.img.reshape(H, S, W, S, 3).mean(axis=(1, 3))
+        a = self.alpha.reshape(H, S, W, S).mean(axis=(1, 3)) if self.alpha is not None else np.ones((H, W), np.float32)
+        return rgb, a
 
     def finish(self, grain=0.045, vignette=0.35, seed=5):
         """Downsample, vignette and film grain -> PIL RGB at 1080p."""
