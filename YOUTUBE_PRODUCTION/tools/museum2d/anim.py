@@ -155,7 +155,9 @@ class Shot:
 
 def plate_image(shot):
     os.makedirs(PLATES, exist_ok=True)
-    p = os.path.join(PLATES, f"{shot.plate_key}_v1.png")
+    src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "envs.py"), "rb").read()
+    ver = hashlib.md5(src).hexdigest()[:6]     # any change to envs.py gives fresh plates; old ones are left alone
+    p = os.path.join(PLATES, f"{shot.plate_key}_{ver}.png")
     if not os.path.exists(p):
         img = shot.plate_fn() if shot.plate_fn else Image.new("RGB", (W, H), (0, 0, 0))
         img.save(p)
@@ -257,3 +259,29 @@ def sprite(key, draw, w, h, anchor):
         draw(cv)
         _SPRITES[key] = (cv.img, cv.alpha, (anchor[0] * cv.S, anchor[1] * cv.S))
     return _SPRITES[key]
+
+
+def render_still(shot, t):
+    """One composited frame at time t (for contact sheets / QC), without grain."""
+    from hud import Overlay
+    plate = plate_image(shot)
+    frame = plate.copy()
+    u = t / shot.dur
+    if shot.actors:
+        cv = Canvas(seed=1, transparent=True)
+        shot.actors(cv, t, u)
+        rgb, a = cv.layer()
+        if shot.light:
+            rgb = rgb * lightmap_array(*shot.light)
+        frame = frame * (1 - a[..., None]) + rgb
+    if shot.post:
+        frame = shot.post(frame, t, u)
+    x0, y0, x1, y1 = shot.cam.at(u, t)
+    im = Image.fromarray((np.clip(frame, 0, 1) * 255).astype(np.uint8))
+    if (x0, y0, x1, y1) != (0, 0, W, H):
+        im = im.resize((W, H), Image.BICUBIC, box=(x0, y0, x1, y1))
+    if shot.overlay:
+        ov = Overlay()
+        shot.overlay(ov, t, u)
+        im = ov.onto(im)
+    return im

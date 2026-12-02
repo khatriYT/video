@@ -127,6 +127,23 @@ def main():
     if cmd == "render":
         ids = [a for a in sys.argv[2:] if not a.startswith("--")]
         render_scenes(ids, preview="--preview" in sys.argv)
+    elif cmd == "stills":
+        # contact sheet: one frame per shot at 60% of its duration
+        from PIL import Image, ImageDraw
+        from anim import render_still
+        ids = [a for a in sys.argv[2:] if not a.startswith("--")]
+        shots = [s for sid in ids for s in build_scene(sid)]
+        cols = 3
+        rows = (len(shots) + cols - 1) // cols
+        sheet = Image.new("RGB", (cols * 640, rows * 380), (16, 14, 22))
+        d = ImageDraw.Draw(sheet)
+        for i, sh in enumerate(shots):
+            im = render_still(sh, sh.dur * 0.6).resize((640, 360))
+            sheet.paste(im, ((i % cols) * 640, (i // cols) * 380))
+            d.text(((i % cols) * 640 + 6, (i // cols) * 380 + 362), sh.name, fill=(240, 230, 200))
+        out = "/tmp/claude-0/-home-user-video/1cc01685-78ba-54d1-8407-ffb4226e8c01/scratchpad/stills_" + "_".join(ids[:3]) + ".png"
+        sheet.save(out)
+        print(out)
     elif cmd == "list":
         import scenes_museum  # noqa: F401
         for sid in ORDER:

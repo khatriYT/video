@@ -120,3 +120,8 @@ def _ztop(cv, top, i):
     if hair:
         cv.paint([("ellipse", 130, 140, 42, 40), ("ellipse", 120, 110, 20, 14)], hair, L, outline=3, tex=0.15)
         cv.flat([("line", [(118, 146), (130, 138), (140, 150), (128, 156)], 3)], "#1E1A16")
+
+
+import sc_ch1  # noqa: E402,F401
+import sc_ch2  # noqa: E402,F401
+import sc_ch3  # noqa: E402,F401

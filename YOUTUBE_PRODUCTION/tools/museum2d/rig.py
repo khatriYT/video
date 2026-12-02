@@ -126,7 +126,7 @@ def limb(cv, L, a, b, c, r0, r1, r2, col, k, tex=0.0):
 
 
 def person(cv, L, x, y, k, who="hero", pose=None, expr="neutral", facing=0, armour=False, outfit=None, blink=0.0,
-           sweat=False, props=None, shadow=True, scarf=None):
+           sweat=False, props=None, shadow=True, scarf=None, back=False):
     J = skeleton(x, y, k, pose)
     skin = SKIN[who]
     o = dict(top="#D9E2EE", legs="#2E3442", shoe="#2A2024", accent=None)
@@ -201,20 +201,28 @@ def person(cv, L, x, y, k, who="hero", pose=None, expr="neutral", facing=0, armo
     if who == "priya":
         cv.paint([("ellipse", hx, hy - 32 * k, 50 * k, 20 * k), ("ellipse", hx - 38 * k, hy - 10 * k, 15 * k, 26 * k),
                   ("ellipse", hx + 40 * k, hy - 16 * k, 12 * k, 18 * k)], "#1E1418", L, outline=4 * k)
-    if who == "okafor":
+    if who == "okafor" and not back:
         beard = [("ellipse", hx, hy + 40 * k, 26 * k, 13 * k)]
         for sx in (-1, 1):   # jawline: from the ear down to the chin, hugging the head outline
             pts = [(hx + sx * 47 * k * math.cos(math.radians(a)), hy + 45 * k * math.sin(math.radians(a)))
                    for a in range(5, 80, 8)]
             beard.append(("line", pts, 9 * k))
         cv.paint(beard, "#D4D4D0", L, outline=3 * k, tex=0.12, size_hint=40 * k)
+    if who == "okafor":
         cv.paint([("ellipse", hx, hy - 34 * k, 50 * k, 20 * k), ("rrect", hx - 6 * k, hy - 34 * k, hx + 64 * k,
                   hy - 22 * k, 6 * k)], "#1E2A48", L, outline=4 * k)
         cv.paint([("ellipse", hx, hy - 42 * k, 8 * k, 6 * k)], "#D8B04A", None, outline=2 * k, flat=True)
     if who == "zombie":
         cv.flat([("poly", [(hx - 40 * k, hy - 30 * k), (hx - 20 * k, hy - 46 * k), (hx + 6 * k, hy - 40 * k),
                            (hx + 30 * k, hy - 46 * k), (hx + 44 * k, hy - 28 * k)])], "#4A5444")
-    face(cv, J, k, who, expr, facing, blink, sweat)
+    if back:   # seen from behind: no face; hair covers the head
+        if who == "priya":
+            cv.paint([("ellipse", hx, hy - 4 * k, 50 * k, 46 * k)], "#1E1418", L, outline=4 * k)
+            cv.paint([("ellipse", hx + 6 * k, hy + 34 * k, 12 * k, 26 * k)], "#1E1418", L, outline=3 * k)
+        elif who == "zombie":
+            cv.paint([("ellipse", hx, hy - 10 * k, 44 * k, 34 * k)], "#3E463A", L, outline=0, tex=0.15)
+    else:
+        face(cv, J, k, who, expr, facing, blink, sweat)
     if armour:    # bascinet: dome with an open face, cheek guards, visor raised on side pivots
         cv.paint([("ellipse", hx, hy - 4 * k, 59 * k, 58 * k), ("ellipse", hx, hy + 12 * k, 43 * k, 44 * k, "sub"),
                   ("rrect", hx - 80 * k, hy + 40 * k, hx + 80 * k, hy + 90 * k, 0, "sub")], steel, L, outline=5 * k)

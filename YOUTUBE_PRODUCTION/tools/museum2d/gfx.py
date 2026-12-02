@@ -137,6 +137,8 @@ class Canvas:
         dx, dy = int(round(dx)), int(round(dy))
         out = np.zeros_like(a)
         h, w = a.shape
+        if abs(dx) >= w or abs(dy) >= h:
+            return out
         xs0, xs1 = max(0, dx), min(w, w + dx)
         ys0, ys1 = max(0, dy), min(h, h + dy)
         out[ys0:ys1, xs0:xs1] = a[ys0 - dy:ys1 - dy, xs0 - dx:xs1 - dx]
