@@ -21,8 +21,10 @@ CREAM = (0xFF, 0xF1, 0xD6)
 def mk(sid, sh, plate, key, actors=None, light=None, cam=None, texts=None, stamp=None, post=None, extra=None,
        twos=True, grain=0.045):
     ov, ok = make_overlay(sid, sh["start"], texts=texts, stamp=stamp, extra=extra)
-    return Shot(sh["id"], sh["dur"], plate=plate, plate_key=key, actors=actors, light=light, cam=cam or Cam(),
+    shot = Shot(sh["id"], sh["dur"], plate=plate, plate_key=key, actors=actors, light=light, cam=cam or Cam(),
                 overlay=ov, ov_key=ok, post=post, twos=twos, grain=grain)
+    shot.meta = dict(stamp=bool(stamp), texts=[t["text"] for t in texts or []])   # for QC
+    return shot
 
 
 def bottle(cv, x, y, s=1.0, L=L_ROOM):

@@ -1,2 +1,4 @@
 renders/shots/
 renders/plates/
+10_Audio/mix/*.wav
+!10_Audio/mix/museum_mix_final_*.wav
