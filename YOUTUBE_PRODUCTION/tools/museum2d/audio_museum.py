@@ -9,7 +9,10 @@ import os
 import re
 
 import numpy as np
-import soundfile as sf
+try:
+    import soundfile as sf
+except ImportError:  # no soundfile installed: stdlib PCM fallback
+    import wavio as sf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 EP = os.environ.get("EP", "museum")
