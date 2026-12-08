@@ -24,7 +24,8 @@
   "original work only",
   "never expose secrets",
   "approval gates: topic, script/style frames (Gate 1), review cut (Gate 2), final",
-  "keep context/credit use low"
+  "keep context/credit use low",
+  "episode length target: 15 min"
  ],
  "machine": {
   "cpu": 4,
@@ -88,18 +89,21 @@
   }
  },
  "next_video": {
-  "status": "SCRIPT GATE OPEN: script v1 sent, waiting for owner approval",
+  "status": "SCRIPT GATE OPEN: script v5 (15 min) sent, waiting for owner approval",
   "folder": "01_PROJECTS/zombie_castle_s1e2",
   "title": "Zombie Outbreak: 30 Days Trapped in a Medieval Castle (ANIMATED)",
   "files": {
-   "scenes": "castle_scenes_v1.json (44 scenes, 89 shots, 801 words, ~5:40)",
-   "script": "CASTLE_SCRIPT_v1.md"
+   "scenes": "castle_scenes_v5.json (98 scenes, 2154 words, est 14:45, tts speed 0.92)",
+   "script": "CASTLE_SCRIPT_v5.md"
   },
   "facts": {
    "F1": "Beeston well ~124 m (Historic England)",
    "F2": "Rochester 1215, fat of 40 pigs, ~2 months then starved (English Heritage)",
    "F3": "murder holes: stones/scalding water/hot sand/quicklime; oil too expensive",
-   "F4": "Harlech 1461-1468, supplied by sea, 'often called' longest siege"
+   "F4": "Harlech 1461-1468, supplied by sea, 'often called' longest siege",
+   "F5": "Kenilworth 1266: 172 days, mere enlarged by King John, barges failed, ~2 days food + dysentery at end",
+   "F6": "garderobes over wall into moat/pit; Bodiam 28 toilets into moat",
+   "F7": "arrow slits narrow outside, wide inside"
   },
   "next_steps": [
    "owner approves script",

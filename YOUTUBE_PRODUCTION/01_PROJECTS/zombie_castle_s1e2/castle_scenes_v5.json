@@ -1,0 +1,2504 @@
+{
+ "episode": "Zombie Outbreak S1E2 (castle)",
+ "title": "Zombie Outbreak: 30 Days Trapped in a Medieval Castle (ANIMATED)",
+ "script_version": "v5",
+ "sources": {
+  "F1": {
+   "claim": "The well in Beeston Castle's inner bailey is about 124 m deep, one of the deepest castle wells in England (Historic England list entry)",
+   "url": "https://www.historicengland.org.uk/listing/the-list/list-entry/1007900"
+  },
+  "F2": {
+   "claim": "1215: King John's miners undermined Rochester Castle's great tower and fired the props with the fat of forty pigs; a corner collapsed; the defenders held about two months and were starved out (English Heritage)",
+   "url": "https://www.english-heritage.org.uk/visit/places/rochester-castle/history/"
+  },
+  "F3": {
+   "claim": "Murder holes: defenders dropped stones, scalding water, hot sand or quicklime; boiling oil was too expensive for common use (Wikipedia; History.co.uk)",
+   "url": "https://en.wikipedia.org/wiki/Murder_hole"
+  },
+  "F4": {
+   "claim": "Harlech Castle was held for the Lancastrians 1461-1468 and could be supplied by sea; often called the longest siege in British history, though not continuous (History of War; Wikipedia)",
+   "url": "https://www.historyofwar.org/articles/battles_harlech.html"
+  },
+  "F5": {
+   "claim": "Kenilworth Castle 1266: siege of 172 days (25 June-13 December); at the end about two days' food left and the garrison weakened by dysentery; King John had greatly enlarged the mere (lake); barges brought to attack across the lake failed",
+   "url": "https://www.english-heritage.org.uk/visit/places/kenilworth-castle/history-and-stories/siege-kenilworth-castle/",
+   "url2": "https://en.wikipedia.org/wiki/Siege_of_Kenilworth"
+  },
+  "F6": {
+   "claim": "Castle loos (garderobes) often overhung an outside wall; waste fell into the moat, a pit or the ground (English Heritage); Bodiam Castle had 28 toilets emptying into its moat (World History Encyclopedia)",
+   "url": "https://english-heritage.org.uk/castles/life-in-a-castle/",
+   "url2": "https://www.worldhistory.org/article/1239/toilets-in-a-medieval-castle"
+  },
+  "F7": {
+   "claim": "Arrow slits: narrow on the outside, splayed wide on the inside so archers could aim and step aside while protected (Wikipedia: Arrowslit)",
+   "url": "https://en.wikipedia.org/wiki/Arrowslit"
+  }
+ },
+ "characters": {
+  "hero": "ticket-seller in a cheap knight tabard, red scarf, round cream head",
+  "gwen": "70, head volunteer, retired history teacher, green re-enactor dress, walking boots, grey bun",
+  "sam": "15, hoodie, skateboard, fast"
+ },
+ "notes": "Ravenscar Castle is fictional. Facts F1-F4 are from real castles and shown with REAL stamps.",
+ "scenes": [
+  {
+   "chapter": "Hook: Day 19",
+   "day": 19,
+   "type": "hook",
+   "narration": "Day nineteen. Two hundred of the dead are pushing on the castle gate.",
+   "shots": [
+    "Low angle: a huge oak gate shuddering, dust falling from the arch",
+    "Wide: the dead packed across the bridge over the moat"
+   ],
+   "hud": {
+    "water": 30,
+    "food": 35,
+    "barricade": 25
+   },
+   "onscreen": [
+    "200"
+   ],
+   "sfx": [
+    "gate thuds",
+    "groans"
+   ],
+   "music": "Z1 dread drone",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S01"
+  },
+  {
+   "chapter": "Hook: Day 19",
+   "day": 19,
+   "type": "hook",
+   "narration": "Above their heads are three holes in the stone ceiling. They were built eight hundred years ago for exactly this moment.",
+   "shots": [
+    "Inside the gate passage, looking up: three square holes in the vault",
+    "Hero on the floor above, red scarf, peering down a hole, sweating"
+   ],
+   "hud": {
+    "water": 30,
+    "food": 35,
+    "barricade": 25
+   },
+   "onscreen": [],
+   "sfx": [
+    "stone grinding"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S02"
+  },
+  {
+   "chapter": "Hook: Day 19",
+   "day": 19,
+   "type": "hook",
+   "narration": "Eleven days until the boat. Three people. One castle.",
+   "shots": [
+    "The sea below the cliff, empty horizon",
+    "Gwen and Sam behind the hero on the wall walk, wind in their hair"
+   ],
+   "hud": {
+    "water": 30,
+    "food": 35,
+    "barricade": 25
+   },
+   "onscreen": [
+    "11 DAYS"
+   ],
+   "sfx": [
+    "wind",
+    "waves"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S03"
+  },
+  {
+   "chapter": "Hook: Day 19",
+   "day": 19,
+   "type": "story",
+   "narration": "Nineteen days ago, you were selling tickets.",
+   "shots": [
+    "Freeze frame, colour drains; title sting 'ZOMBIE OUTBREAK · 30 DAYS · THE CASTLE'"
+   ],
+   "hud": {
+    "water": 30,
+    "food": 35,
+    "barricade": 25
+   },
+   "onscreen": [
+    "ZOMBIE OUTBREAK · 30 DAYS · THE CASTLE"
+   ],
+   "sfx": [
+    "rewind whoosh",
+    "title hit"
+   ],
+   "music": "Z1 hit",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S04"
+  },
+  {
+   "chapter": "Day 0: the gate drops",
+   "day": 0,
+   "type": "story",
+   "narration": "Day zero. Ravenscar Castle's medieval weekend. You're in the ticket hut in a plastic knight costume when the first car crashes into the car park.",
+   "shots": [
+    "Sunny castle courtyard with flags, stalls and tourists; hero in a cheap tabard and red scarf in the ticket hut",
+    "A car smashes into a bin in the car park; tourists turn"
+   ],
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "DAY 0",
+    "2:10 PM"
+   ],
+   "sfx": [
+    "crowd chatter",
+    "car crash"
+   ],
+   "music": "Z2 panic pulse",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S05"
+  },
+  {
+   "chapter": "Day 0: the gate drops",
+   "day": 0,
+   "type": "story",
+   "narration": "Gwen, the head volunteer, seventy years old, sprints past you to the gatehouse winch.",
+   "shots": [
+    "Gwen in a long green re-enactor's dress and walking boots, running with her skirts hitched up",
+    "Character card: 'GWEN · HEAD VOLUNTEER · 70 · KNOWS EVERY STONE'"
+   ],
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "GWEN"
+   ],
+   "sfx": [
+    "footsteps"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S06"
+  },
+  {
+   "chapter": "Day 0: the gate drops",
+   "day": 0,
+   "type": "story",
+   "narration": "The portcullis comes down for the first time in a century. The last tourist through is a fifteen-year-old called Sam, still holding his skateboard.",
+   "shots": [
+    "The iron portcullis crashing down",
+    "Sam diving under it with a skateboard, rolling to his feet",
+    "Character card: 'SAM · 15 · FAST'"
+   ],
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "SAM"
+   ],
+   "sfx": [
+    "chains",
+    "portcullis slam"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S07"
+  },
+  {
+   "chapter": "Day 0: the gate drops",
+   "day": 0,
+   "type": "story",
+   "narration": "Outside, the people in the car park are not running away from the dead. They are the dead.",
+   "shots": [
+    "Through the portcullis bars: figures shambling across the car park",
+    "Gwen, Sam and the hero staring through the bars"
+   ],
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "groans",
+    "music cut"
+   ],
+   "music": "music cut",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S08"
+  },
+  {
+   "chapter": "Day 0: the gate drops",
+   "day": 0,
+   "type": "story",
+   "narration": "Every phone lights up. Coast evacuation by boat. Day thirty. Head for the shore.",
+   "shots": [
+    "Three phones glowing in the gatehouse",
+    "Alert text: 'COAST EVACUATION BY SEA: DAY 30'"
+   ],
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "30 DAYS"
+   ],
+   "sfx": [
+    "phone buzz chorus"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S09"
+  },
+  {
+   "chapter": "Day 0: the gate drops",
+   "day": 0,
+   "type": "story",
+   "narration": "That first night, nobody sleeps. Gwen walks you both around the walls with a torch, like it's a school trip. The keep in the middle. The curtain wall around it. The gatehouse, the only way in.",
+   "shots": [
+    "Night: Gwen leading the hero and Sam along the wall walk with a torch",
+    "Overhead map of the castle drawn on the screen: keep, curtain wall, gatehouse"
+   ],
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "KEEP",
+    "GATEHOUSE"
+   ],
+   "sfx": [
+    "wind",
+    "footsteps"
+   ],
+   "music": "Z4 tense quiet",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S10"
+  },
+  {
+   "chapter": "Day 0: the gate drops",
+   "day": 0,
+   "type": "story",
+   "narration": "Sam keeps calling his mum. It rings and rings. He stops trying at midnight and sits on the steps with his skateboard across his knees.",
+   "shots": [
+    "Close-up: Sam's phone screen, 'calling Mum'",
+    "Sam alone on the steps, the hero sitting down next to him"
+   ],
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "phone ringing"
+   ],
+   "music": "Z6 warmth (sad)",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S11"
+  },
+  {
+   "chapter": "Day 1: the watch",
+   "day": 1,
+   "type": "story",
+   "narration": "Day one. The dead crowd the bridge over the dry moat. Gwen says someone has to watch them, all day and all night, without being seen.",
+   "shots": [
+    "Dawn: zombies standing on the bridge, swaying",
+    "Gwen pointing at a narrow slit in the tower wall"
+   ],
+   "hud": {
+    "water": 95,
+    "food": 98,
+    "barricade": 100
+   },
+   "onscreen": [
+    "DAY 1"
+   ],
+   "sfx": [
+    "groans"
+   ],
+   "music": "Z1 dread",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S12"
+  },
+  {
+   "chapter": "Day 1: the watch",
+   "day": 1,
+   "type": "fact",
+   "narration": "Arrow slits. From outside they are a thin crack in the stone. Inside, the wall is cut wide, so an archer had room to aim, and to step aside, while staying behind metres of rock.",
+   "shots": [
+    "Fact card 'REAL': top-down cutaway of an arrow slit, narrow outside, wide splay inside",
+    "Inside the tower: the hero standing in the wide splay, looking out through the crack"
+   ],
+   "hud": {
+    "water": 95,
+    "food": 98,
+    "barricade": 100
+   },
+   "onscreen": [
+    "REAL",
+    "ARROW SLITS"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F7"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S13"
+  },
+  {
+   "chapter": "Day 1: the watch",
+   "day": 1,
+   "type": "story",
+   "narration": "You don't have arrows. You have a notebook. Every hour, you count them. Forty. Fifty-two. Sixty-one.",
+   "shots": [
+    "Hero's eye at the slit, the bridge outside",
+    "Notebook page filling with tally marks, numbers '40, 52, 61'"
+   ],
+   "hud": {
+    "water": 95,
+    "food": 98,
+    "barricade": 100
+   },
+   "onscreen": [
+    "40 → 52 → 61"
+   ],
+   "sfx": [
+    "pencil scratch"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S14"
+  },
+  {
+   "chapter": "Day 2: water",
+   "day": 2,
+   "type": "story",
+   "narration": "Day two. The tea room taps cough and stop. Thirty bottles of lemonade won't last three people a week.",
+   "shots": [
+    "Hero turning a tea-room tap; it sputters dry",
+    "Rows of lemonade bottles, counter overlay '30'"
+   ],
+   "hud": {
+    "water": 70,
+    "food": 95,
+    "barricade": 100
+   },
+   "onscreen": [
+    "DAY 2"
+   ],
+   "sfx": [
+    "tap sputter"
+   ],
+   "music": "Z3 survival planning",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S15"
+  },
+  {
+   "chapter": "Day 2: water",
+   "day": 2,
+   "type": "story",
+   "narration": "Gwen taps the iron grille in the middle of the courtyard. 'The castle well,' she says. 'Capped for health and safety. Never dry.'",
+   "shots": [
+    "Gwen knocking her stick on a round iron grille over a stone well",
+    "Hero peering down into blackness"
+   ],
+   "hud": {
+    "water": 65,
+    "food": 95,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "metal knock",
+    "echo drip"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S16"
+  },
+  {
+   "chapter": "Day 2: water",
+   "day": 2,
+   "type": "fact",
+   "narration": "Medieval builders knew water decided sieges, so they dug deep. Historic England records the well at Beeston Castle as about one hundred and twenty-four metres deep.",
+   "shots": [
+    "Fact card 'REAL': cutaway of a castle on a hill with a well shaft down to the water table, label '124 m'",
+    "Scale comparison: the shaft next to a stack of houses"
+   ],
+   "hud": {
+    "water": 65,
+    "food": 95,
+    "barricade": 100
+   },
+   "onscreen": [
+    "REAL",
+    "124 m"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F1"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S17"
+  },
+  {
+   "chapter": "Day 2: water",
+   "day": 2,
+   "type": "choice",
+   "narration": "Do you break open the well? Or trust the rain?",
+   "shots": [
+    "Choice cards: A 'OPEN THE WELL' / B 'COLLECT RAIN'",
+    "Close-up: the padlock on the grille"
+   ],
+   "hud": {
+    "water": 65,
+    "food": 95,
+    "barricade": 100
+   },
+   "onscreen": [
+    "A: OPEN THE WELL",
+    "B: COLLECT RAIN"
+   ],
+   "sfx": [
+    "clock tick x2"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 2.0,
+   "id": "S18"
+  },
+  {
+   "chapter": "Day 2: water",
+   "day": 3,
+   "type": "story",
+   "narration": "You open it. Your climbing rope is forty metres too short, so Sam ties on every rope from the flag poles.",
+   "shots": [
+    "Bolt cutters snapping the padlock",
+    "Sam knotting flag ropes together, flags piled up",
+    "The bucket dropping into darkness"
+   ],
+   "hud": {
+    "water": 60,
+    "food": 90,
+    "barricade": 100
+   },
+   "onscreen": [
+    "DAY 3"
+   ],
+   "sfx": [
+    "clank",
+    "rope whirr"
+   ],
+   "music": "Z5 discovery",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S19"
+  },
+  {
+   "chapter": "Day 2: water",
+   "day": 3,
+   "type": "story",
+   "narration": "Eleven seconds later: splash. Cold, clean water from under the hill.",
+   "shots": [
+    "Close-up: bucket rising out of the shaft, overflowing",
+    "Three faces grinning in the sunlight"
+   ],
+   "hud": {
+    "water": 85,
+    "food": 90,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "splash",
+    "cheer"
+   ],
+   "music": "Z7 relief",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S20"
+  },
+  {
+   "chapter": "Day 4: the toilets",
+   "day": 4,
+   "type": "story",
+   "narration": "Day four. A new problem. The visitor toilets are in the car park. Outside the walls.",
+   "shots": [
+    "Map: the toilet block in the car park, surrounded by the dead",
+    "Sam crossing his legs, desperate"
+   ],
+   "hud": {
+    "water": 85,
+    "food": 88,
+    "barricade": 100
+   },
+   "onscreen": [
+    "DAY 4"
+   ],
+   "sfx": [
+    "groans"
+   ],
+   "music": "Z3 survival planning",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S21"
+  },
+  {
+   "chapter": "Day 4: the toilets",
+   "day": 4,
+   "type": "fact",
+   "narration": "The castle had its own. Medieval loos, called garderobes, often hung out over the wall, and everything dropped straight into the moat, a pit or the ground below. Bodiam Castle had twenty-eight of them emptying into its moat.",
+   "shots": [
+    "Fact card 'REAL': cutaway of a tower with a little stone toilet sticking out over a moat",
+    "Counter '28' over an illustrated moated castle"
+   ],
+   "hud": {
+    "water": 85,
+    "food": 88,
+    "barricade": 100
+   },
+   "onscreen": [
+    "REAL",
+    "28 TOILETS"
+   ],
+   "sfx": [
+    "stamp",
+    "splash"
+   ],
+   "music": null,
+   "sources": [
+    "F6"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S22"
+  },
+  {
+   "chapter": "Day 4: the toilets",
+   "day": 4,
+   "type": "story",
+   "narration": "The garderobe in the north tower is eight hundred years old. You add a roll of gift-shop toilet paper and a sign that says 'Engaged'.",
+   "shots": [
+    "A tiny stone room with a hole in a stone bench",
+    "Sam hanging a handwritten 'ENGAGED' sign on the door, proud"
+   ],
+   "hud": {
+    "water": 85,
+    "food": 88,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "paper rustle"
+   ],
+   "music": "Z7 relief",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S23"
+  },
+  {
+   "chapter": "Day 3: rehook",
+   "day": 3,
+   "type": "rehook",
+   "narration": "That night, something starts scratching at the back of the castle.",
+   "shots": [
+    "Night: the ruined corner tower, moonlight",
+    "Stones trembling, dust trickling"
+   ],
+   "hud": {
+    "water": 85,
+    "food": 90,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "scratching"
+   ],
+   "music": "music cut, then Z1",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S24"
+  },
+  {
+   "chapter": "Day 5: food",
+   "day": 5,
+   "type": "story",
+   "narration": "Day five. Food maths. Two hundred hog-roast rolls, a box of fudge, and a re-enactors' tent full of dried peas.",
+   "shots": [
+    "Re-enactment camp: tents, a cold hog-roast spit, sacks of dried peas",
+    "Counter overlay: '200 ROLLS'"
+   ],
+   "hud": {
+    "water": 80,
+    "food": 75,
+    "barricade": 100
+   },
+   "onscreen": [
+    "DAY 5"
+   ],
+   "sfx": [
+    "canvas flap"
+   ],
+   "music": "Z3 survival planning",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S25"
+  },
+  {
+   "chapter": "Day 5: food",
+   "day": 5,
+   "type": "story",
+   "narration": "The rolls go stale in four days. The peas could last a month, if you can stand them.",
+   "shots": [
+    "Montage: three faces eating rolls, then peas, then more peas",
+    "Calendar: peas drawn on every square"
+   ],
+   "hud": {
+    "water": 80,
+    "food": 70,
+    "barricade": 100
+   },
+   "onscreen": [
+    "PEAS x 30"
+   ],
+   "sfx": [
+    "spoon clinks"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S26"
+  },
+  {
+   "chapter": "Day 6: peas",
+   "day": 6,
+   "type": "story",
+   "narration": "Day six. You learn forty ways to cook dried peas. Pea soup. Pea porridge. Pea pancakes, which are a mistake. Sam invents 'pea crisps' on a shovel over the fire.",
+   "shots": [
+    "Montage: a pot of green soup, a lumpy porridge, a burnt pancake",
+    "Sam holding a shovel of blackened peas over a fire, proud"
+   ],
+   "hud": {
+    "water": 78,
+    "food": 68,
+    "barricade": 100
+   },
+   "onscreen": [
+    "DAY 6"
+   ],
+   "sfx": [
+    "sizzle",
+    "laugh"
+   ],
+   "music": "Z7 relief",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S27"
+  },
+  {
+   "chapter": "Day 6: peas",
+   "day": 6,
+   "type": "story",
+   "narration": "Gwen eats every one without complaining. 'People here lived on worse for whole winters,' she says. Nobody argues with her.",
+   "shots": [
+    "Gwen calmly eating a pea pancake",
+    "Sam and the hero glancing at each other, then eating too"
+   ],
+   "hud": {
+    "water": 78,
+    "food": 66,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "spoon clinks"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S28"
+  },
+  {
+   "chapter": "Day 7: the weak corner",
+   "day": 7,
+   "type": "story",
+   "narration": "Day seven. The scratching was them. Hundreds of the dead pressing against the ruined corner tower, the one part of the wall that was never repaired.",
+   "shots": [
+    "Daylight: zombies piled against a crumbling corner tower",
+    "Hero on the wall walk looking down, horrified"
+   ],
+   "hud": {
+    "water": 75,
+    "food": 65,
+    "barricade": 70
+   },
+   "onscreen": [
+    "DAY 7",
+    "BARRICADE 70%"
+   ],
+   "sfx": [
+    "groans",
+    "stone crack"
+   ],
+   "music": "Z2 panic pulse",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S29"
+  },
+  {
+   "chapter": "Day 7: the weak corner",
+   "day": 7,
+   "type": "fact",
+   "narration": "Corners are where castles fall. In 1215, King John's miners dug under the great tower of Rochester Castle, then burned the wooden props with the fat of forty pigs. A whole corner came down.",
+   "shots": [
+    "Fact card 'REAL': cutaway of a tunnel under a square tower with wooden props",
+    "Illustrated: pigs' fat on the props, flames, the corner collapsing"
+   ],
+   "hud": {
+    "water": 75,
+    "food": 65,
+    "barricade": 70
+   },
+   "onscreen": [
+    "REAL",
+    "ROCHESTER, 1215"
+   ],
+   "sfx": [
+    "stamp",
+    "rumble"
+   ],
+   "music": null,
+   "sources": [
+    "F2"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S30"
+  },
+  {
+   "chapter": "Day 7: the weak corner",
+   "day": 7,
+   "type": "fact",
+   "narration": "Even then, the defenders held out for about two months. In the end, it was hunger that made them surrender.",
+   "shots": [
+    "Illustrated: thin defenders sharing a last crust",
+    "Back to the courtyard: the sacks of peas"
+   ],
+   "hud": {
+    "water": 75,
+    "food": 65,
+    "barricade": 70
+   },
+   "onscreen": [
+    "~2 MONTHS"
+   ],
+   "sfx": [],
+   "music": null,
+   "sources": [
+    "F2"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S31"
+  },
+  {
+   "chapter": "Day 7: the weak corner",
+   "day": 8,
+   "type": "story",
+   "narration": "So you do what the defenders of Rochester couldn't. You fill the broken corner with everything heavy you own.",
+   "shots": [
+    "Speed montage: tables, the hog-roast spit, a stone cannonball display, a portaloo pushed into the gap",
+    "Sam wheeling a barrow of rubble"
+   ],
+   "hud": {
+    "water": 70,
+    "food": 60,
+    "barricade": 90
+   },
+   "onscreen": [
+    "DAY 8",
+    "BARRICADE 90%"
+   ],
+   "sfx": [
+    "scrapes",
+    "thuds"
+   ],
+   "music": "Z7 relief",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S32"
+  },
+  {
+   "chapter": "Day 7: the weak corner",
+   "day": 9,
+   "type": "story",
+   "narration": "Gwen limps less than you do after a day of hauling stone. She spent forty years teaching history, and twenty of them leading school trips up these walls.",
+   "shots": [
+    "Gwen carrying two stones, hero collapsing on a bench",
+    "Gwen pointing at the battlements, Sam listening"
+   ],
+   "hud": {
+    "water": 70,
+    "food": 55,
+    "barricade": 90
+   },
+   "onscreen": [],
+   "sfx": [
+    "exhale laugh"
+   ],
+   "music": "Z6 warmth",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S33"
+  },
+  {
+   "chapter": "Day 13: the dark",
+   "day": 13,
+   "type": "story",
+   "narration": "Day thirteen. The last phone dies. Without the screens, the nights get very long, and very dark.",
+   "shots": [
+    "Phone screen going black in the hero's hand",
+    "The courtyard at night, pitch black except for the moon"
+   ],
+   "hud": {
+    "water": 60,
+    "food": 48,
+    "barricade": 95
+   },
+   "onscreen": [
+    "DAY 13"
+   ],
+   "sfx": [
+    "power-down chime",
+    "wind"
+   ],
+   "music": "Z4 tense quiet",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S34"
+  },
+  {
+   "chapter": "Day 13: the dark",
+   "day": 13,
+   "type": "story",
+   "narration": "Sam raids the re-enactors' tents again and comes back with a box of beeswax candles and a tin lantern. 'Medieval tech,' he says. 'Works without Wi-Fi.'",
+   "shots": [
+    "Sam holding up a box of candles and a pierced tin lantern",
+    "The lantern lit, throwing star patterns of light on the stone walls"
+   ],
+   "hud": {
+    "water": 60,
+    "food": 48,
+    "barricade": 95
+   },
+   "onscreen": [],
+   "sfx": [
+    "match strike"
+   ],
+   "music": "Z6 warmth",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S35"
+  },
+  {
+   "chapter": "Day 13: the dark",
+   "day": 13,
+   "type": "story",
+   "narration": "Gwen tells stories by candlelight. About the people who built these walls, the storms that knocked them down, and the families who rebuilt them, again and again.",
+   "shots": [
+    "Gwen by the lantern, hands moving as she talks, shadows on the wall",
+    "Sam and the hero listening, wrapped in costume cloaks"
+   ],
+   "hud": {
+    "water": 60,
+    "food": 48,
+    "barricade": 95
+   },
+   "onscreen": [],
+   "sfx": [
+    "candle flicker"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S36"
+  },
+  {
+   "chapter": "Day 9: the moat",
+   "day": 9,
+   "type": "story",
+   "narration": "Day nine. The corner is blocked, but the dead keep coming over the dry moat. Gwen has an idea. It's eight hundred years old too.",
+   "shots": [
+    "Wide: the dead walking across the dry, grassy moat to the walls",
+    "Gwen with an old castle plan spread on a table"
+   ],
+   "hud": {
+    "water": 65,
+    "food": 55,
+    "barricade": 90
+   },
+   "onscreen": [
+    "DAY 9"
+   ],
+   "sfx": [
+    "groans"
+   ],
+   "music": "Z4 tense quiet",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S37"
+  },
+  {
+   "chapter": "Day 9: the moat",
+   "day": 9,
+   "type": "fact",
+   "narration": "King John made Kenilworth Castle almost an island. He greatly enlarged the lake, the mere, around it. In 1266, its defenders held out for one hundred and seventy-two days. Attackers even brought barges to cross the water. It didn't work.",
+   "shots": [
+    "Fact card 'REAL': Kenilworth on a map, surrounded by a huge lake",
+    "Illustrated: barges on the lake, soldiers turning back",
+    "Label '172 DAYS'"
+   ],
+   "hud": {
+    "water": 65,
+    "food": 55,
+    "barricade": 90
+   },
+   "onscreen": [
+    "REAL",
+    "KENILWORTH, 1266",
+    "172 DAYS"
+   ],
+   "sfx": [
+    "stamp",
+    "water lap"
+   ],
+   "music": null,
+   "sources": [
+    "F5"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S38"
+  },
+  {
+   "chapter": "Day 9: the moat",
+   "day": 9,
+   "type": "story",
+   "narration": "Ravenscar's moat was dry for two hundred years. But a stream still runs under it, through a stone culvert into the sea.",
+   "shots": [
+    "The old plan: a blue line under the moat",
+    "The hero lowering himself into a dark stone tunnel with a torch"
+   ],
+   "hud": {
+    "water": 65,
+    "food": 55,
+    "barricade": 90
+   },
+   "onscreen": [],
+   "sfx": [
+    "trickle",
+    "echo"
+   ],
+   "music": "Z5 discovery",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S39"
+  },
+  {
+   "chapter": "Day 9: the moat",
+   "day": 10,
+   "type": "story",
+   "narration": "You block the culvert with tent canvas, doors and the last of the sandbags. By morning the moat is ankle deep. By the next night, waist deep.",
+   "shots": [
+    "Hero and Sam stuffing canvas and doors into the culvert",
+    "Time-lapse: water rising in the moat around the castle"
+   ],
+   "hud": {
+    "water": 60,
+    "food": 50,
+    "barricade": 90
+   },
+   "onscreen": [
+    "DAY 10"
+   ],
+   "sfx": [
+    "water rising"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S40"
+  },
+  {
+   "chapter": "Day 9: the moat",
+   "day": 11,
+   "type": "story",
+   "narration": "The dead walk in. They don't swim. They stand on the bottom, slowly, and the water holds them.",
+   "shots": [
+    "Zombies wading in up to their chests, stuck, arms raised",
+    "Three faces on the wall, watching, relieved"
+   ],
+   "hud": {
+    "water": 60,
+    "food": 50,
+    "barricade": 95
+   },
+   "onscreen": [
+    "BARRICADE 95%"
+   ],
+   "sfx": [
+    "splashes",
+    "groans"
+   ],
+   "music": "Z7 relief",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S41"
+  },
+  {
+   "chapter": "Day 9: the moat",
+   "day": 11,
+   "type": "story",
+   "narration": "For the first time in eleven days, you sleep all night. When you wake up, Gwen has made pea porridge and put a flower from the wall in a teacup on the table.",
+   "shots": [
+    "Hero waking up on a bench in the great hall, sunlight through a window",
+    "A teacup with a small purple wall flower next to a steaming bowl"
+   ],
+   "hud": {
+    "water": 60,
+    "food": 50,
+    "barricade": 95
+   },
+   "onscreen": [],
+   "sfx": [
+    "birdsong"
+   ],
+   "music": "Z6 warmth",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S42"
+  },
+  {
+   "chapter": "Day 12: the gift shop",
+   "day": 12,
+   "type": "rehook",
+   "narration": "Day twelve. The peas are working. Your morale is not.",
+   "shots": [
+    "Hero staring at a bowl of grey peas",
+    "Gwen and Sam pushing bowls away"
+   ],
+   "hud": {
+    "water": 60,
+    "food": 45,
+    "barricade": 85
+   },
+   "onscreen": [
+    "DAY 12"
+   ],
+   "sfx": [
+    "stomach growl"
+   ],
+   "music": "Z5 lonely",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S43"
+  },
+  {
+   "chapter": "Day 12: the gift shop",
+   "day": 12,
+   "type": "story",
+   "narration": "The castle gift shop is outside the walls, by the car park. It has three shelves of shortbread.",
+   "shots": [
+    "Map: the gift shop across the moat, a red X on it",
+    "Close-up: shortbread tins on a shelf through a window"
+   ],
+   "hud": {
+    "water": 60,
+    "food": 45,
+    "barricade": 85
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S44"
+  },
+  {
+   "chapter": "Day 12: the gift shop",
+   "day": 12,
+   "type": "choice",
+   "narration": "Does Sam skate out for the shortbread? Or do you all stay inside the walls?",
+   "shots": [
+    "Choice cards: A 'SAM GOES' / B 'STAY INSIDE'"
+   ],
+   "hud": {
+    "water": 60,
+    "food": 45,
+    "barricade": 85
+   },
+   "onscreen": [
+    "A: SAM GOES",
+    "B: STAY INSIDE"
+   ],
+   "sfx": [
+    "clock tick x2"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 2.0,
+   "id": "S45"
+  },
+  {
+   "chapter": "Day 12: the gift shop",
+   "day": 12,
+   "type": "story",
+   "narration": "Sam goes. Out through the small side door, the sally port, at dawn, when the dead are slow.",
+   "shots": [
+    "A tiny door in the base of the wall creaking open",
+    "Sam skating across the car park, dead heads turning",
+    "Sam crashing back through the door with a bin bag of tins"
+   ],
+   "hud": {
+    "water": 60,
+    "food": 60,
+    "barricade": 85
+   },
+   "onscreen": [
+    "+6 DAYS FOOD"
+   ],
+   "sfx": [
+    "skateboard roll",
+    "door slam"
+   ],
+   "music": "Z2 panic pulse",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S46"
+  },
+  {
+   "chapter": "Day 12: the gift shop",
+   "day": 12,
+   "type": "story",
+   "narration": "He brings back eleven tins of shortbread, two of fudge, and a gift-shop sword he insists on keeping.",
+   "shots": [
+    "Tins spilling across a table",
+    "Sam holding up a plastic sword, grinning; Gwen rolling her eyes"
+   ],
+   "hud": {
+    "water": 60,
+    "food": 60,
+    "barricade": 85
+   },
+   "onscreen": [],
+   "sfx": [
+    "tins clatter",
+    "laugh"
+   ],
+   "music": "Z7 relief",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S47"
+  },
+  {
+   "chapter": "Day 14: sickness",
+   "day": 14,
+   "type": "rehook",
+   "narration": "Day fourteen. Gwen doesn't come down for breakfast.",
+   "shots": [
+    "Empty chair at the table, peas going cold",
+    "Sam knocking on a door in the keep"
+   ],
+   "hud": {
+    "water": 55,
+    "food": 55,
+    "barricade": 95
+   },
+   "onscreen": [
+    "DAY 14"
+   ],
+   "sfx": [
+    "knock"
+   ],
+   "music": "music cut, then Z1",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S48"
+  },
+  {
+   "chapter": "Day 14: sickness",
+   "day": 14,
+   "type": "story",
+   "narration": "She has a fever and stomach cramps. She has been washing her hands in the moat, the moat the toilets empty into.",
+   "shots": [
+    "Gwen in a sleeping bag, pale and sweating",
+    "Close-up: a bowl of murky moat water by her bed"
+   ],
+   "hud": {
+    "water": 55,
+    "food": 55,
+    "barricade": 95
+   },
+   "onscreen": [],
+   "sfx": [
+    "coughing"
+   ],
+   "music": "Z6 warmth (sad)",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S49"
+  },
+  {
+   "chapter": "Day 15: alone",
+   "day": 15,
+   "type": "story",
+   "narration": "That night you keep watch alone. Sam is asleep beside Gwen's bed. Below the walls, the water in the moat moves, and moves, and never stops.",
+   "shots": [
+    "Hero alone on the wall walk at night, lantern, cloak around his shoulders",
+    "Moonlight on the moat, shapes standing in the water"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 52,
+    "barricade": 95
+   },
+   "onscreen": [
+    "DAY 15"
+   ],
+   "sfx": [
+    "water lap",
+    "wind"
+   ],
+   "music": "Z5 lonely",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S50"
+  },
+  {
+   "chapter": "Day 15: alone",
+   "day": 15,
+   "type": "story",
+   "narration": "You talk out loud to stay awake. You tell the castle you're sorry you only ever sold tickets for it. The castle doesn't answer, but the wind drops, and that feels like enough.",
+   "shots": [
+    "Close-up: the hero talking quietly, breath fogging",
+    "Wide: the dark castle under the stars, one lantern on the wall"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 52,
+    "barricade": 95
+   },
+   "onscreen": [],
+   "sfx": [
+    "wind fades"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S51"
+  },
+  {
+   "chapter": "Day 14: sickness",
+   "day": 14,
+   "type": "fact",
+   "narration": "Disease ended sieges as often as swords did. By the end at Kenilworth, the garrison had about two days of food left, and they were weakened by dysentery.",
+   "shots": [
+    "Fact card 'REAL': illustrated tired defenders, an empty grain store, label '2 DAYS OF FOOD'",
+    "A medical-style icon: water drop with a red X"
+   ],
+   "hud": {
+    "water": 55,
+    "food": 55,
+    "barricade": 95
+   },
+   "onscreen": [
+    "REAL",
+    "DYSENTERY"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F5"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S52"
+  },
+  {
+   "chapter": "Day 14: sickness",
+   "day": 14,
+   "type": "choice",
+   "narration": "Do you give Gwen the last of the clean bottled lemonade? Or start boiling well water for everyone?",
+   "shots": [
+    "Choice cards: A 'GIVE HER THE LEMONADE' / B 'BOIL EVERYTHING'"
+   ],
+   "hud": {
+    "water": 55,
+    "food": 55,
+    "barricade": 95
+   },
+   "onscreen": [
+    "A: GIVE HER THE LEMONADE",
+    "B: BOIL EVERYTHING"
+   ],
+   "sfx": [
+    "clock tick x2"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 2.0,
+   "id": "S53"
+  },
+  {
+   "chapter": "Day 14: sickness",
+   "day": 16,
+   "type": "story",
+   "narration": "Both. Sam builds a fire in the great hall fireplace, for the first time in three hundred years, and you boil every drop. On Day sixteen, Gwen sits up and complains about the peas.",
+   "shots": [
+    "Sam lighting a fire in a huge stone fireplace, smoke curling up",
+    "A pot of water boiling",
+    "Gwen sitting up in her sleeping bag, pulling a face at a bowl of peas"
+   ],
+   "hud": {
+    "water": 45,
+    "food": 50,
+    "barricade": 95
+   },
+   "onscreen": [
+    "DAY 16"
+   ],
+   "sfx": [
+    "fire crackle",
+    "laugh"
+   ],
+   "music": "Z7 relief",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S54"
+  },
+  {
+   "chapter": "Day 18: the birthday",
+   "day": 18,
+   "type": "story",
+   "narration": "Day eighteen. Sam mentions, very quietly, that it's his birthday. He's sixteen.",
+   "shots": [
+    "Sam on the steps, scraping his skateboard wheels with a stick",
+    "Hero and Gwen exchanging a look"
+   ],
+   "hud": {
+    "water": 45,
+    "food": 45,
+    "barricade": 95
+   },
+   "onscreen": [
+    "DAY 18"
+   ],
+   "sfx": [],
+   "music": "Z6 warmth",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S55"
+  },
+  {
+   "chapter": "Day 18: the birthday",
+   "day": 18,
+   "type": "story",
+   "narration": "Gwen crushes the last shortbread into a tin, presses it flat, and pushes a beeswax candle into the middle. It is the worst cake you have ever seen. Sam eats all of it.",
+   "shots": [
+    "Gwen pressing crumbs into a tin with her thumbs",
+    "A wonky shortbread 'cake' with one candle, Sam blowing it out, grinning"
+   ],
+   "hud": {
+    "water": 45,
+    "food": 40,
+    "barricade": 95
+   },
+   "onscreen": [],
+   "sfx": [
+    "laugh",
+    "cheer"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S56"
+  },
+  {
+   "chapter": "Day 17: the radio",
+   "day": 17,
+   "type": "story",
+   "narration": "Day seventeen. In the re-enactors' camp, Sam finds a wind-up radio in a box of costumes.",
+   "shots": [
+    "Sam digging through a box of helmets and capes, pulling out a red radio",
+    "Hero winding the handle fast"
+   ],
+   "hud": {
+    "water": 45,
+    "food": 45,
+    "barricade": 95
+   },
+   "onscreen": [
+    "DAY 17"
+   ],
+   "sfx": [
+    "crank whirr",
+    "static"
+   ],
+   "music": "Z5 discovery",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S57"
+  },
+  {
+   "chapter": "Day 17: the radio",
+   "day": 17,
+   "type": "story",
+   "narration": "Static. Then a voice. Coastguard boats will collect survivors from the shore on Day thirty, at six a.m. Bring a light. Be ready.",
+   "shots": [
+    "Close-up: the radio speaker, static lines",
+    "Three faces leaning in around the radio, lantern light"
+   ],
+   "hud": {
+    "water": 45,
+    "food": 45,
+    "barricade": 95
+   },
+   "onscreen": [
+    "DAY 30 · 6 AM"
+   ],
+   "sfx": [
+    "static",
+    "radio voice"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S58"
+  },
+  {
+   "chapter": "Day 19: the gate",
+   "day": 19,
+   "type": "rehook",
+   "narration": "Day nineteen. The corner holds. So they come for the gate instead.",
+   "shots": [
+    "The bridge packed with the dead, the gate bowing",
+    "The portcullis chains rattling"
+   ],
+   "hud": {
+    "water": 30,
+    "food": 35,
+    "barricade": 25
+   },
+   "onscreen": [
+    "DAY 19",
+    "BARRICADE 25%"
+   ],
+   "sfx": [
+    "gate thuds",
+    "chains"
+   ],
+   "music": "Z1 dread",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S59"
+  },
+  {
+   "chapter": "Day 19: the gate",
+   "day": 19,
+   "type": "fact",
+   "narration": "Those three holes in the ceiling are murder holes. Historians say defenders dropped stones, scalding water, hot sand or quicklime through them. Boiling oil was mostly too expensive to waste.",
+   "shots": [
+    "Fact card 'REAL': cutaway of a gate passage with murder holes, icons: stone, water, sand, lime",
+    "Oil barrel icon with a price tag and a red X"
+   ],
+   "hud": {
+    "water": 30,
+    "food": 35,
+    "barricade": 25
+   },
+   "onscreen": [
+    "REAL",
+    "MURDER HOLES"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F3"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S60"
+  },
+  {
+   "chapter": "Day 19: the gate",
+   "day": 19,
+   "type": "story",
+   "narration": "You don't want to hurt anyone. You want the gate jammed. So you drop sand.",
+   "shots": [
+    "Gwen slitting open builder's sand bags from the repair works",
+    "Hero pouring sand down the holes; sand streams into the passage"
+   ],
+   "hud": {
+    "water": 30,
+    "food": 35,
+    "barricade": 25
+   },
+   "onscreen": [],
+   "sfx": [
+    "sand pour"
+   ],
+   "music": "Z8 climax build",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S61"
+  },
+  {
+   "chapter": "Day 19: the gate",
+   "day": 19,
+   "type": "story",
+   "narration": "Ninety bags. By midnight the gate passage is packed solid from floor to ceiling. The gate stops moving.",
+   "shots": [
+    "Time-lapse: the passage filling with sand, lantern light",
+    "Cut away: the gate outside, still; the dead pressing but nothing moving"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 35,
+    "barricade": 80
+   },
+   "onscreen": [
+    "BARRICADE 80%"
+   ],
+   "sfx": [
+    "sand pour",
+    "silence"
+   ],
+   "music": "Z7 relief",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S62"
+  },
+  {
+   "chapter": "Day 19: after the gate",
+   "day": 19,
+   "type": "story",
+   "narration": "Later, Gwen admits she was terrified the whole time. Sam says he wasn't. Nobody believes him.",
+   "shots": [
+    "Three of them sitting against the wall, sand on their faces",
+    "Sam crossing his arms, Gwen and the hero laughing"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 35,
+    "barricade": 80
+   },
+   "onscreen": [],
+   "sfx": [
+    "exhale laugh"
+   ],
+   "music": "Z6 warmth",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S63"
+  },
+  {
+   "chapter": "Day 19: after the gate",
+   "day": 20,
+   "type": "story",
+   "narration": "To celebrate, Sam teaches Gwen to skateboard across the great hall. She falls off twice, then rolls the whole length of it, stick held high like a sword.",
+   "shots": [
+    "Gwen wobbling on the skateboard, Sam holding her elbow",
+    "Gwen rolling across the hall, stick raised, Sam cheering"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 35,
+    "barricade": 80
+   },
+   "onscreen": [],
+   "sfx": [
+    "skateboard roll",
+    "cheer"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S64"
+  },
+  {
+   "chapter": "Day 23: the sea stairs",
+   "day": 23,
+   "type": "story",
+   "narration": "Day twenty-three. Gwen unlocks a door you've never seen. Behind it, stone steps cut into the cliff, all the way down to the sea.",
+   "shots": [
+    "An old iron door in the back wall, Gwen with a huge key",
+    "Steep stone steps zigzagging down the cliff to the waves"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 30,
+    "barricade": 80
+   },
+   "onscreen": [
+    "DAY 23"
+   ],
+   "sfx": [
+    "key turn",
+    "waves"
+   ],
+   "music": "Z5 discovery",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S65"
+  },
+  {
+   "chapter": "Day 21: the rope",
+   "day": 21,
+   "type": "rehook",
+   "narration": "Day twenty-one. The well rope snaps. The bucket, and half your rope, fall a hundred metres into the dark.",
+   "shots": [
+    "The flag rope fraying on the stone lip of the well",
+    "The bucket dropping away into blackness; three faces staring down"
+   ],
+   "hud": {
+    "water": 30,
+    "food": 35,
+    "barricade": 80
+   },
+   "onscreen": [
+    "DAY 21"
+   ],
+   "sfx": [
+    "rope snap",
+    "long fall",
+    "faint splash"
+   ],
+   "music": "Z2 panic pulse",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S66"
+  },
+  {
+   "chapter": "Day 21: the rope",
+   "day": 21,
+   "type": "story",
+   "narration": "You have one rope left, the bell rope in the chapel. And the gift-shop sword, which Sam bends into a hook.",
+   "shots": [
+    "Sam bending the plastic-and-metal sword over his knee into a hook",
+    "Hero pulling a thick bell rope down from the chapel tower"
+   ],
+   "hud": {
+    "water": 30,
+    "food": 35,
+    "barricade": 80
+   },
+   "onscreen": [],
+   "sfx": [
+    "metal bend",
+    "bell clang"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S67"
+  },
+  {
+   "chapter": "Day 21: the rope",
+   "day": 22,
+   "type": "story",
+   "narration": "It takes all night and two hundred tries. At dawn the hook catches the bucket handle, and you pull up water, one hand over the other, for twenty minutes.",
+   "shots": [
+    "Hero lowering the hook, again and again, lantern beside the well",
+    "Dawn: the bucket rising, Gwen and Sam pulling the rope behind the hero"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 35,
+    "barricade": 80
+   },
+   "onscreen": [
+    "DAY 22"
+   ],
+   "sfx": [
+    "rope creak",
+    "splash"
+   ],
+   "music": "Z7 relief",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S68"
+  },
+  {
+   "chapter": "Day 20: on the wall",
+   "day": 20,
+   "type": "rehook",
+   "narration": "Day twenty. Two a.m. You're on watch, and you hear footsteps on the wall walk. Not Gwen's. Not Sam's.",
+   "shots": [
+    "Night, the wall walk, lantern light, the hero turning",
+    "A silhouette at the far end of the wall walk, shuffling closer"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 35,
+    "barricade": 80
+   },
+   "onscreen": [
+    "DAY 20"
+   ],
+   "sfx": [
+    "shuffling footsteps",
+    "music cut"
+   ],
+   "music": "music cut, then Z1",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S69"
+  },
+  {
+   "chapter": "Day 20: on the wall",
+   "day": 20,
+   "type": "story",
+   "narration": "One of them climbed the rubble of the corner tower in the dark. It's between you and the keep, where the others are sleeping.",
+   "shots": [
+    "The zombie on the wall walk, glowing pale eyes, arms out",
+    "The keep's door behind it, Gwen and Sam asleep inside"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 35,
+    "barricade": 80
+   },
+   "onscreen": [],
+   "sfx": [
+    "low growl"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S70"
+  },
+  {
+   "chapter": "Day 20: on the wall",
+   "day": 20,
+   "type": "story",
+   "narration": "You don't fight it. You walk backwards, rattling the lantern, step by step, into the north tower. It follows the light. You slip past it through the garderobe door and lock it in.",
+   "shots": [
+    "Hero walking backwards along the wall, swinging the lantern",
+    "The zombie following the light into a tower doorway",
+    "The hero slamming a heavy door and sliding the bolt; the door thumps from inside"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 35,
+    "barricade": 80
+   },
+   "onscreen": [],
+   "sfx": [
+    "lantern rattle",
+    "door slam",
+    "bolt"
+   ],
+   "music": "Z7 relief",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S71"
+  },
+  {
+   "chapter": "Day 20: on the wall",
+   "day": 21,
+   "type": "story",
+   "narration": "In the morning, Sam paints a new sign for the garderobe door. 'Occupied. Permanently.'",
+   "shots": [
+    "Sam painting a sign in big letters",
+    "The locked tower door with the new sign, a faint thump behind it"
+   ],
+   "hud": {
+    "water": 50,
+    "food": 35,
+    "barricade": 80
+   },
+   "onscreen": [],
+   "sfx": [
+    "brush strokes",
+    "thump"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S72"
+  },
+  {
+   "chapter": "Day 23: the sea stairs",
+   "day": 23,
+   "type": "fact",
+   "narration": "Castles on the coast were built for this. Harlech Castle in Wales was held from 1461 to 1468, often called the longest siege in British history, partly because boats could still reach it from the sea.",
+   "shots": [
+    "Fact card 'REAL': Harlech on its rock, a ship below with supply barrels",
+    "Map: the sea route to the castle"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 30,
+    "barricade": 80
+   },
+   "onscreen": [
+    "REAL",
+    "HARLECH, 1461-1468"
+   ],
+   "sfx": [
+    "stamp",
+    "gulls"
+   ],
+   "music": null,
+   "sources": [
+    "F4"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S73"
+  },
+  {
+   "chapter": "Day 23: the sea stairs",
+   "day": 23,
+   "type": "story",
+   "narration": "If a boat comes on Day thirty, this is where it will come.",
+   "shots": [
+    "Hero looking down the stairs to a small stone landing",
+    "Three figures on the cliff path at sunset"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 30,
+    "barricade": 80
+   },
+   "onscreen": [],
+   "sfx": [
+    "wind"
+   ],
+   "music": "Z6 warmth",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S74"
+  },
+  {
+   "chapter": "Day 29: the corner",
+   "day": 29,
+   "type": "rehook",
+   "narration": "Day twenty-nine. The rain comes back. And the corner tower starts to slide.",
+   "shots": [
+    "Storm: rain lashing the castle",
+    "The barricade in the corner shifting, mud running"
+   ],
+   "hud": {
+    "water": 20,
+    "food": 15,
+    "barricade": 40
+   },
+   "onscreen": [
+    "DAY 29",
+    "BARRICADE 40%"
+   ],
+   "sfx": [
+    "thunder",
+    "stone crack"
+   ],
+   "music": "Z1 dread",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S75"
+  },
+  {
+   "chapter": "Day 29: the corner",
+   "day": 29,
+   "type": "story",
+   "narration": "Lightning shows you the hills behind the castle. For the first time, you see how many there are. Not hundreds. Thousands. All walking this way.",
+   "shots": [
+    "Lightning flash: the hills covered with shambling figures",
+    "Hero's face lit by the flash, eyes wide"
+   ],
+   "hud": {
+    "water": 20,
+    "food": 15,
+    "barricade": 40
+   },
+   "onscreen": [
+    "1000s"
+   ],
+   "sfx": [
+    "thunder",
+    "groans"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S76"
+  },
+  {
+   "chapter": "Day 29: the corner",
+   "day": 29,
+   "type": "choice",
+   "narration": "Run for the stairs tonight in the storm? Or hold the keep until dawn?",
+   "shots": [
+    "Choice cards: A 'RUN TONIGHT' / B 'HOLD TILL DAWN'"
+   ],
+   "hud": {
+    "water": 20,
+    "food": 15,
+    "barricade": 40
+   },
+   "onscreen": [
+    "A: RUN TONIGHT",
+    "B: HOLD TILL DAWN"
+   ],
+   "sfx": [
+    "clock tick x2"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 2.0,
+   "id": "S77"
+  },
+  {
+   "chapter": "Day 25: the stairs",
+   "day": 25,
+   "type": "story",
+   "narration": "Day twenty-five. You climb down the sea stairs to check them. Halfway down, twenty steps are missing, washed away into the rocks.",
+   "shots": [
+    "Hero climbing down the zigzag steps, wind tearing at his scarf",
+    "A gap in the stairs, waves smashing far below"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 25,
+    "barricade": 75
+   },
+   "onscreen": [
+    "DAY 25"
+   ],
+   "sfx": [
+    "waves",
+    "wind"
+   ],
+   "music": "Z1 dread",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S78"
+  },
+  {
+   "chapter": "Day 24: half rations",
+   "day": 24,
+   "type": "story",
+   "narration": "Day twenty-four. Six days left, and food for four. You cut everyone's portion in half.",
+   "shots": [
+    "Three bowls on the table, each half full",
+    "The hero sliding a calendar mark: six days left"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 22,
+    "barricade": 75
+   },
+   "onscreen": [
+    "DAY 24",
+    "FOOD 22%"
+   ],
+   "sfx": [
+    "stomach growl"
+   ],
+   "music": "Z5 lonely",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S79"
+  },
+  {
+   "chapter": "Day 24: half rations",
+   "day": 24,
+   "type": "story",
+   "narration": "You start giving half of your half to Sam when he's not looking. Gwen sees. She doesn't say anything. She just starts doing the same.",
+   "shots": [
+    "The hero tipping peas into Sam's bowl behind his back",
+    "Gwen quietly doing the same, catching the hero's eye"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 22,
+    "barricade": 75
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": "Z6 warmth",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S80"
+  },
+  {
+   "chapter": "Day 25: the stairs",
+   "day": 26,
+   "type": "story",
+   "narration": "So you build a bridge out of the castle itself. Two oak benches from the great hall, the chapel bell rope, and every tent peg in the camp.",
+   "shots": [
+    "Hero and Sam carrying a long oak bench down the stairs",
+    "The bench laid across the gap, ropes lashed to iron rings"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 20,
+    "barricade": 75
+   },
+   "onscreen": [
+    "DAY 26"
+   ],
+   "sfx": [
+    "hammering",
+    "waves"
+   ],
+   "music": "Z3 survival planning",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S81"
+  },
+  {
+   "chapter": "Day 25: the stairs",
+   "day": 27,
+   "type": "story",
+   "narration": "Gwen insists on testing it herself. She crosses with her walking stick, doesn't look down, and says, 'Well. That will do.'",
+   "shots": [
+    "Gwen crossing the bench bridge carefully, hero and Sam holding their breath",
+    "Gwen on the far side, brushing her skirt down"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 20,
+    "barricade": 70
+   },
+   "onscreen": [
+    "DAY 27"
+   ],
+   "sfx": [
+    "creak",
+    "exhale laugh"
+   ],
+   "music": "Z6 warmth",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S82"
+  },
+  {
+   "chapter": "Day 28: the rehearsal",
+   "day": 28,
+   "type": "story",
+   "narration": "Day twenty-eight. You rehearse the escape. From the top of the keep, across the courtyard, through the iron door, down two hundred and ten steps, over the bench bridge, to the landing.",
+   "shots": [
+    "Overhead map: a dotted route from the keep to the sea landing",
+    "The three of them running the route in daylight, Gwen with her stick"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 15,
+    "barricade": 60
+   },
+   "onscreen": [
+    "DAY 28"
+   ],
+   "sfx": [
+    "footsteps",
+    "waves"
+   ],
+   "music": "Z3 survival planning",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S83"
+  },
+  {
+   "chapter": "Day 28: the rehearsal",
+   "day": 28,
+   "type": "story",
+   "narration": "First try: nine minutes. Second: seven. By sunset, Gwen gets it down to six, and refuses to say how much it hurts.",
+   "shots": [
+    "A stopwatch reading 9:02, then 7:10, then 6:00",
+    "Gwen sitting on a step, rubbing her knee, waving them away"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 15,
+    "barricade": 60
+   },
+   "onscreen": [
+    "6 MINUTES"
+   ],
+   "sfx": [
+    "stopwatch click"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S84"
+  },
+  {
+   "chapter": "Day 28: the rehearsal",
+   "day": 28,
+   "type": "story",
+   "narration": "That evening, Sam finds old graffiti scratched into the chapel wall: names and dates, some of them hundreds of years old. He adds three more, and the date.",
+   "shots": [
+    "Close-up: old carved initials and dates in the stone, worn smooth",
+    "Sam scratching 'SAM · GWEN' and the hero's initial with a tent peg, hero watching"
+   ],
+   "hud": {
+    "water": 25,
+    "food": 15,
+    "barricade": 60
+   },
+   "onscreen": [],
+   "sfx": [
+    "stone scratch"
+   ],
+   "music": "Z6 warmth",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S85"
+  },
+  {
+   "chapter": "Day 29: the last night",
+   "day": 29,
+   "type": "story",
+   "narration": "On the last night, nobody talks about the boat. Gwen talks about her first day as a volunteer, forty years ago, when she got lost in the keep and a stranger showed her the way out.",
+   "shots": [
+    "Three of them on the keep roof under a cloak, lantern between them",
+    "Gwen talking, Sam half asleep on her shoulder"
+   ],
+   "hud": {
+    "water": 20,
+    "food": 15,
+    "barricade": 40
+   },
+   "onscreen": [],
+   "sfx": [
+    "rain",
+    "candle flicker"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S86"
+  },
+  {
+   "chapter": "Day 30: the boat",
+   "day": 30,
+   "type": "story",
+   "narration": "You hold. All night, on the top of the keep, with a lantern and a plastic sword.",
+   "shots": [
+    "Top of the keep at night, three figures under a blanket",
+    "The corner barricade collapsing in the dark below"
+   ],
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "DAY 30"
+   ],
+   "sfx": [
+    "rain",
+    "rumble"
+   ],
+   "music": "Z8 climax build",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S87"
+  },
+  {
+   "chapter": "Day 30: the boat",
+   "day": 30,
+   "type": "story",
+   "narration": "Six a.m. A grey shape on the sea. A boat, turning toward the cliff.",
+   "shots": [
+    "Dawn: a grey lifeboat on the horizon",
+    "Sam waving the gift-shop sword over his head"
+   ],
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 5
+   },
+   "onscreen": [
+    "6:00 AM"
+   ],
+   "sfx": [
+    "boat horn"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S88"
+  },
+  {
+   "chapter": "Day 30: the boat",
+   "day": 30,
+   "type": "story",
+   "narration": "You hold the lantern up over the battlements and swing it from side to side, the way the radio told you. Three long swings. Three short. The boat flashes back.",
+   "shots": [
+    "Hero on the battlements swinging the lantern in big arcs",
+    "Far out on the grey sea, a light flashing back from the boat"
+   ],
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 5
+   },
+   "onscreen": [],
+   "sfx": [
+    "lantern rattle",
+    "boat horn"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S89"
+  },
+  {
+   "chapter": "Day 30: the boat",
+   "day": 30,
+   "type": "story",
+   "narration": "Down the sea stairs. Two hundred and ten steps. Gwen counts every one.",
+   "shots": [
+    "Hero, Gwen and Sam running down the zigzag steps",
+    "The dead pouring through the broken corner and down the stairs behind them"
+   ],
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 0
+   },
+   "onscreen": [
+    "210 STEPS"
+   ],
+   "sfx": [
+    "footsteps",
+    "groans"
+   ],
+   "music": "Z8 peak",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S90"
+  },
+  {
+   "chapter": "Day 30: the boat",
+   "day": 30,
+   "type": "story",
+   "narration": "Five forty. The sand in the gate passage starts to move. Somewhere below you, the dead are digging through it with their hands.",
+   "shots": [
+    "Inside the gate passage: the packed sand shifting, a hand pushing through",
+    "Hero on top of the keep, hearing it, turning pale"
+   ],
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 5
+   },
+   "onscreen": [
+    "5:40 AM"
+   ],
+   "sfx": [
+    "sand shifting"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S91"
+  },
+  {
+   "chapter": "Day 30: the boat",
+   "day": 30,
+   "type": "story",
+   "narration": "Five fifty. The corner tower finally falls. The dead pour into the courtyard. You light the lantern and run.",
+   "shots": [
+    "The corner tower collapsing in a cloud of dust",
+    "Zombies streaming into the courtyard; three figures running across the wall walk with a lantern"
+   ],
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 0
+   },
+   "onscreen": [
+    "5:50 AM"
+   ],
+   "sfx": [
+    "collapse rumble",
+    "crowd roar"
+   ],
+   "music": "Z8 climax build",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S92"
+  },
+  {
+   "chapter": "Day 30: the boat",
+   "day": 30,
+   "type": "story",
+   "narration": "Sam jumps. Gwen is lifted. You go last, and the boat pulls away as the first of them reaches the water.",
+   "shots": [
+    "Sam leaping into the boat",
+    "Crew lifting Gwen aboard",
+    "Hero jumping; the dead stopping at the edge of the landing, waves crashing"
+   ],
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 0
+   },
+   "onscreen": [],
+   "sfx": [
+    "splash",
+    "engine roar"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S93"
+  },
+  {
+   "chapter": "Ending",
+   "day": 30,
+   "type": "story",
+   "narration": "On the boat, the coastguard hands Sam a radio. A voice comes through the static. His mum. She's on a boat too, three miles up the coast. Sam doesn't say anything for a long time. Then he laughs, and cries, and laughs.",
+   "shots": [
+    "Sam holding the radio to his ear, eyes filling up",
+    "Gwen with her arm round Sam, the hero smiling, wrapped in a blanket"
+   ],
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 0
+   },
+   "onscreen": [],
+   "sfx": [
+    "radio static",
+    "engine"
+   ],
+   "music": "Z6 warmth",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S94"
+  },
+  {
+   "chapter": "Day 30: the boat",
+   "day": 30,
+   "type": "story",
+   "narration": "At the bench bridge, Gwen's stick slips. You grab her arm, and Sam grabs yours, and for a second all three of you hang over the sea.",
+   "shots": [
+    "Gwen slipping on the bench bridge, the hero catching her arm",
+    "Sam holding the hero's scarf and belt, straining",
+    "Below: the waves and rocks"
+   ],
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 0
+   },
+   "onscreen": [],
+   "sfx": [
+    "slip",
+    "waves crash"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S95"
+  },
+  {
+   "chapter": "Ending",
+   "day": 30,
+   "type": "rehook",
+   "narration": "As the castle shrinks behind you, Gwen points along the coast. On the next headland, another castle. And someone in its tower is flashing a light.",
+   "shots": [
+    "Wide: the boat leaving the cliff, castle behind",
+    "The next headland: a ruined castle, a light flashing in the tower"
+   ],
+   "hud": null,
+   "onscreen": [
+    "SOMEONE ELSE"
+   ],
+   "sfx": [
+    "engine",
+    "stinger"
+   ],
+   "music": "Z9 cliffhanger",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S96"
+  },
+  {
+   "chapter": "End",
+   "day": null,
+   "type": "outro",
+   "narration": "So, would you have sent Sam out for the shortbread? Tell me in the comments.",
+   "shots": [
+    "Hero on the boat, wrapped in a blanket, looking at camera",
+    "Choice cards A/B from Day 12 reappear small"
+   ],
+   "hud": null,
+   "onscreen": [
+    "A or B?"
+   ],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S97"
+  },
+  {
+   "chapter": "End",
+   "day": null,
+   "type": "outro",
+   "narration": "Next time: Zombie Outbreak. A new place. Thirty more days.",
+   "shots": [
+    "Castle at night in the distance",
+    "End screen 20 s: next-episode slot, subscribe slot"
+   ],
+   "hud": null,
+   "onscreen": [
+    "NEXT EPISODE"
+   ],
+   "sfx": [
+    "title hit"
+   ],
+   "music": "Z9 end-screen loop",
+   "sources": [],
+   "pause_after_s": 20.0,
+   "id": "S98"
+  }
+ ],
+ "tts_speed": 0.92
+}
