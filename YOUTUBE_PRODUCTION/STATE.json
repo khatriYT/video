@@ -1,40 +1,110 @@
 {
-  "_read_me_first": "Compact project state. Read this file instead of re-reading code/docs. Update it after each step.",
-  "updated": "2026-12-08",
-  "repo": {"name": "khatriYT/video", "branch": "ccr-82bff6bd-fiyrgo", "root": "YOUTUBE_PRODUCTION/"},
-  "channel": {"name": "Decoded Ancestors", "url": "https://youtube.com/@decodedancestors",
-    "stats_2dec": {"subs": 5, "videos": 17, "ctr_pct": "2-3", "drop_off_s": 40},
-    "plan": "one series; title 'Zombie Outbreak: 30 Days <place> (ANIMATED)'; hook in first 5 s; re-hooks at 30/50/80%"},
-  "owner_rules": ["no installs/paid services/signups without asking", "never invent facts; only sourced facts on screen",
-    "never overwrite files: versioned _v1,_v2; ask before deleting", "original work only", "never expose secrets",
-    "approval gates: topic, script/style frames (Gate 1), review cut (Gate 2), final", "keep context/credit use low"],
-  "machine": {"cpu": 4, "gpu": false, "tts": "Kokoro ONNX /home/user/kokoro (voice am_fenrir)", "ffmpeg": "6.1",
-    "fonts": "Inter (OFL) /usr/share/fonts/opentype/inter", "note": "container resets when idle; keep work committed"},
-  "pipeline_2d": {"dir": "tools/museum2d",
-    "files": {"gfx.py": "Canvas: paint/soft/lightmap/bloom/particles/blit/layer (2x supersample, alpha layers)",
-      "rig.py": "person(cv,L,x,y,k,who,pose,expr,facing,armour,back,scarf) who=hero|okafor|priya|zombie",
-      "act.py": "actor(cv,L,x,y,k,who,t,action) idle|walk|limp|run|creep|shamble|sit|lie",
-      "props.py": "ctext, zombie_back, reach_hand, flashlight, beam, halberd, fire, smoke, rope_post, velvet_rope",
-      "envs.py": "plates: staircase, overhead, ceiling, archive, lobby, street, cafe, giftshop, card_backdrop, egypt, plan_chest, courtyard, hob, medieval(+inset), battlefield, storage, corridor, vent, gallery_night, roof, aztec, kitchen, stairwell, aerial, heli_interior",
-      "cards.py": "panel, person_icon, jug, red_x, calendar, phone, choice_cards, clock_tick, char_card",
-      "hud.py": "Overlay: hud(day,values), text (asserts y<=918), stamp REAL",
-      "anim.py": "Shot, Cam, render_shot (plate cached, actors on twos), render_still, sprite cache",
-      "episode.py": "render <SIDs> [--preview] | stills <SIDs> | list ; VERSIONS map for re-cuts",
-      "timing.py": "narration durations -> museum_scenes_timed_v2.json (choice hold shots, max 4.8 s shots)",
-      "tts_museum.py": "one wav per scene", "audio_museum.py": "music Z1-Z9 + SFX synth + duck + captions (auto-versioned)",
-      "assemble_museum.py": "review|master (loudnorm -14 LUFS)", "qc_museum.py": "QC md + contact sheet",
-      "thumbs_museum.py": "code-drawn thumbnails", "sc_ch1..4.py": "scene shot code S01-S62"},
-    "speed": "~0.9 s/frame/core at 1080p; full 7:50 episode ~2 h on 4 cores"},
-  "episodes": {
-    "ep3_vultures": {"status": "finished, owner approval pending"},
-    "ep4_bats": {"status": "uploaded by owner as 'We Lost 90% of These Bats. Here's What Happened Next'", "folder": "01_PROJECTS/what_if_bats_disappeared"},
-    "zombie_museum_s1e1": {"folder": "01_PROJECTS/zombie_museum_s1e1",
-      "title": "Zombie Outbreak: 30 Days Locked Inside a History Museum (ANIMATED)",
-      "status": "Gate 2 OPEN: review cut sent, waiting for owner approval",
-      "done": ["Gate1 style frames approved", "62 scenes rendered renders/S##_v1 (S14,S21 v2)", "mix v4 -14.2 LUFS TP -1.5",
-        "captions 12_Exports/museum_s1e1_captions_v4.srt", "QC v1 all pass", "review 12_Exports/museum_s1e1_REVIEW_720p_light_v1.mp4 (718MB spec file not in git)",
-        "thumbnail prompts 14_Delivery/THUMBNAIL_PROMPTS_v1.md", "thumb A code-drawn 13_Thumbnails/thumb_A_too_heavy_v1.png"],
-      "todo_after_approval": ["1080p master: python3 assemble_museum.py master", "chapters from scene.chapter starts", "thumbs B,C"],
-      "runtime_s": 469.7, "cliffhanger": "light switches on in basement archive -> Ep 2"}},
-  "next_video": {"status": "topic not chosen yet (topic gate)", "options": ["Zombie Outbreak S1E2: back into the museum (continues cliffhanger)", "Zombie Outbreak: new place", "30 Days as an Ancestor series"]}
+ "_read_me_first": "Compact project state. Read this file instead of re-reading code/docs. Update it after each step.",
+ "updated": "2026-12-08",
+ "repo": {
+  "name": "khatriYT/video",
+  "branch": "ccr-82bff6bd-fiyrgo",
+  "root": "YOUTUBE_PRODUCTION/"
+ },
+ "channel": {
+  "name": "Decoded Ancestors",
+  "url": "https://youtube.com/@decodedancestors",
+  "stats_2dec": {
+   "subs": 5,
+   "videos": 17,
+   "ctr_pct": "2-3",
+   "drop_off_s": 40
+  },
+  "plan": "one series; title 'Zombie Outbreak: 30 Days <place> (ANIMATED)'; hook in first 5 s; re-hooks at 30/50/80%"
+ },
+ "owner_rules": [
+  "no installs/paid services/signups without asking",
+  "never invent facts; only sourced facts on screen",
+  "never overwrite files: versioned _v1,_v2; ask before deleting",
+  "original work only",
+  "never expose secrets",
+  "approval gates: topic, script/style frames (Gate 1), review cut (Gate 2), final",
+  "keep context/credit use low"
+ ],
+ "machine": {
+  "cpu": 4,
+  "gpu": false,
+  "tts": "Kokoro ONNX /home/user/kokoro (voice am_fenrir)",
+  "ffmpeg": "6.1",
+  "fonts": "Inter (OFL) /usr/share/fonts/opentype/inter",
+  "note": "container resets when idle; keep work committed"
+ },
+ "pipeline_2d": {
+  "dir": "tools/museum2d",
+  "files": {
+   "gfx.py": "Canvas: paint/soft/lightmap/bloom/particles/blit/layer (2x supersample, alpha layers)",
+   "rig.py": "person(cv,L,x,y,k,who,pose,expr,facing,armour,back,scarf) who=hero|okafor|priya|zombie",
+   "act.py": "actor(cv,L,x,y,k,who,t,action) idle|walk|limp|run|creep|shamble|sit|lie",
+   "props.py": "ctext, zombie_back, reach_hand, flashlight, beam, halberd, fire, smoke, rope_post, velvet_rope",
+   "envs.py": "plates: staircase, overhead, ceiling, archive, lobby, street, cafe, giftshop, card_backdrop, egypt, plan_chest, courtyard, hob, medieval(+inset), battlefield, storage, corridor, vent, gallery_night, roof, aztec, kitchen, stairwell, aerial, heli_interior",
+   "cards.py": "panel, person_icon, jug, red_x, calendar, phone, choice_cards, clock_tick, char_card",
+   "hud.py": "Overlay: hud(day,values), text (asserts y<=918), stamp REAL",
+   "anim.py": "Shot, Cam, render_shot (plate cached, actors on twos), render_still, sprite cache",
+   "episode.py": "render <SIDs> [--preview] | stills <SIDs> | list ; VERSIONS map for re-cuts",
+   "timing.py": "narration durations -> museum_scenes_timed_v2.json (choice hold shots, max 4.8 s shots)",
+   "tts_museum.py": "one wav per scene",
+   "audio_museum.py": "music Z1-Z9 + SFX synth + duck + captions (auto-versioned)",
+   "assemble_museum.py": "review|master (loudnorm -14 LUFS)",
+   "qc_museum.py": "QC md + contact sheet",
+   "thumbs_museum.py": "code-drawn thumbnails",
+   "sc_ch1..4.py": "scene shot code S01-S62"
+  },
+  "speed": "~0.9 s/frame/core at 1080p; full 7:50 episode ~2 h on 4 cores"
+ },
+ "episodes": {
+  "ep3_vultures": {
+   "status": "finished, owner approval pending"
+  },
+  "ep4_bats": {
+   "status": "uploaded by owner as 'We Lost 90% of These Bats. Here's What Happened Next'",
+   "folder": "01_PROJECTS/what_if_bats_disappeared"
+  },
+  "zombie_museum_s1e1": {
+   "folder": "01_PROJECTS/zombie_museum_s1e1",
+   "title": "Zombie Outbreak: 30 Days Locked Inside a History Museum (ANIMATED)",
+   "status": "Gate 2 OPEN: review cut sent, waiting for owner approval",
+   "done": [
+    "Gate1 style frames approved",
+    "62 scenes rendered renders/S##_v1 (S14,S21 v2)",
+    "mix v4 -14.2 LUFS TP -1.5",
+    "captions 12_Exports/museum_s1e1_captions_v4.srt",
+    "QC v1 all pass",
+    "review 12_Exports/museum_s1e1_REVIEW_720p_light_v1.mp4 (718MB spec file not in git)",
+    "thumbnail prompts 14_Delivery/THUMBNAIL_PROMPTS_v1.md",
+    "thumb A code-drawn 13_Thumbnails/thumb_A_too_heavy_v1.png"
+   ],
+   "todo_after_approval": [
+    "1080p master: python3 assemble_museum.py master",
+    "chapters from scene.chapter starts",
+    "thumbs B,C"
+   ],
+   "runtime_s": 469.7,
+   "cliffhanger": "light switches on in basement archive -> Ep 2"
+  }
+ },
+ "next_video": {
+  "status": "SCRIPT GATE OPEN: script v1 sent, waiting for owner approval",
+  "folder": "01_PROJECTS/zombie_castle_s1e2",
+  "title": "Zombie Outbreak: 30 Days Trapped in a Medieval Castle (ANIMATED)",
+  "files": {
+   "scenes": "castle_scenes_v1.json (44 scenes, 89 shots, 801 words, ~5:40)",
+   "script": "CASTLE_SCRIPT_v1.md"
+  },
+  "facts": {
+   "F1": "Beeston well ~124 m (Historic England)",
+   "F2": "Rochester 1215, fat of 40 pigs, ~2 months then starved (English Heritage)",
+   "F3": "murder holes: stones/scalding water/hot sand/quicklime; oil too expensive",
+   "F4": "Harlech 1461-1468, supplied by sea, 'often called' longest siege"
+  },
+  "next_steps": [
+   "owner approves script",
+   "Gate 1 style frames (castle gate, well, sea stairs)",
+   "reuse tools/museum2d engine; new envs + Gwen/Sam rigs"
+  ]
+ }
 }
