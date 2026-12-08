@@ -149,3 +149,18 @@ def velvet_rope(cv, L, a, b, sag, k=1.0, wobble=0.0):
         y = a[1] + (b[1] - a[1]) * t + sag * 4 * t * (1 - t) + wobble * math.sin(t * math.pi * 3)
         pts.append((x, y))
     cv.paint([("line", pts, 11 * k)], "#B3122A", L, outline=3.5 * k, size_hint=12 * k)
+
+
+def walking_stick(cv, L, hand, k=1.0, foot=None):
+    """Gwen's walking stick from the hand to the ground (foot point)."""
+    fx, fy = foot or (hand[0] + 20 * k, hand[1] + 150 * k)
+    cv.paint([("capsule", (hand[0], hand[1] - 10 * k), (fx, fy), 5 * k, 4 * k)], "#6A4426", L, outline=3 * k)
+    cv.paint([("ellipse", hand[0], hand[1] - 12 * k, 10 * k, 7 * k)], "#4A2E18", L, outline=2.5 * k)
+
+
+def skateboard(cv, L, x, y, k=1.0, ang=0.0):
+    a = math.radians(ang)
+    dx, dy = math.cos(a) * 70 * k, math.sin(a) * 70 * k
+    cv.paint([("capsule", (x - dx, y - dy), (x + dx, y + dy), 9 * k, 9 * k)], "#D7263D", L, outline=3.5 * k)
+    for s in (-0.6, 0.6):
+        cv.paint([("ellipse", x + dx * s, y + dy * s + 12 * k, 7 * k, 7 * k)], "#F2E6C8", L, outline=2.5 * k)

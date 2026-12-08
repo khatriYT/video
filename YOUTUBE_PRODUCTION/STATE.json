@@ -89,7 +89,7 @@
   }
  },
  "next_video": {
-  "status": "SCRIPT GATE OPEN: script v5 (15 min) sent, waiting for owner approval",
+  "status": "GATE 1 OPEN: castle style frames v2 sent (gate, well, sea stairs, Rochester fact); script v5 approved",
   "folder": "01_PROJECTS/zombie_castle_s1e2",
   "title": "Zombie Outbreak: 30 Days Trapped in a Medieval Castle (ANIMATED)",
   "files": {
@@ -106,9 +106,16 @@
    "F7": "arrow slits narrow outside, wide inside"
   },
   "next_steps": [
-   "owner approves script",
-   "Gate 1 style frames (castle gate, well, sea stairs)",
-   "reuse tools/museum2d engine; new envs + Gwen/Sam rigs"
+   "owner approves Gate 1",
+   "tts (speed 0.92) + timing for castle_scenes_v5.json",
+   "scene code sc_castle*.py reusing engine; render ~4 h",
+   "audio/QC/review -> Gate 2"
+  ],
+  "done": [
+   "script v5 approved 2026-12-08",
+   "rig: gwen + sam added (rig.py), props walking_stick/skateboard",
+   "envs_castle.py: plate_gate_bridge, plate_courtyard_well(+well()), plate_sea_stairs",
+   "styleframes_castle.py -> 07_StyleFrames/*_v2.png"
   ]
  }
 }

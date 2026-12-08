@@ -7,7 +7,8 @@ import math
 
 from gfx import C
 
-SKIN = {"hero": "#F4EBDD", "okafor": "#8A5A3C", "priya": "#C98E62", "zombie": "#8FA88A"}
+SKIN = {"hero": "#F4EBDD", "okafor": "#8A5A3C", "priya": "#C98E62", "zombie": "#8FA88A", "gwen": "#F2D3BC",
+        "sam": "#B9825A"}
 EXPR = ("neutral", "fear", "shock", "determined", "exhausted", "relief", "wince", "deadpan")
 
 
@@ -85,7 +86,7 @@ def face(cv, J, k, who, expr="neutral", facing=0, blink=0.0, sweat=False):
               "relief": (-6, 2), "wince": (8, -8), "deadpan": (2, 0)}[expr]
         inner = (cx - s * 10 * k, cy - eye_r * 1.25 - 6 * k + bt[1] * k * 0.6)
         outer = (cx + s * 12 * k, cy - eye_r * 1.25 - 6 * k + (bt[0] * -0.3 + bt[1] * -0.3) * k)
-        cv.paint([("capsule", inner, outer, 3.4 * k, 2.6 * k)], "#3A2A24" if who != "okafor" else "#D8D8D8",
+        cv.paint([("capsule", inner, outer, 3.4 * k, 2.6 * k)], "#D8D8D8" if who in ("okafor", "gwen") else "#3A2A24",
                  None, outline=0, flat=True)
     # nose
     cv.flat([("capsule", (hx + ex * 1.6, hy + 8 * k), (hx + ex * 1.6 + 3 * k, hy + 14 * k), 1.8 * k, 1.8 * k)],
@@ -134,6 +135,10 @@ def person(cv, L, x, y, k, who="hero", pose=None, expr="neutral", facing=0, armo
         o = dict(top="#2C3E66", legs="#22304F", shoe="#141018")
     elif who == "priya":
         o = dict(top="#7A1F3D", legs="#4A4E5A", shoe="#2A2024")
+    elif who == "gwen":     # castle volunteer, 70: long green re-enactor's dress, walking boots
+        o = dict(top="#3E7A4A", legs="#2E3A30", shoe="#5A3A22")
+    elif who == "sam":      # 15: blue hoodie, jeans, white trainers
+        o = dict(top="#2F5F9E", legs="#3A4458", shoe="#E8E8E8")
     elif who == "zombie":
         o = dict(top=(outfit or "#6A6E5A"), legs="#3A3A36", shoe="#2A2622")
     if outfit and who != "zombie":
@@ -161,6 +166,17 @@ def person(cv, L, x, y, k, who="hero", pose=None, expr="neutral", facing=0, armo
                        (hp[0] - tw * 0.82, hp[1] + 6 * k)]),
              ("ellipse", n[0], n[1] + 10 * k, tw, 16 * k), ("ellipse", hp[0], hp[1], tw * 0.84, 14 * k)]
     cv.paint(torso, o["top"], L, outline=4.5 * k, tex=0.04)
+    if who == "gwen":     # long skirt over the legs + cream shawl collar
+        cv.paint([("poly", [(hp[0] - tw * 0.85, hp[1] - 6 * k), (hp[0] + tw * 0.85, hp[1] - 6 * k),
+                            (hp[0] + tw * 1.25, hp[1] + 100 * k), (hp[0] - tw * 1.25, hp[1] + 100 * k)])], o["top"], L,
+                 outline=4.5 * k, tex=0.06)
+        cv.paint([("ellipse", n[0], n[1] + 12 * k, tw * 0.95, 18 * k)], "#E8DCC0", L, outline=3.5 * k)
+    if who == "sam":      # hood behind the neck, front pocket, drawstrings
+        cv.paint([("ellipse", n[0], n[1] + 2 * k, tw * 0.9, 16 * k)], "#26508A", L, outline=3.5 * k)
+        cv.paint([("rrect", hp[0] - tw * 0.55, hp[1] - 36 * k, hp[0] + tw * 0.55, hp[1] - 6 * k, 8 * k)], "#26508A",
+                 None, outline=3 * k, flat=True)
+        cv.flat([("line", [(n[0] - 8 * k, n[1] + 14 * k), (n[0] - 10 * k, n[1] + 44 * k)], 2.5 * k),
+                 ("line", [(n[0] + 8 * k, n[1] + 14 * k), (n[0] + 10 * k, n[1] + 44 * k)], 2.5 * k)], "#E8E8E8")
     if who == "zombie":   # ragged hem and tears
         cv.flat([("poly", [(hp[0] - tw * 0.8, hp[1] + 4 * k), (hp[0] - tw * 0.5, hp[1] + 18 * k),
                            (hp[0] - tw * 0.2, hp[1] + 6 * k), (hp[0] + tw * 0.1, hp[1] + 20 * k),
@@ -212,6 +228,15 @@ def person(cv, L, x, y, k, who="hero", pose=None, expr="neutral", facing=0, armo
         cv.paint([("ellipse", hx, hy - 34 * k, 50 * k, 20 * k), ("rrect", hx - 6 * k, hy - 34 * k, hx + 64 * k,
                   hy - 22 * k, 6 * k)], "#1E2A48", L, outline=4 * k)
         cv.paint([("ellipse", hx, hy - 42 * k, 8 * k, 6 * k)], "#D8B04A", None, outline=2 * k, flat=True)
+    if who == "gwen":     # grey hair with a bun on top
+        cv.paint([("ellipse", hx, hy - 28 * k, 50 * k, 24 * k), ("ellipse", hx, hy - 58 * k, 20 * k, 16 * k),
+                  ("ellipse", hx - 42 * k, hy - 8 * k, 12 * k, 22 * k), ("ellipse", hx + 42 * k, hy - 8 * k, 12 * k,
+                                                                        22 * k)], "#C8C8CC", L, outline=4 * k, tex=0.08)
+    if who == "sam":      # messy dark hair
+        cv.paint([("poly", [(hx - 52 * k, hy - 8 * k), (hx - 50 * k, hy - 40 * k), (hx - 30 * k, hy - 60 * k),
+                            (hx - 10 * k, hy - 50 * k), (hx + 8 * k, hy - 66 * k), (hx + 24 * k, hy - 52 * k),
+                            (hx + 46 * k, hy - 58 * k), (hx + 52 * k, hy - 30 * k), (hx + 50 * k, hy - 6 * k),
+                            (hx + 30 * k, hy - 26 * k), (hx - 30 * k, hy - 26 * k)])], "#2A1E18", L, outline=4 * k)
     if who == "zombie":
         cv.flat([("poly", [(hx - 40 * k, hy - 30 * k), (hx - 20 * k, hy - 46 * k), (hx + 6 * k, hy - 40 * k),
                            (hx + 30 * k, hy - 46 * k), (hx + 44 * k, hy - 28 * k)])], "#4A5444")
@@ -221,6 +246,9 @@ def person(cv, L, x, y, k, who="hero", pose=None, expr="neutral", facing=0, armo
             cv.paint([("ellipse", hx + 6 * k, hy + 34 * k, 12 * k, 26 * k)], "#1E1418", L, outline=3 * k)
         elif who == "zombie":
             cv.paint([("ellipse", hx, hy - 10 * k, 44 * k, 34 * k)], "#3E463A", L, outline=0, tex=0.15)
+        elif who in ("gwen", "sam"):
+            cv.paint([("ellipse", hx, hy - 4 * k, 50 * k, 46 * k)], "#C8C8CC" if who == "gwen" else "#2A1E18", L,
+                     outline=4 * k, tex=0.08)
     else:
         face(cv, J, k, who, expr, facing, blink, sweat)
     if armour:    # bascinet: dome with an open face, cheek guards, visor raised on side pivots
