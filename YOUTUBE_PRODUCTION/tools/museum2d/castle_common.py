@@ -223,7 +223,7 @@ def make_shot(sid, sh, spec, idx, nshots):
         texts = spec["texts"]
     stamp = None
     if s["type"] == "fact" and idx == 0 and not spec.get("no_stamp"):
-        stamp = dict(x=spec.get("stamp_x", 1600), y=spec.get("stamp_y", 780), t0=0.15, angle=-12, scale=0.85)
+        stamp = dict(x=spec.get("stamp_x", 1600), y=spec.get("stamp_y", 690), t0=0.15, angle=-12, scale=0.85)
     ov, ok = make_overlay(sid, sh["start"], texts=texts, stamp=stamp, extra=spec.get("extra"))
     cam = Cam(*(spec.get("cam") or ((1.0, 960, 540), (1.06, 960, 540))), shake_amp=spec.get("shake", 0))
     shot = Shot(sh["id"], sh["dur"], plate=plate, plate_key=key, actors=actors if (cast or fxs or custom) else None,
