@@ -13,8 +13,11 @@ import subprocess
 from PIL import Image, ImageDraw, ImageFont
 
 import episode
-import scenes_museum  # noqa: F401
-from anim import RENDERS
+from anim import EP, EPISODES, RENDERS
+import importlib
+importlib.import_module(EPISODES[EP][2])
+SRC_JSON = {"museum": "museum_scenes.json", "castle": "castle_scenes_v6.json"}[EP]
+NAME = {"museum": "museum_s1e1", "castle": "castle_s1e2"}[EP]
 
 PROJ = episode.ROOT
 EX = os.path.join(PROJ, "12_Exports")
@@ -36,7 +39,7 @@ def dur(path):
 def main():
     rows, fails = [], []
     scenes = episode.TIMED["scenes"]
-    src = json.load(open(os.path.join(PROJ, "museum_scenes.json")))
+    src = json.load(open(os.path.join(PROJ, SRC_JSON)))
     allowed = {s["id"]: set(s["onscreen"]) for s in src["scenes"]}
     for s in scenes:
         sid = s["id"]
@@ -61,7 +64,7 @@ def main():
             fails.append(f"{sid}: choice scene without 2 s hold")
         rows.append((sid, s["type"], s["day"], s["hud"], d, len(shots), stamps, texts))
     # loudness
-    mixes = sorted(f for f in os.listdir(os.path.join(PROJ, "10_Audio", "mix")) if f.startswith("museum_mix_v"))
+    mixes = sorted(f for f in os.listdir(os.path.join(PROJ, "10_Audio", "mix")) if f.startswith(("museum_mix_v", "castle_mix_v")))
     loud = "not measured (no loudness-normalised mix yet)"
     if mixes:
         p = subprocess.run(["ffmpeg", "-hide_banner", "-i", os.path.join(PROJ, "10_Audio", "mix", mixes[-1]), "-af",
@@ -73,7 +76,7 @@ def main():
             fails.append(f"loudness {I} LUFS outside -14 ±1")
         if float(tp) > -1.0:
             fails.append(f"true peak {tp} dBTP above -1")
-    caps = sorted(f for f in os.listdir(EX) if re.fullmatch(r"museum_s1e1_captions_v\d+\.srt", f))
+    caps = sorted(f for f in os.listdir(EX) if re.fullmatch(NAME + r"_captions_v\d+\.srt", f))
     ncap = open(os.path.join(EX, caps[-1])).read().count("-->") if caps else 0
     # contact sheet: one frame per scene at 60 % of its first shot, from the scene clips
     thumbs = []
@@ -101,19 +104,19 @@ def main():
         lab = f"{s['id']} {s['type']} d{s['day']} " + (f"W{hud['water']} F{hud['food']} B{hud['barricade']}" if hud
                                                          else "no HUD")
         dr.text((x + 6, y + 274), lab, font=f, fill=(240, 230, 200))
-    v = nextv("museum_s1e1_QC_v{}.md")
-    sheet.save(os.path.join(EX, f"museum_s1e1_QC_contact_v{v}.jpg"), quality=85)
+    v = nextv(NAME + "_QC_v{}.md")
+    sheet.save(os.path.join(EX, f"{NAME}_QC_contact_v{v}.jpg"), quality=85)
     md = [f"# QC report v{v}: Zombie Outbreak S1E1 (museum)", "",
           f"- Scenes: {len(scenes)}; shots: {sum(r[5] for r in rows)}; runtime {episode.TIMED['total_s']:.1f} s",
           f"- Loudness: {loud}", f"- Captions: {caps[-1] if caps else 'none'} ({ncap} cues)",
-          f"- Contact sheet: museum_s1e1_QC_contact_v{v}.jpg", "", "## Automated checks", ""]
+          f"- Contact sheet: {NAME}_QC_contact_v{v}.jpg", "", "## Automated checks", ""]
     md += ["**All automated checks passed.**"] if not fails else [f"- FAIL: {x}" for x in fails]
     md += ["", "## Per scene", "", "| Scene | Type | Day | HUD | Clip s | Shots | REAL | On-screen text |",
            "| --- | --- | --- | --- | --- | --- | --- | --- |"]
     for (sid, ty, day, hud, d, n, st, tx) in rows:
         md.append(f"| {sid} | {ty} | {day} | {hud if hud else '-'} | {d:.2f} | {n} | {'yes' if st else ''} | "
                   f"{'; '.join(dict.fromkeys(tx))} |")
-    open(os.path.join(EX, f"museum_s1e1_QC_v{v}.md"), "w").write("\n".join(md) + "\n")
+    open(os.path.join(EX, f"{NAME}_QC_v{v}.md"), "w").write("\n".join(md) + "\n")
     print("\n".join(md[:12]))
     print("fails:", len(fails))
 

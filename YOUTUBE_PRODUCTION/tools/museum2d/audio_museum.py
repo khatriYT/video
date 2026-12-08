@@ -12,9 +12,13 @@ import numpy as np
 import soundfile as sf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PROJ = os.path.join(HERE, "../../01_PROJECTS/zombie_museum_s1e1")
+EP = os.environ.get("EP", "museum")
+_CFG = {"museum": ("zombie_museum_s1e1", "museum_scenes_timed_v2.json", "museum"),
+        "castle": ("zombie_castle_s1e2", "castle_scenes_timed_v1.json", "castle")}[EP]
+PROJ = os.path.join(HERE, "../../01_PROJECTS", _CFG[0])
+PFX = _CFG[2]
 SR = 48000
-TIMED = json.load(open(os.path.join(PROJ, "museum_scenes_timed_v2.json")))
+TIMED = json.load(open(os.path.join(PROJ, _CFG[1])))
 SC = {s["id"]: s for s in TIMED["scenes"]}
 TOTAL = TIMED["total_s"]
 rng = np.random.default_rng(7)
@@ -577,6 +581,27 @@ PLACE = {
     ("S59", "rotor"): [(0, 0.0)], ("S60", "lamp click"): [(1, 0.8)], ("S60", "stinger"): [(1, 1.4)],
     ("S62", "title hit"): [(1, 0.0)],
 }
+# castle episode: names in its JSON mapped onto the generators above (or new ones)
+ALIAS = {"gate thuds": "hatch bangs", "stone grinding": "glass creak", "waves": "wind", "crowd chatter": "kids shouting",
+         "car crash": "glass shatter", "chains": "bolt rattle", "portcullis slam": "shutter slam",
+         "tap sputter": "scrape", "echo drip": "rope post tink", "clank": "heavy clank", "rope whirr": "rope creak",
+         "splash": "single thud", "cheer": "Priya cheers", "scratching": "vent scrape", "canvas flap": "paper unroll",
+         "stone crack": "glass creak", "rumble": "power-down thunk", "scrapes": "scrape", "thuds": "thud",
+         "sand pour": "crinkle", "key turn": "lock clicks", "gulls": "soft shimmer", "thunder": "shutter slam",
+         "rain": "wind", "boat horn": "low sting", "engine roar": "rotor roar", "engine": "rotor",
+         "skateboard roll": "scrape", "tins clatter": "spoon clinks", "laugh": "exhale laugh",
+         "pencil scratch": "crinkle", "phone ringing": "phone buzz", "power-down chime": "HUD recalc tone",
+         "match strike": "crackle", "candle flicker": "crackle", "knock": "knocks", "coughing": "grunts",
+         "fire crackle": "crackle", "crank whirr": "rope creak", "static": "lantern hiss", "radio voice": "lantern hiss",
+         "metal bend": "heavy clank", "bell clang": "mug clink", "rope snap": "single thud", "long fall": "riser",
+         "faint splash": "single thud", "shuffling footsteps": "footsteps", "lantern rattle": "spoon clinks",
+         "bolt": "lock clicks", "brush strokes": "paper unroll", "thump": "thud", "hammering": "knocks",
+         "water lap": "wind", "water rising": "wind", "splashes": "single thud", "birdsong": "soft shimmer",
+         "stone scratch": "crinkle", "wind fades": "wind", "collapse rumble": "power-down thunk", "slip": "grunt",
+         "waves crash": "wind", "sand shifting": "crinkle", "radio static": "lantern hiss", "stopwatch click": "lamp click",
+         "door slam": "door slam", "music cut": "silence", "paper rustle": "crinkle", "sizzle": "crackle",
+         "trickle": "wind", "echo": "rope post tink"}
+SFX["riser"] = lambda: riser(1.5)
 SFX_GAIN = {"alarm bells": 0.35, "rotor roar": 0.5, "rotor": 0.45, "groans rising": 0.6, "heroic sting": 0.5,
             "title hit": 0.8, "stinger": 0.7, "heavy breathing": 0.4, "lantern hiss": 0.4, "wind": 0.5}
 
@@ -587,7 +612,8 @@ def sfx_track():
     for s in TIMED["scenes"]:
         shots = s["shot_list"]
         for i, name in enumerate(s["sfx"]):
-            places = PLACE.get((s["id"], name))
+            places = PLACE.get((s["id"], name)) if EP == "museum" else None
+            name = ALIAS.get(name, name)
             if places is None:
                 places = [(min(i, len(shots) - 1), 0.25)]
             if name not in SFX:
@@ -598,6 +624,8 @@ def sfx_track():
                 x = norm(SFX[name](), 0.9) * SFX_GAIN.get(name, 0.6)
                 add(buf, x, sh["start"] + off)
                 log.append(f"{s['id']} {name} @ {sh['start'] + off:.2f}")
+    if EP != "museum":
+        return buf, log
     # fridge hum under S12 shot 2 until the power dies there
     sh = SC["S12"]["shot_list"][1]
     hum = SFX["fridge hum"]()
@@ -685,7 +713,7 @@ def next_version(folder, pattern):
 def build_all():
     out = os.path.join(PROJ, "10_Audio", "mix")
     os.makedirs(out, exist_ok=True)
-    v = next_version(out, "museum_premix_v{}.wav")
+    v = next_version(out, PFX + "_premix_v{}.wav")
     narr = narration_track()
     music = music_track()
     sfx, log = sfx_track()
@@ -702,12 +730,13 @@ def build_all():
     mix = np.stack([mixL, mixR], axis=1)
     mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.89
     for name, x in (("narration", narr), ("music", music), ("sfx", sfx)):
-        sf.write(os.path.join(out, f"museum_{name}_v{v}.wav"), norm(x, 0.89).astype(np.float32), SR)
-    sf.write(os.path.join(out, f"museum_premix_v{v}.wav"), mix.astype(np.float32), SR)
+        sf.write(os.path.join(out, f"{PFX}_{name}_v{v}.wav"), norm(x, 0.89).astype(np.float32), SR)
+    sf.write(os.path.join(out, f"{PFX}_premix_v{v}.wav"), mix.astype(np.float32), SR)
     ex = os.path.join(PROJ, "12_Exports")
     os.makedirs(ex, exist_ok=True)
-    cv_ = next_version(ex, "museum_s1e1_captions_v{}.srt")
-    open(os.path.join(ex, f"museum_s1e1_captions_v{cv_}.srt"), "w").write(captions())
+    cap = "museum_s1e1" if EP == "museum" else "castle_s1e2"
+    cv_ = next_version(ex, cap + "_captions_v{}.srt")
+    open(os.path.join(ex, f"{cap}_captions_v{cv_}.srt"), "w").write(captions())
     open(os.path.join(out, f"sfx_placement_v{v}.txt"), "w").write("\n".join(log))
     print("audio version", v, "captions version", cv_)
     print("premix", round(L / SR, 1), "s;", sum(1 for l in log if "skipped" in l), "sfx skipped")

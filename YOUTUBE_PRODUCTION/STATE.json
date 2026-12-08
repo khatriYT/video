@@ -89,12 +89,15 @@
   }
  },
  "next_video": {
-  "status": "GATE 1 OPEN: castle style frames v2 sent (gate, well, sea stairs, Rochester fact); script v5 approved",
+  "status": "RENDERING (Gate 1 approved). Script v6 (order fixed), narration v7 speed 0.88, timing castle_scenes_timed_v1.json 14:53, 275 shots",
   "folder": "01_PROJECTS/zombie_castle_s1e2",
   "title": "Zombie Outbreak: 30 Days Trapped in a Medieval Castle (ANIMATED)",
   "files": {
-   "scenes": "castle_scenes_v5.json (98 scenes, 2154 words, est 14:45, tts speed 0.92)",
-   "script": "CASTLE_SCRIPT_v5.md"
+   "scenes": "castle_scenes_v6.json",
+   "timed": "castle_scenes_timed_v1.json",
+   "narration": "10_Audio/narration_v7",
+   "code": "tools/museum2d/scenes_castle.py + castle_common.py + envs_castle.py",
+   "engine_switch": "env EP=castle"
   },
   "facts": {
    "F1": "Beeston well ~124 m (Historic England)",
@@ -116,6 +119,7 @@
    "rig: gwen + sam added (rig.py), props walking_stick/skateboard",
    "envs_castle.py: plate_gate_bridge, plate_courtyard_well(+well()), plate_sea_stairs",
    "styleframes_castle.py -> 07_StyleFrames/*_v2.png"
-  ]
+  ],
+  "how_to_resume": "cd tools/museum2d; EP=castle python3 episode.py render S01..S98 (skips finished shots); then EP=castle python3 audio_museum.py; EP=castle python3 assemble_museum.py review; EP=castle python3 qc_museum.py"
  }
 }

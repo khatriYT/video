@@ -11,7 +11,11 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PROJ = os.path.join(HERE, "../../01_PROJECTS/zombie_museum_s1e1")
+EP = os.environ.get("EP", "museum")
+PROJ_DIR, TIMED_F, PFX, OUTN = {"museum": ("zombie_museum_s1e1", "museum_scenes_timed_v2.json", "museum", "museum_s1e1"),
+                                "castle": ("zombie_castle_s1e2", "castle_scenes_timed_v1.json", "castle",
+                                           "castle_s1e2")}[EP]
+PROJ = os.path.join(HERE, "../../01_PROJECTS", PROJ_DIR)
 R = os.path.join(PROJ, "renders")
 EX = os.path.join(PROJ, "12_Exports")
 MIXD = os.path.join(PROJ, "10_Audio", "mix")
@@ -30,16 +34,16 @@ def run(cmd):
 
 
 def latest_audio():
-    vs = [int(m.group(1)) for f in os.listdir(MIXD) for m in [re.fullmatch(r"museum_premix_v(\d+)\.wav", f)] if m]
+    vs = [int(m.group(1)) for f in os.listdir(MIXD) for m in [re.fullmatch(PFX + r"_premix_v(\d+)\.wav", f)] if m]
     return max(vs)
 
 
 def loudnorm():
     v = latest_audio()
-    out = os.path.join(MIXD, f"museum_mix_v{v}.wav")
+    out = os.path.join(MIXD, f"{PFX}_mix_v{v}.wav")
     if os.path.exists(out):
         return out
-    src = os.path.join(MIXD, f"museum_premix_v{v}.wav")
+    src = os.path.join(MIXD, f"{PFX}_premix_v{v}.wav")
     p = run(["ffmpeg", "-hide_banner", "-i", src, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f",
              "null", "-"])
     m = json.loads(p.stderr[p.stderr.rindex("{"):])
@@ -51,8 +55,8 @@ def loudnorm():
 
 
 def video_concat():
-    timed = json.load(open(os.path.join(PROJ, "museum_scenes_timed_v2.json")))
-    out = os.path.join(R, "museum_picture_v1.mp4")
+    timed = json.load(open(os.path.join(PROJ, TIMED_F)))
+    out = os.path.join(R, f"{PFX}_picture_v1.mp4")
     lst = out + ".txt"
     with open(lst, "w") as fh:
         for s in timed["scenes"]:
@@ -66,10 +70,10 @@ def export(kind):
     os.makedirs(EX, exist_ok=True)
     pic, mix = video_concat(), loudnorm()
     if kind == "review":
-        out = os.path.join(EX, "museum_s1e1_REVIEW_720p_v1.mp4")
+        out = os.path.join(EX, f"{OUTN}_REVIEW_720p_v1.mp4")
         v = ["-vf", "scale=1280:720:flags=lanczos", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23"]
     else:
-        out = os.path.join(EX, "museum_s1e1_MASTER_1080p_v1.mp4")
+        out = os.path.join(EX, f"{OUTN}_MASTER_1080p_v1.mp4")
         v = ["-c:v", "libx264", "-profile:v", "high", "-preset", "slow", "-crf", "18"]
     if os.path.exists(out):
         raise SystemExit(f"{out} exists (versioned files are never overwritten)")
