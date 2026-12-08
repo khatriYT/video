@@ -1,0 +1,147 @@
+S01 hatch bangs @ 0.25
+S01 groans @ 3.02
+S02 glass creak @ 5.79
+S03 wind @ 13.91
+S03 wind @ 16.08
+S04 rewind whoosh @ 18.25
+S04 title hit @ 18.25
+S05 kids shouting @ 21.61
+S05 glass shatter @ 24.41
+S06 footsteps @ 32.80
+S07 bolt rattle @ 39.21
+S07 shutter slam @ 42.81
+S08 groans @ 50.00
+S08: no generator for 'silence' (skipped)
+S09 phone buzz chorus @ 56.32
+S10 wind @ 62.80
+S10 footsteps @ 66.10
+S11 phone buzz @ 75.99
+S12 groans @ 86.24
+S13 stamp @ 95.94
+S14 crinkle @ 109.35
+S15 scrape @ 116.36
+S16 metal knock @ 123.94
+S16 rope post tink @ 128.47
+S17 stamp @ 133.00
+S18 clock tick x2 @ 145.60
+S19 heavy clank @ 151.06
+S19 rope creak @ 153.78
+S20 single thud @ 159.20
+S20 Priya cheers @ 161.91
+S21 vent scrape @ 164.61
+S22 groans @ 168.81
+S23 stamp @ 175.20
+S23 single thud @ 179.10
+S24: no generator for 'paper rustle' (skipped)
+S25 paper unroll @ 200.39
+S26 spoon clinks @ 209.09
+S27: no generator for 'sizzle' (skipped)
+S27 exhale laugh @ 218.37
+S28 spoon clinks @ 227.75
+S29 groans @ 236.79
+S29 glass creak @ 239.34
+S30 stamp @ 247.00
+S30 power-down thunk @ 251.01
+S32 scrape @ 270.66
+S32 thud @ 274.60
+S33 exhale laugh @ 278.54
+S34 groans @ 289.56
+S35 stamp @ 298.92
+S35 wind @ 302.05
+S36: no generator for 'trickle' (skipped)
+S36: no generator for 'echo' (skipped)
+S37 wind @ 326.99
+S38 single thud @ 337.48
+S38 groans @ 340.80
+S39 soft shimmer @ 344.12
+S40 stomach growl @ 354.55
+S42 clock tick x2 @ 365.81
+S43 scrape @ 373.28
+S43 door slam @ 375.47
+S44 spoon clinks @ 379.84
+S44 exhale laugh @ 383.69
+S45 HUD recalc tone @ 387.54
+S45 wind @ 391.15
+S46 crackle @ 394.76
+S47 crackle @ 406.44
+S48 knocks @ 417.90
+S49 grunts @ 421.93
+S50 stamp @ 430.07
+S51 clock tick x2 @ 441.36
+S52 wind @ 450.76
+S52 wind @ 453.30
+S53 wind @ 460.92
+S54 crackle @ 472.88
+S54 exhale laugh @ 477.29
+S55 rope creak @ 486.10
+S55 lantern hiss @ 489.81
+S56 lantern hiss @ 493.53
+S56 lantern hiss @ 496.02
+S58 exhale laugh @ 509.36
+S58 Priya cheers @ 512.49
+S59 hatch bangs @ 521.85
+S59 bolt rattle @ 524.21
+S60 stamp @ 526.56
+S61 crinkle @ 541.08
+S62 crinkle @ 546.17
+S62: no generator for 'silence' (skipped)
+S63 exhale laugh @ 554.01
+S64 scrape @ 561.34
+S64 Priya cheers @ 564.21
+S65 footsteps @ 572.85
+S65: no generator for 'silence' (skipped)
+S66 low growl @ 580.45
+S67 spoon clinks @ 588.95
+S67 door slam @ 593.04
+S67 lock clicks @ 597.12
+S68 paper unroll @ 601.21
+S68 thud @ 604.38
+S69 single thud @ 607.56
+S69 riser @ 611.20
+S69 single thud @ 611.20
+S70 heavy clank @ 614.84
+S70 mug clink @ 618.69
+S71 rope creak @ 622.53
+S71 single thud @ 625.24
+S72 lock clicks @ 633.34
+S72 wind @ 638.14
+S73 stamp @ 642.93
+S73 soft shimmer @ 647.37
+S74 wind @ 660.67
+S75 stomach growl @ 664.80
+S77 wind @ 681.06
+S77 wind @ 685.68
+S78 knocks @ 690.31
+S78 wind @ 692.78
+S79 creak @ 700.20
+S79 exhale laugh @ 704.75
+S80 footsteps @ 709.29
+S80 wind @ 712.33
+S81 lamp click @ 721.42
+S82 crinkle @ 730.59
+S83 shutter slam @ 741.99
+S83 glass creak @ 744.81
+S84 shutter slam @ 747.63
+S84 groans @ 750.15
+S85 clock tick x2 @ 757.71
+S86 wind @ 764.87
+S86 power-down thunk @ 767.62
+S87 wind @ 770.38
+S87 crackle @ 773.46
+S88 crinkle @ 782.68
+S89 power-down thunk @ 791.05
+S89 crowd roar @ 794.02
+S90 low sting @ 797.00
+S91 spoon clinks @ 802.43
+S91 low sting @ 805.28
+S92 footsteps @ 813.85
+S92 groans @ 816.49
+S93 grunt @ 819.13
+S93 wind @ 822.49
+S94 single thud @ 829.19
+S94 rotor roar @ 831.76
+S95 lantern hiss @ 836.90
+S95 rotor @ 840.96
+S96 rotor @ 853.13
+S96 stinger @ 855.78
+S98 title hit @ 868.85
