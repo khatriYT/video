@@ -17,7 +17,11 @@ from gfx import C, Canvas
 
 FPS = 24
 W, H = 1920, 1080
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../01_PROJECTS/zombie_museum_s1e1")
+# EP=castle selects the castle episode; default is the museum episode
+EPISODES = {"museum": ("zombie_museum_s1e1", "museum_scenes_timed_v2.json", "scenes_museum"),
+            "castle": ("zombie_castle_s1e2", "castle_scenes_timed_v1.json", "scenes_castle")}
+EP = os.environ.get("EP", "museum")
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../01_PROJECTS", EPISODES[EP][0])
 RENDERS = os.path.join(ROOT, "renders")
 PLATES = os.path.join(RENDERS, "plates")
 SHOTS = os.path.join(RENDERS, "shots")

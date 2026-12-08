@@ -4,6 +4,7 @@ import random
 
 from envs import L_room, _done, floor_tiles  # noqa: F401
 from gfx import Canvas, Light
+from props import ctext
 
 STONE = ["#8E8676", "#9A9282", "#847C6E", "#A39B8A"]
 
@@ -204,3 +205,197 @@ def plate_sea_stairs(kind="sunset"):
         x = 760 + i * 50
         cv.soft([("ellipse", x, 1060 + (i % 3) * 8, 50, 16)], "#F4F8FC", blur=6, alpha=0.7)
     return _done(cv, CLIFF_LIGHT, bloom=(0.85, 30, 0.35))
+
+
+# ================================================================ more sets (production)
+def L_stone(warm=True):
+    return Light(key_dir=(-0.5, -0.85), key_col="#FFD8A8" if warm else "#C8D8FF", shadow_col="#2A2E58",
+                 rim_dir=(0.7, -0.4), rim_col="#9FC8FF", rim_k=0.5)
+
+
+INT_LIGHT = ("#7E8498", [(960, 300, 900, "#FFD8A0", 0.5)])
+NIGHT_INT = ("#4A5078", [(960, 500, 700, "#FFB860", 0.6)])
+
+
+def plate_gate_passage(sand=0.0):
+    """Inside the gate passage looking up the vault: three murder holes; sand level 0..1 fills it."""
+    cv = Canvas(seed=310)
+    L = L_stone()
+    cv.vgrad([(0, "#2A2630"), (1, "#3A3440")])
+    stone_wall(cv, L, -40, -40, 1960, 1120, seed=311, bw=110, bh=56, base="#4A4440")
+    cv.paint([("ellipse", 960, -200, 1200, 760)], "#5A544C", L, outline=6, tex=0.1)   # barrel vault
+    for i, mx in enumerate((560, 960, 1360)):
+        cv.paint([("rrect", mx - 70, 180, mx + 70, 300, 6)], "#0E0C12", None, outline=5, flat=True)
+        cv.soft([("rrect", mx - 50, 190, mx + 50, 290, 6)], "#FFE8B0", blur=20, alpha=0.35, add=True)
+    cv.paint([("rrect", 700, 560, 1220, 1100, 0), ("ellipse", 960, 560, 260, 200)], "#6E4A2C", L, outline=6,
+             tex=0.15)   # back of the gate
+    if sand > 0:
+        top = 1080 - 900 * sand
+        cv.paint([("poly", [(-20, 1100), (-20, top + 80), (960, top), (1940, top + 80), (1940, 1100)])], "#D8B878",
+                 L, outline=4, tex=0.2)
+    return _done(cv, INT_LIGHT, bloom=None)
+
+
+def plate_wall_walk(kind="overcast"):
+    """On top of the curtain wall: walkway, battlements, the courtyard below left, the sea/land beyond."""
+    cv = Canvas(seed=320)
+    L = L_stone(kind != "night")
+    sky(cv, "sunset" if kind == "sunset" else ("overcast" if kind != "sunny" else "sunny"))
+    cv.vgrad([(0, "#5A6A88"), (1, "#3A4860")], 520, 760)   # sea / far land
+    stone_wall(cv, L, -40, 600, 1960, 1100, seed=321, bw=120, bh=60)
+    cv.paint([("poly", [(-40, 860), (1960, 860), (1960, 1100), (-40, 1100)])], "#8A8274", L, outline=4, tex=0.12)
+    battlements(cv, L, -40, 1960, 700, 120, 80, 110)
+    if kind == "night":
+        cv.haze("#141830", 0.55)
+    return _done(cv, ("#8A90A4" if kind != "night" else "#4A5078", [(960, 300, 900, "#FFE0B8", 0.35)]), bloom=None)
+
+
+def plate_tower_room(slit=True, garderobe=False):
+    cv = Canvas(seed=330)
+    L = L_stone()
+    stone_wall(cv, L, -40, -40, 1960, 1120, seed=331, bw=100, bh=52, base="#4A4440")
+    floor_tiles(cv, 820, col="#5A544C", line="#4A443E")
+    if slit:   # wide splay inside, narrow slit
+        cv.paint([("poly", [(760, 220), (1160, 220), (1000, 300), (1000, 640), (1160, 720), (760, 720), (920, 640),
+                            (920, 300)])], "#3A3632", L, outline=5)
+        cv.paint([("rrect", 948, 280, 972, 660, 4)], "#B8C8E0", None, outline=3, flat=True)
+        cv.soft([("rrect", 940, 280, 980, 660, 4)], "#E8F0FF", blur=20, alpha=0.5, add=True)
+    if garderobe:   # little stone seat with a hole, in an alcove
+        cv.paint([("rrect", 1300, 380, 1700, 820, 30)], "#2A2622", None, outline=5, flat=True)
+        cv.paint([("rrect", 1330, 640, 1670, 720, 10)], "#8E8676", L, outline=5, tex=0.12)
+        cv.paint([("ellipse", 1500, 650, 70, 20)], "#0A0A0E", None, outline=3, flat=True)
+    return _done(cv, INT_LIGHT, bloom=None)
+
+
+def plate_great_hall(fire=False):
+    cv = Canvas(seed=340)
+    L = L_stone()
+    stone_wall(cv, L, -40, -40, 1960, 1120, seed=341, bw=110, bh=56, base="#4A4440")
+    for x in (300, 1620):   # tall windows
+        cv.paint([("rrect", x - 70, 120, x + 70, 520, 70)], "#3A4A6A", L, outline=5)
+        cv.soft([("rrect", x - 60, 130, x + 60, 510, 60)], "#9AB8E8", blur=24, alpha=0.4, add=True)
+    cv.paint([("rrect", 700, 260, 1220, 760, 10)], "#6E685C", L, outline=6, tex=0.1)   # fireplace
+    cv.paint([("rrect", 780, 420, 1140, 760, 20)], "#141012", None, outline=5, flat=True)
+    cv.paint([("rrect", 680, 240, 1240, 290, 6)], "#8E8676", L, outline=5)
+    floor_tiles(cv, 760, col="#6A5A48", line="#5A4A3A")
+    for bx in (260, 1660):   # long oak tables / benches
+        cv.paint([("rrect", bx - 200, 820, bx + 200, 860, 8)], "#6A4426", L, outline=5, tex=0.12)
+    light = NIGHT_INT
+    if fire:
+        light = ("#6A6880", [(960, 680, 800, "#FF9A40", 0.9)])
+    return _done(cv, light, bloom=None)
+
+
+def plate_car_park():
+    """Outside the walls: car park, ticket hut, gift shop hut, the castle wall behind."""
+    cv = Canvas(seed=350)
+    L = L_stone()
+    sky(cv, "sunny")
+    stone_wall(cv, L, -40, 260, 1960, 640, seed=351, bw=100, bh=50)
+    battlements(cv, L, -40, 1960, 260)
+    cv.paint([("rrect", -20, 640, 1940, 1100, 0)], "#4A4A52", L, outline=4, tex=0.05)
+    for x in range(80, 1920, 220):
+        cv.flat([("rrect", x, 820, x + 8, 1000, 2)], "#E8E8E8")
+    cv.paint([("rrect", 1260, 440, 1720, 700, 8)], "#8A6A4A", L, outline=5, tex=0.1)   # gift shop hut
+    cv.paint([("poly", [(1230, 450), (1490, 330), (1750, 450)])], "#2A5A8A", L, outline=5)
+    ctext(cv, "GIFT SHOP", 1490, 480, 40, "#F2E6C8")
+    cv.paint([("rrect", 1340, 520, 1460, 640, 4)], "#9FC8E0", None, outline=4, flat=True)
+    cv.paint([("rrect", 200, 520, 420, 700, 6)], "#C8A060", L, outline=5)   # ticket hut
+    ctext(cv, "TICKETS", 310, 560, 30, "#3A2414")
+    return _done(cv, ("#B0B4C0", [(960, 200, 900, "#FFF0C8", 0.4)]), bloom=None)
+
+
+def plate_culvert():
+    cv = Canvas(seed=360)
+    L = L_stone()
+    cv.vgrad([(0, "#1E1E26"), (1, "#14141A")])
+    for k, col in ((1.0, "#6E685C"), (0.72, "#5E584E"), (0.5, "#4E4842"), (0.34, "#3E3A36")):
+        w, h = 1000 * k, 620 * k
+        cv.paint([("ellipse", 960, 540 - h * 0.1, w, h), ("ellipse", 960, 540 - h * 0.1, w * 0.9, h * 0.86, "sub")],
+                 col, L, outline=4, tex=0.1, rim=0)
+    cv.paint([("ellipse", 960, 900, 900, 160)], "#3A5A6A", None, outline=3, flat=True)
+    cv.soft([("ellipse", 960, 500, 120, 90)], "#9AB8D8", blur=30, alpha=0.5, add=True)
+    return _done(cv, ("#5A6078", [(960, 520, 500, "#FFD890", 0.6)]), bloom=None)
+
+
+def plate_corner(night=False, collapsed=False):
+    """The ruined corner tower from the wall walk: rubble slope, the barricade gap."""
+    cv = Canvas(seed=370)
+    L = L_stone(not night)
+    sky(cv, "overcast")
+    cv.vgrad([(0, "#6A7A5E"), (1, "#4E5E44")], 640, 1080)   # fields outside
+    stone_wall(cv, L, -40, 300, 760, 900, seed=371, bw=96, bh=48)
+    battlements(cv, L, -40, 760, 300)
+    stone_wall(cv, L, 1160, 300, 1960, 900, seed=372, bw=96, bh=48)
+    battlements(cv, L, 1160, 1960, 300)
+    cv.paint([("poly", [(760, 300), (860, 420), (900, 560), (1060, 520), (1160, 300), (1160, 900), (760, 900)])],
+             "#7E7668", L, outline=5, tex=0.15)   # broken tower stump
+    if collapsed:
+        cv.paint([("poly", [(700, 900), (900, 600), (1040, 620), (1220, 900)])], "#8E8676", L, outline=5, tex=0.2)
+    cv.paint([("rrect", -20, 900, 1940, 1100, 0)], "#5A6E44", L, outline=3, tex=0.1)
+    if night:
+        cv.haze("#141830", 0.55)
+    return _done(cv, ("#8A90A4" if not night else "#4A5078", [(960, 300, 900, "#FFE0B8", 0.3)]), bloom=None)
+
+
+def plate_chapel():
+    cv = Canvas(seed=380)
+    L = L_stone()
+    stone_wall(cv, L, -40, -40, 1960, 1120, seed=381, bw=90, bh=46, base="#4A4440")
+    cv.paint([("poly", [(860, 760), (860, 260), (960, 120), (1060, 260), (1060, 760)])], "#2A3048", L, outline=5)
+    cv.soft([("rrect", 880, 200, 1040, 740, 40)], "#C8B0FF", blur=30, alpha=0.4, add=True)
+    cv.flat([("line", [(1500, -20), (1500, 700)], 10)], "#C8A060")   # bell rope
+    cv.paint([("ellipse", 1500, 720, 22, 40)], "#D8B47A", L, outline=3)
+    r = random.Random(4)
+    for i in range(14):   # old graffiti
+        x, y = r.uniform(200, 760), r.uniform(380, 700)
+        ctext(cv, r.choice(["J.H. 1642", "W·T", "1811", "M R", "AB 1704", "+", "E.L.", "1599"]), x, y, 22, "#3A3430",
+              alpha=0.7)
+    floor_tiles(cv, 820, col="#5A544C", line="#4A443E")
+    return _done(cv, ("#7E8498", [(960, 400, 800, "#E8D8FF", 0.4)]), bloom=None)
+
+
+def plate_stairs_close(gap=False, night=False):
+    cv = Canvas(seed=390)
+    L = Light(key_dir=(0.7, -0.6), key_col="#FFE0C0", shadow_col="#3A2E58", rim_dir=(0.8, -0.3), rim_col="#FFB080",
+              rim_k=0.6)
+    sky(cv, "overcast")
+    cv.vgrad([(0, "#4A5A8A"), (1, "#2A3458")], 420, 1080)
+    cv.paint([("poly", [(-20, 0), (700, 0), (900, 1100), (-20, 1100)])], "#6A5E52", L, outline=6, tex=0.18)
+    for i in range(14):   # steps descending toward bottom right
+        x, y = 260 + i * 90, 200 + i * 62
+        if gap and 6 <= i <= 8:
+            continue
+        cv.paint([("rrect", x, y, x + 200, y + 40, 6)], "#B8AE9C", L, outline=4, tex=0.12)
+    for i in range(20):
+        cv.soft([("ellipse", 1100 + i * 40, 1050, 60, 18)], "#F4F8FC", blur=6, alpha=0.6)
+    if night:
+        cv.haze("#141830", 0.5)
+    return _done(cv, CLIFF_LIGHT, bloom=None)
+
+
+def plate_sea(dawn=True):
+    cv = Canvas(seed=400)
+    sky(cv, "sunset" if dawn else "overcast")
+    cv.vgrad([(0, "#5A6A9A"), (1, "#2A3458")], 520, 1080)
+    r = random.Random(5)
+    for i in range(80):
+        x, y = r.uniform(0, 1920), r.uniform(530, 1070)
+        cv.flat([("line", [(x, y), (x + r.uniform(30, 90), y)], 2)], "#F0C0A0", alpha=0.4)
+    L = L_stone()
+    stone_wall(cv, L, 60, 300, 480, 520, seed=401, bw=50, bh=26)   # the castle far away on its cliff
+    battlements(cv, L, 60, 480, 300, 30, 20, 30)
+    cv.paint([("poly", [(0, 520), (560, 520), (620, 600), (0, 640)])], "#5A4E46", L, outline=4)
+    return _done(cv, ("#A8A0B0", [(1500, 300, 1000, "#FFC890", 0.5)]), bloom=(0.85, 30, 0.3))
+
+
+def plate_keep_roof(night=True):
+    cv = Canvas(seed=410)
+    L = L_stone(not night)
+    sky(cv, "overcast")
+    cv.vgrad([(0, "#3A4858"), (1, "#2A3442")], 560, 800)
+    cv.paint([("rrect", -20, 760, 1940, 1100, 0)], "#7E7668", L, outline=4, tex=0.12)
+    battlements(cv, L, -40, 1960, 800, 110, 70, 110)
+    if night:
+        cv.haze("#101428", 0.6)
+    return _done(cv, ("#4A5078" if night else "#A8A0B0", [(960, 800, 700, "#FFB860", 0.5)]), bloom=None)

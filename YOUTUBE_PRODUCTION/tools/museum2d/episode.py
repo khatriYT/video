@@ -11,7 +11,8 @@ import time
 
 from anim import RENDERS, ROOT, SHOTS, concat, ease_out, render_shot
 
-TIMED = json.load(open(os.path.join(ROOT, "museum_scenes_timed_v2.json")))
+from anim import EP, EPISODES
+TIMED = json.load(open(os.path.join(ROOT, EPISODES[EP][1])))
 SC = {s["id"]: s for s in TIMED["scenes"]}
 ORDER = [s["id"] for s in TIMED["scenes"]]
 REGISTRY = {}
@@ -106,7 +107,8 @@ def _render_one(args):
 
 
 def build_scene(sid):
-    import scenes_museum  # noqa: F401  (registers scene builders)
+    import importlib
+    importlib.import_module(EPISODES[EP][2])  # registers scene builders
     return REGISTRY[sid](SC[sid])
 
 
@@ -139,19 +141,22 @@ def main():
         from anim import render_still
         ids = [a for a in sys.argv[2:] if not a.startswith("--")]
         shots = [s for sid in ids for s in build_scene(sid)]
-        cols = 3
+        tw = int(os.environ.get("STILL_W", "640"))
+        th = tw * 9 // 16
+        cols = 3 if tw >= 640 else 8
         rows = (len(shots) + cols - 1) // cols
-        sheet = Image.new("RGB", (cols * 640, rows * 380), (16, 14, 22))
+        sheet = Image.new("RGB", (cols * tw, rows * (th + 20)), (16, 14, 22))
         d = ImageDraw.Draw(sheet)
         for i, sh in enumerate(shots):
-            im = render_still(sh, sh.dur * 0.6).resize((640, 360))
-            sheet.paste(im, ((i % cols) * 640, (i // cols) * 380))
-            d.text(((i % cols) * 640 + 6, (i // cols) * 380 + 362), sh.name, fill=(240, 230, 200))
+            im = render_still(sh, sh.dur * 0.6).resize((tw, th))
+            sheet.paste(im, ((i % cols) * tw, (i // cols) * (th + 20)))
+            d.text(((i % cols) * tw + 4, (i // cols) * (th + 20) + th + 2), sh.name, fill=(240, 230, 200))
         out = "/tmp/claude-0/-home-user-video/1cc01685-78ba-54d1-8407-ffb4226e8c01/scratchpad/stills_" + "_".join(ids[:3]) + ".png"
         sheet.save(out)
         print(out)
     elif cmd == "list":
-        import scenes_museum  # noqa: F401
+        import importlib
+        importlib.import_module(EPISODES[EP][2])
         for sid in ORDER:
             print(sid, "done" if sid in REGISTRY else "-", SC[sid]["dur"])
 

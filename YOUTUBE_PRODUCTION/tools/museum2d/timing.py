@@ -10,16 +10,21 @@ import math
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PROJ = os.path.join(HERE, "../../01_PROJECTS/zombie_museum_s1e1")
-LEAD, TAIL, MAX_SHOT = 0.2, 0.45, 4.8
-PRE = {"S01": 1.0}   # S01 opens on a black screen with the visor clank before the first word
+EP = os.environ.get("EP", "museum")
+CFG = {"museum": ("zombie_museum_s1e1", "museum_scenes.json", "museum_scenes_timed_v2.json"),
+       "castle": ("zombie_castle_s1e2", "castle_scenes_v6.json", "castle_scenes_timed_v1.json")}[EP]
+PROJ = os.path.join(HERE, "../../01_PROJECTS", CFG[0])
+LEAD, TAIL, MAX_SHOT = 0.2, (0.75 if os.environ.get("EP") == "castle" else 0.45), 4.8
+PRE = {"S01": 1.0} if EP == "museum" else {"S01": 0.6}   # S01 opens on a black screen with the visor clank before the first word
 
 
 def build():
-    src = json.load(open(os.path.join(PROJ, "museum_scenes.json")))
-    durs = json.load(open(os.path.join(PROJ, "10_Audio/narration/narration_durations_v1.json")))
+    src = json.load(open(os.path.join(PROJ, CFG[1])))
+    nd = "10_Audio/narration_v7" if EP == "castle" else "10_Audio/narration"
+    durs = json.load(open(os.path.join(PROJ, nd, "narration_durations_v1.json")))
     t = 0.0
     out = []
+    last_id = src["scenes"][-1]["id"]   # the end-screen scene (its pause is the exempt 20 s hold)
     for s in src["scenes"]:
         sid = s["id"]
         narr = durs[sid]
@@ -30,7 +35,7 @@ def build():
         shares = [speak / n] * n
         if s["type"] == "choice":
             pass                          # silent hold on the A/B cards is added below as its own shot
-        elif sid == "S62":
+        elif sid == last_id:
             pass                          # end screen added below as its own exempt shot
         else:
             shares[-1] += pause
@@ -47,19 +52,19 @@ def build():
                               desc="Choice cards hold: ticking clock, music and narration silent",
                               start=round(st, 3), dur=pause, hold=True))
             st += pause
-        if sid == "S62":
-            shots.append(dict(id="S62_end", shot=len(s["shots"]) + 1, part=0, parts=1, desc="End screen (exempt hold)",
+        if sid == last_id:
+            shots.append(dict(id=f"{sid}_end", shot=len(s["shots"]) + 1, part=0, parts=1, desc="End screen (exempt hold)",
                               start=round(st, 3), dur=pause, exempt=True))
             st += pause
         sc = dict(s)
         sc.update(start=round(t, 3), narration_s=narr, narration_offset=round(lead, 3), dur=round(st - t, 3),
-                  audio=f"10_Audio/narration/{sid}_v1.wav", shot_list=shots)
+                  audio=f"{nd}/{sid}_v1.wav", shot_list=shots)
         out.append(sc)
         t = st
     res = dict(src)
     res.pop("scenes")
     res.update(voice="am_fenrir (Kokoro v1.0, local)", total_s=round(t, 3), scenes=out)
-    p = os.path.join(PROJ, "museum_scenes_timed_v2.json")
+    p = os.path.join(PROJ, CFG[2])
     json.dump(res, open(p, "w"), indent=1, ensure_ascii=False)
     return res
 
