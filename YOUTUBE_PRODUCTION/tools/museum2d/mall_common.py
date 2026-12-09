@@ -229,6 +229,60 @@ def fx_glass_faces(cv, t, u, y=520, n=7, x0=260, x1=1660, k=1.3):
     cv.flat([("line", [(0, 60), (1920, 40)], 30)], "#C8B898", alpha=0.7)
 
 
+def zglass(i, k, lift=0):
+    """Front-facing zombie with palms raised flat against the glass (hook v2, bible fix 35)."""
+    w, h, ay = int(300 * k), int(480 * k), int(440 * k)
+
+    def draw(cv):
+        R.person(cv, LD, w / 2, ay, k, "zombie", facing=0, seed=i, shadow=False,
+                 pose=dict(armL=(-150 - lift, -30), armR=(150 + lift, 30), lean=0, head=(i % 3 - 1) * 6))
+    return sprite(f"mzg_{i}_{k:.2f}_{lift}", draw, w, h, (w / 2, ay))
+
+
+EYES = []
+
+
+def fx_glass_wall(cv, t, u, k=2.2, y=1150, n=5, back=True, crack=None, tape=True, sway=1.0):
+    """Close-up through the entrance glass: two ranks of zombies pressed on it, cold emergency light behind,
+    glass tint, reflections, palm smudges, thin tape and steel door frames (hook v2)."""
+    cv.vgrad([(0, "#1C2A3C"), (0.6, "#2A3A48"), (1, "#141C26")], 0, 1080)
+    cv.soft([("ellipse", 1500, 120, 700, 260)], "#8CB8D8", blur=80, alpha=0.35, add=True)   # car-park lamp
+    r = random.Random(23)
+    if back:                                   # far rank: smaller, darker, hazier
+        for i in range(n + 2):
+            x = -80 + i * (2080 / (n + 1)) + r.uniform(-40, 40) + math.sin(t * 1.3 + i) * 8 * sway
+            cv.blit(zglass(i + 10, round(k * 0.6, 2), (i * 7) % 15), x, y - 60 * k)
+        cv.flat([("rrect", -20, -20, 1940, 1100, 0)], "#1C2A3C", alpha=0.45)
+    for i in range(n):                         # front rank: pressed on the glass
+        x = 120 + i * (1680 / (n - 1)) + r.uniform(-50, 50) + math.sin(t * 1.7 + i * 2) * 10 * sway
+        yy = y + r.uniform(-30, 30) + math.sin(t * 2.3 + i) * 6 * sway
+        cv.blit(zglass(i, k, (i * 11) % 20), x, yy)
+        EYES.append((x, yy))
+    for (x, yy) in EYES:                       # eyes catch the light: green glow (bible §4.7)
+        for sx in (-1, 1):
+            cv.soft([("ellipse", x + sx * 16 * k, yy - 279 * k, 13 * k, 9 * k)], "#C8FF6A", blur=10, alpha=0.55,
+                    add=True)
+    EYES.clear()
+    # glass layer: tint, reflections, smudges
+    cv.flat([("rrect", -20, -20, 1940, 1100, 0)], "#3A6A7A", alpha=0.16)
+    for (x0, w, a) in ((260, 120, 0.10), (420, 40, 0.14), (1240, 160, 0.08), (1460, 50, 0.12)):
+        cv.flat([("poly", [(x0, -20), (x0 + w, -20), (x0 + w - 700, 1100), (x0 - 700, 1100)])], "#E8F4FF", alpha=a)
+    r2 = random.Random(5)
+    for _ in range(14):                        # greasy palm prints
+        x, yy = r2.uniform(80, 1840), r2.uniform(200, 760)
+        cv.soft([("ellipse", x, yy, 46, 56)], "#C8D8D0", blur=10, alpha=0.10)
+    if tape:                                   # thin parcel tape X on each pane
+        for (a0, a1) in ((40, 620), (680, 1240), (1300, 1880)):
+            for sgn in (1, -1):
+                ya, yb = (60, 1020) if sgn > 0 else (1020, 60)
+                cv.paint([("line", [(a0, ya), (a1, yb)], 18)], "#C9B48A", LN, outline=2, flat=True, alpha=0.92)
+    for x in (650, 1270):                      # steel door frames
+        cv.paint([("rrect", x - 22, -20, x + 22, 1100, 4)], "#3A4048", LN, outline=4)
+        cv.flat([("line", [(x - 10, -20), (x - 10, 1100)], 3)], "#8A96A4", alpha=0.6)
+    if crack is not None:
+        fx_crack(cv, t, u, *crack)
+
+
 def fx_hud_timer(cv, t, u, vals=("6:00",), x=1600, y=220):
     i = min(int(t / 1.4), len(vals) - 1)
     cards.panel(cv, x - 180, y - 80, x + 180, y + 80, col="#1E1E26")

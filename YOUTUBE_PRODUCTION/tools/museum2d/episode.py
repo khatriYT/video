@@ -19,7 +19,7 @@ REGISTRY = {}
 # scenes re-cut after their first render get a new version; earlier files are kept, never overwritten
 VERSIONS = {"S14": 2, "S21": 2}
 if EP == "mall":   # mall watch pass 1 re-cuts (VISUAL_BIBLE_v4)
-    VERSIONS.update({"S22": 2, "S23": 2, "S50": 2, "S63": 2, "S77": 2, "S87": 2, "S97": 2})
+    VERSIONS.update({"S22": 2, "S23": 2, "S50": 2, "S63": 2, "S77": 2, "S87": 2, "S97": 2, "S01": 2, "S02": 2})
 
 
 def ver(sid):

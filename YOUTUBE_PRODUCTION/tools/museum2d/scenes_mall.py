@@ -429,13 +429,27 @@ def bucket_brim(cv, t, u):
 # ---------------------------------------------------------------- the table
 G0 = [FX["shoppers"]]
 T = {}
-T["S01"] = [S("entr_n22", fx=[("glass_faces", {})], c=cam((1.15, 960, 640), (1.05, 960, 560))),
-            S("entr_n22", fx=[("glass_faces", dict(y=560, k=1.1))], c=cam((1.0, 960, 540), (1.06, 960, 520)))]
-T["S02"] = [S("black", custom=lambda cv, t, u: (FX["glass_faces"](cv, t, u, y=600, n=4, k=1.6),
-                                                 FX["crack"](cv, t, u, 980, 420, -1, 1.6)), twos=False, shake=2),
-            S("black", custom=lambda cv, t, u: (FX["glass_faces"](cv, t, u, y=600, n=4, k=1.6),
-                                                 FX["crack"](cv, t, u, 980, 420, 1.0, 1.9)), c=cam((1.1, 960, 480),
-                                                                                                   (1.2, 960, 460)))]
+def glass_over(cv, t, u):
+    """Reverse shot through the cracked entrance glass: tint, full crack, dark palms on the glass (hook v2)."""
+    cv.flat([("rrect", -20, -20, 1940, 1100, 0)], "#2A4A5A", alpha=0.18)
+    FX["crack"](cv, t, u, 900, 380, 1.0, 1.9)
+    for (x, y, a) in ((150, 260, -0.3), (320, 180, 0.2), (1690, 440, 0.25), (1830, 600, -0.2), (90, 620, 0.1)):
+        col = "#22302A"
+        prims = [("ellipse", x, y, 60, 72)] + [("capsule", (x + (f - 1.5) * 26, y - 50),
+                                                       (x + (f - 1.5) * 34 + a * 40, y - 125), 11, 9) for f in range(4)]
+        cv.paint(prims, col, None, outline=4, flat=True, alpha=0.92, outline_col="#8AAA9A")
+        cv.soft([("ellipse", x, y, 80, 90)], "#C8D8D0", blur=14, alpha=0.08)
+
+
+T["S01"] = [S("black", custom=lambda cv, t, u: FX["glass_wall"](cv, t, u), c=cam((1.0, 960, 540), (1.07, 960, 520))),
+            S("entr_n22", cast=[Y(380, 1080, 1.55, back=True, prop="torch"), H(760, 1090, 1.7, back=True),
+                                R_(1180, 1080, 1.65, back=True), E(1540, 1090, 1.4, back=True)],
+              c=cam((1.12, 960, 560), (1.0, 960, 540)))]
+T["S02"] = [S("black", custom=lambda cv, t, u: FX["glass_wall"](cv, t, u, crack=(980, 400, -1, 1.7), sway=1.6),
+              twos=False, shake=2, c=cam((1.08, 980, 460), (1.16, 980, 440))),
+            S("atrium_n22", cast=[Y(500, 1060, 1.45, e="fear", f=1, prop="torch"), H(820, 1075, 1.6, e="fear"),
+                                  R_(1160, 1060, 1.55, e="fear", f=-1), E(1460, 1075, 1.25, e="fear", f=-1)],
+              late=glass_over, c=cam((1.0, 960, 560), (1.07, 960, 580)))]
 T["S03"] = [S("entr_n22", cast=[Y(560, 1010, 1.15, e="fear", f=1, prop="torch"), H(820, 1020, 1.25, e="fear", f=1),
                                 R_(1120, 1010, 1.25, e="fear", f=1), E(1360, 1020, 1.0, e="fear", f=-1)],
               c=cam((1.0, 960, 540), (1.08, 960, 560))),
