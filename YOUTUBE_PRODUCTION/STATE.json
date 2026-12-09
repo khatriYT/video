@@ -1,6 +1,6 @@
 {
  "_read_me_first": "Compact project state. Read this file instead of re-reading code/docs. Update it after each step.",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "repo": {
   "name": "khatriYT/video",
   "branch": "ccr-82bff6bd-fiyrgo",
@@ -143,8 +143,8 @@
  "next_video_3": {
   "title": "Zombie Outbreak: 30 Days Trapped in a Shopping Mall (ANIMATED)",
   "folder": "01_PROJECTS/zombie_mall_s1e3",
-  "status": "Script v2 APPROVED. Narration v1 done (107 lines, 757 s, Kokoro am_fenrir 0.88). Timing: mall_scenes_timed_v2.json (14:46, 235 shots, 20 s end hold). 11 new plates in envs_mall; mall_common.py + scenes_mall.py (all 107 scenes); stills reviewed, passes 4-5 logged in VISUAL_BIBLE_v3.md. Mall SFX/music maps in audio_museum. NEXT: full render (EP=mall episode.py render ...; restart skips finished shots) -> EP=mall audio_museum.py all -> assemble review -> qc -> 2 s frame watch -> Gate 2.",
-  "visual_bible": "VISUAL_BIBLE_v2.md (read first; review log §12)",
+  "status": "GATE 2 PENDING (owner review). Full render done (235 shots). Review cut 12_Exports/mall_s1e3_REVIEW_720p_v2.mp4 (14:46, QC v2 0 fails, -14.1 LUFS / -1.5 dBTP); light copy REVIEW_480p_light_v2.mp4. 2 s frame watch done (443 frames), fixes 30-34 in VISUAL_BIBLE_v4.md; S22/S23/S50/S63/S77/S87/S97 re-cut as _v2 (episode.VERSIONS). NEXT after approval: EP=mall OUTV=2 assemble_museum.py master -> upload cut. Disk: castle render caches deleted with owner OK (rebuildable).",
+  "visual_bible": "VISUAL_BIBLE_v4.md (read first; passes 4-6)",
   "code": "tools/museum2d/rig_mall.py, envs_mall.py, styleframes_mall.py",
   "owner_request": "detailed visual bible + read/improve loops + watch final output before delivery",
   "script": "mall_scenes_v2.json / MALL_SCRIPT_v2.md (built by tools/museum2d/script_mall.py)"
