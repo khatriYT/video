@@ -139,5 +139,13 @@
    "upload_text": "14_Delivery/castle_s1e2_UPLOAD_TEXT_v1.md",
    "chapters": "14_Delivery/castle_s1e2_CHAPTERS_v1.txt"
   }
+ },
+ "next_video_3": {
+  "title": "Zombie Outbreak: 30 Days Trapped in a Shopping Mall (ANIMATED)",
+  "folder": "01_PROJECTS/zombie_mall_s1e3",
+  "status": "Gate 1 style frames v1 sent 2026-12-09; script not written yet (needs sourced mall facts)",
+  "visual_bible": "VISUAL_BIBLE_v2.md (read first; review log \u00a712)",
+  "code": "tools/museum2d/rig_mall.py, envs_mall.py, styleframes_mall.py",
+  "owner_request": "detailed visual bible + read/improve loops + watch final output before delivery"
  }
 }

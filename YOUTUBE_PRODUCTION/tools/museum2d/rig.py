@@ -9,7 +9,7 @@ from gfx import C
 
 SKIN = {"hero": "#F4EBDD", "okafor": "#8A5A3C", "priya": "#C98E62", "zombie": "#8FA88A", "gwen": "#F2D3BC",
         "sam": "#B9825A"}
-EXPR = ("neutral", "fear", "shock", "determined", "exhausted", "relief", "wince", "deadpan")
+EXPR = ("neutral", "fear", "shock", "determined", "exhausted", "relief", "wince", "deadpan", "sad")
 
 
 def _pt(o, ang, L):
@@ -66,7 +66,7 @@ def face(cv, J, k, who, expr="neutral", facing=0, blink=0.0, sweat=False):
     eye_r = (15 if who != "zombie" else 12) * k
     ink = "#1B1420"
     openv = {"neutral": 1.0, "fear": 1.15, "shock": 1.3, "determined": 0.8, "exhausted": 0.55, "relief": 0.75,
-             "wince": 0.25, "deadpan": 0.5}[expr] * (1 - blink)
+             "wince": 0.25, "deadpan": 0.5, "sad": 0.7}[expr] * (1 - blink)
     for s in (-1, 1):
         cx, cy = hx + s * 19 * k + ex, hy - 4 * k
         ry = max(1.5 * k, eye_r * 1.12 * openv)
@@ -83,7 +83,7 @@ def face(cv, J, k, who, expr="neutral", facing=0, blink=0.0, sweat=False):
             cv.flat([("ellipse", px + pr * 0.35, py + pr * 0.3, pr * 0.15, pr * 0.15)], "#FFFFFF")
         # eyebrows
         bt = {"neutral": (0, 0), "fear": (-8, 8), "shock": (-14, 0), "determined": (6, -10), "exhausted": (-2, 6),
-              "relief": (-6, 2), "wince": (8, -8), "deadpan": (2, 0)}[expr]
+              "relief": (-6, 2), "wince": (8, -8), "deadpan": (2, 0), "sad": (-10, 10)}[expr]
         inner = (cx - s * 10 * k, cy - eye_r * 1.25 - 6 * k + bt[1] * k * 0.6)
         outer = (cx + s * 12 * k, cy - eye_r * 1.25 - 6 * k + (bt[0] * -0.3 + bt[1] * -0.3) * k)
         cv.paint([("capsule", inner, outer, 3.4 * k, 2.6 * k)], "#D8D8D8" if who in ("okafor", "gwen") else "#3A2A24",
@@ -109,6 +109,9 @@ def face(cv, J, k, who, expr="neutral", facing=0, blink=0.0, sweat=False):
     elif expr == "wince":
         cv.flat([("line", [(mx - 12 * k, my + 2 * k), (mx - 4 * k, my - 2 * k), (mx + 4 * k, my + 2 * k),
                            (mx + 12 * k, my - 2 * k)], 3 * k)], ink)
+    elif expr == "sad":     # small downturned curve
+        cv.flat([("line", [(mx - 11 * k, my + 5 * k), (mx - 4 * k, my + 1 * k), (mx + 4 * k, my + 1 * k),
+                           (mx + 11 * k, my + 5 * k)], 3 * k)], ink)
     elif expr == "determined":
         cv.flat([("line", [(mx - 11 * k, my + 1 * k), (mx + 11 * k, my - 1 * k)], 3.2 * k)], ink)
     else:
