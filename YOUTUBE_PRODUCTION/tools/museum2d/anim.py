@@ -19,7 +19,8 @@ FPS = 24
 W, H = 1920, 1080
 # EP=castle selects the castle episode; default is the museum episode
 EPISODES = {"museum": ("zombie_museum_s1e1", "museum_scenes_timed_v2.json", "scenes_museum"),
-            "castle": ("zombie_castle_s1e2", "castle_scenes_timed_v1.json", "scenes_castle")}
+            "castle": ("zombie_castle_s1e2", "castle_scenes_timed_v1.json", "scenes_castle"),
+            "mall": ("zombie_mall_s1e3", "mall_scenes_timed_v1.json", "scenes_mall")}
 EP = os.environ.get("EP", "museum")
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../01_PROJECTS", EPISODES[EP][0])
 RENDERS = os.path.join(ROOT, "renders")
@@ -159,8 +160,11 @@ class Shot:
 
 def plate_image(shot):
     os.makedirs(PLATES, exist_ok=True)
-    src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "envs.py"), "rb").read()
-    ver = hashlib.md5(src).hexdigest()[:6]     # any change to envs.py gives fresh plates; old ones are left alone
+    here = os.path.dirname(os.path.abspath(__file__))
+    src = b"".join(open(os.path.join(here, f), "rb").read() for f in ("envs.py", "envs_castle.py", "envs_mall.py",
+                                                                         "rig.py", "rig_mall.py")
+                   if os.path.exists(os.path.join(here, f)))
+    ver = hashlib.md5(src).hexdigest()[:6]     # any change to the plate code gives fresh plates; old ones are left alone
     p = os.path.join(PLATES, f"{shot.plate_key}_{ver}.png")
     if not os.path.exists(p):
         img = shot.plate_fn() if shot.plate_fn else Image.new("RGB", (W, H), (0, 0, 0))

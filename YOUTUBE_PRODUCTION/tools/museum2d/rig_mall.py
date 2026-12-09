@@ -147,7 +147,7 @@ def zface(cv, hx, hy, k, facing):
 
 
 def person(cv, L, x, y, k, who="hero", pose=None, expr="neutral", facing=0, blink=0.0, sweat=False, shadow=True,
-           back=False, day=0, seed=0, props=None, bag=None):
+           back=False, day=0, seed=0, props=None, bag=None, sway=0.0):
     from rig import face
     p = dict(pose or {})
     if expr in ("sad", "lonely"):      # body language (bible §4.6): shoulders drop, head tilt
@@ -321,8 +321,9 @@ def person(cv, L, x, y, k, who="hero", pose=None, expr="neutral", facing=0, blin
     # red scarf (hero signature, always on; frayed end from day 25)
     if who == "hero":
         cv.paint([("ellipse", n[0], n[1] + 4 * k, 34 * k, 14 * k)], "#D7263D", L, outline=4 * k, tex=0.06)
-        tail = [(n[0] + 10 * k, n[1] + 6 * k), (n[0] + 30 * k, n[1] + 54 * k), (n[0] + 16 * k, n[1] + 58 * k),
-                (n[0] + 2 * k, n[1] + 12 * k)]
+        sw = sway * 14 * k      # secondary motion: the tail tip swings, the knot stays
+        tail = [(n[0] + 10 * k, n[1] + 6 * k), (n[0] + 30 * k + sw, n[1] + 54 * k - abs(sw) * 0.3),
+                (n[0] + 16 * k + sw, n[1] + 58 * k - abs(sw) * 0.3), (n[0] + 2 * k, n[1] + 12 * k)]
         if day >= 25:
             tail = tail[:2] + [(n[0] + 26 * k, n[1] + 50 * k), (n[0] + 22 * k, n[1] + 58 * k),
                                (n[0] + 19 * k, n[1] + 52 * k)] + tail[2:]

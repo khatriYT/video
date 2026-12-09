@@ -17,7 +17,8 @@ except ImportError:  # no soundfile installed: stdlib PCM fallback
 HERE = os.path.dirname(os.path.abspath(__file__))
 EP = os.environ.get("EP", "museum")
 _CFG = {"museum": ("zombie_museum_s1e1", "museum_scenes_timed_v2.json", "museum"),
-        "castle": ("zombie_castle_s1e2", "castle_scenes_timed_v1.json", "castle")}[EP]
+        "castle": ("zombie_castle_s1e2", "castle_scenes_timed_v1.json", "castle"),
+        "mall": ("zombie_mall_s1e3", "mall_scenes_timed_v1.json", "mall")}[EP]
 PROJ = os.path.join(HERE, "../../01_PROJECTS", _CFG[0])
 PFX = _CFG[2]
 SR = 48000
@@ -740,7 +741,7 @@ def build_all():
     sf.write(os.path.join(out, f"{PFX}_premix_v{v}.wav"), mix.astype(np.float32), SR)
     ex = os.path.join(PROJ, "12_Exports")
     os.makedirs(ex, exist_ok=True)
-    cap = "museum_s1e1" if EP == "museum" else "castle_s1e2"
+    cap = {"museum": "museum_s1e1", "castle": "castle_s1e2", "mall": "mall_s1e3"}[EP]
     cv_ = next_version(ex, cap + "_captions_v{}.srt")
     open(os.path.join(ex, f"{cap}_captions_v{cv_}.srt"), "w").write(captions())
     open(os.path.join(out, f"sfx_placement_v{v}.txt"), "w").write("\n".join(log))

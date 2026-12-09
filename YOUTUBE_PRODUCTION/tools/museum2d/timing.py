@@ -12,15 +12,16 @@ import os
 HERE = os.path.dirname(os.path.abspath(__file__))
 EP = os.environ.get("EP", "museum")
 CFG = {"museum": ("zombie_museum_s1e1", "museum_scenes.json", "museum_scenes_timed_v2.json"),
-       "castle": ("zombie_castle_s1e2", "castle_scenes_v6.json", "castle_scenes_timed_v1.json")}[EP]
+       "castle": ("zombie_castle_s1e2", "castle_scenes_v6.json", "castle_scenes_timed_v1.json"),
+       "mall": ("zombie_mall_s1e3", "mall_scenes_v2.json", "mall_scenes_timed_v1.json")}[EP]
 PROJ = os.path.join(HERE, "../../01_PROJECTS", CFG[0])
-LEAD, TAIL, MAX_SHOT = 0.2, (0.75 if os.environ.get("EP") == "castle" else 0.45), 4.8
+LEAD, TAIL, MAX_SHOT = 0.2, (0.75 if os.environ.get("EP") in ("castle", "mall") else 0.45), 4.8
 PRE = {"S01": 1.0} if EP == "museum" else {"S01": 0.6}   # S01 opens on a black screen with the visor clank before the first word
 
 
 def build():
     src = json.load(open(os.path.join(PROJ, CFG[1])))
-    nd = "10_Audio/narration_v7" if EP == "castle" else "10_Audio/narration"
+    nd = {"castle": "10_Audio/narration_v7", "mall": "10_Audio/narration_v1"}.get(EP, "10_Audio/narration")
     durs = json.load(open(os.path.join(PROJ, nd, "narration_durations_v1.json")))
     t = 0.0
     out = []
