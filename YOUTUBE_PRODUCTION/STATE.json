@@ -143,10 +143,24 @@
  "next_video_3": {
   "title": "Zombie Outbreak: 30 Days Trapped in a Shopping Mall (ANIMATED)",
   "folder": "01_PROJECTS/zombie_mall_s1e3",
-  "status": "GATE 2 PENDING (owner review). Full render done (235 shots). Review cut 12_Exports/mall_s1e3_REVIEW_720p_v3.mp4 (hook S01/S02 rebuilt after owner note, fix 35) (14:46, QC v2 0 fails, -14.1 LUFS / -1.5 dBTP); light copy REVIEW_480p_light_v3.mp4. 2 s frame watch done (443 frames), fixes 30-34 in VISUAL_BIBLE_v4.md; S22/S23/S50/S63/S77/S87/S97 re-cut as _v2 (episode.VERSIONS). NEXT after approval: EP=mall OUTV=3 assemble_museum.py master -> upload cut. Disk: castle render caches deleted with owner OK (rebuildable).",
+  "status": "FINAL delivered 2026-12-09 (Gate 2 approved by owner on review v3).",
   "visual_bible": "VISUAL_BIBLE_v4.md (read first; passes 4-6)",
   "code": "tools/museum2d/rig_mall.py, envs_mall.py, styleframes_mall.py",
   "owner_request": "detailed visual bible + read/improve loops + watch final output before delivery",
-  "script": "mall_scenes_v2.json / MALL_SCRIPT_v2.md (built by tools/museum2d/script_mall.py)"
+  "script": "mall_scenes_v2.json / MALL_SCRIPT_v2.md (built by tools/museum2d/script_mall.py)",
+  "final": {
+   "upload": "12_Exports/mall_s1e3_UPLOAD_1080p_v1.mp4 (1.24 GB, LFS, 11.2 Mbps, -14.2 LUFS, TP -1.0)",
+   "master_crf18": "mall_s1e3_MASTER_1080p_v3.mp4 4.95 GB, not in git",
+   "thumbs": "13_Thumbnails/thumb_A_300_outside_v1, B_8_days_v1, C_lights_out_v1 (tools/museum2d/thumbs_mall.py)",
+   "upload_text": "14_Delivery/mall_s1e3_UPLOAD_TEXT_v1.md",
+   "chapters": "14_Delivery/mall_s1e3_CHAPTERS_v1.txt"
+  }
+ },
+ "next_video_4": {
+  "title": "Zombie Outbreak: 30 Days Trapped in an Airport (ANIMATED)",
+  "folder": "01_PROJECTS/zombie_airport_s1e4",
+  "owner_instruction_2026-12-09": "owner going to sleep: make the next video end to end, no approval stops, deliver final + thumbnail + title",
+  "status": "script v1 built (106 scenes, 2052 words, est 15:17); facts F1-F6 by web search (source pages blocked here); TTS running; rig_mall has ines/omar/zoe",
+  "code": "tools/museum2d/script_airport.py, tts_airport.py; next: envs_airport.py, airport_common.py, scenes_airport.py, EP=airport"
  }
 }

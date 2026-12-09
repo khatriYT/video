@@ -1,0 +1,2573 @@
+{
+ "episode": "Zombie Outbreak S1E4 (airport)",
+ "title": "Zombie Outbreak: 30 Days Trapped in an Airport (ANIMATED)",
+ "script_version": "v1",
+ "sources": {
+  "F1": {
+   "claim": "Mehran Karimi Nasseri, an Iranian refugee, lived in Terminal 1 of Charles de Gaulle Airport, Paris, from 1988 until 2006 (about 18 years); his story loosely inspired Steven Spielberg's 2004 film The Terminal (SBS News / AP; Wikipedia)",
+   "url": "https://www.sbs.com.au/news/article/iranian-refugee-who-inspired-the-terminal-film-dies-inside-paris-airport-where-he-lived-for-18-years/19z06z9zi",
+   "url2": "https://en.wikipedia.org/wiki/Mehran_Karimi_Nasseri"
+  },
+  "F2": {
+   "claim": "A runway's number is its magnetic heading rounded to the nearest 10 degrees with the last zero dropped; the two ends differ by 180 degrees, so a runway pointing 270 is 27 and its other end is 09 (AOPA; Pilot Institute)",
+   "url": "https://aopa.org/news-and-media/all-news/2018/june/flight-training-magazine/what-am-i-runway-markings",
+   "url2": "https://pilotinstitute.com/runway-numbers/"
+  },
+  "F3": {
+   "claim": "When radio cannot be used, the control tower signals aircraft with a light gun; to an aircraft in flight a steady green light means cleared to land and a flashing red light means airport unsafe, do not land; pilots acknowledge by rocking their wings in daylight (FAA light gun chart; SKYbrary)",
+   "url": "https://www.faa.gov/airports/runway_safety/publications/ATC-Light-Gun-Signals-for-Pilots.pdf",
+   "url2": "https://skybrary.aero/articles/light-and-pyrotechnic-signals"
+  },
+  "F4": {
+   "claim": "Flight recorders ('black boxes') are painted bright orange so they can be easily found after an accident (Australian Transport Safety Bureau)",
+   "url": "https://www.atsb.gov.au/node/11578"
+  },
+  "F5": {
+   "claim": "Chicago O'Hare was built on a site called Orchard Field (Orchard Place); the city renamed it O'Hare International Airport in 1949 but its code ORD, from ORcharD, did not change (Chicago Department of Aviation via Loyola University Chicago; Wikipedia)",
+   "url": "https://luc.edu/eminent-domain/siteessays/bensenvilleil/orchardfieldtooharefield",
+   "url2": "https://en.wikipedia.org/wiki/O%27Hare_International_Airport"
+  },
+  "F6": {
+   "claim": "European (EASA) aerodrome rules: the rescue and firefighting service should achieve a response time not exceeding three minutes, with an operational objective of two minutes, to any point of each operational runway, under optimum visibility and surface conditions (EASA AMC5 ADR.OPS.B.010(a)(2))",
+   "url": "https://www.easa.europa.eu/en/node/144541"
+  }
+ },
+ "characters": {
+  "hero": "you: traveller in a grey hoodie, red scarf, backpack, trying to catch a flight home",
+  "ines": "Captain Ines Duarte, 50s, airline pilot: white shirt, black tie, four gold stripes on the shoulders, grey bun; calm and exact",
+  "omar": "30s, baggage handler: orange hi-vis vest with silver stripes, ear defenders round his neck, short beard; jokes, knows every tunnel",
+  "zoe": "11, flying alone: purple raincoat, 'unaccompanied minor' pouch on a lanyard, two puff bunches; quiet and brave"
+ },
+ "notes": "Kestrel Bay Airport, its gates and all people are fictional. F1-F6 are real and shown with REAL stamps.",
+ "tts_speed": 0.88,
+ "scenes": [
+  {
+   "chapter": "Hook: Day 29",
+   "day": 29,
+   "type": "hook",
+   "narration": "Day twenty-nine. Four hundred of the dead are pressed against the glass at Gate Fourteen of Kestrel Bay Airport.",
+   "shots": [
+    "Close-up through the gate window: the dead pressed on the glass, the dark apron behind them"
+   ],
+   "shows": "Close-up through the gate window: the dead pressed on the glass, the dark apron behind them",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "400"
+   ],
+   "sfx": [
+    "glass creak",
+    "groans"
+   ],
+   "music": "Z1 dread drone",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S01"
+  },
+  {
+   "chapter": "Hook: Day 29",
+   "day": 29,
+   "type": "hook",
+   "narration": "A rescue plane is coming at dawn. But the radio is dead, and its pilot has no idea whether it's safe to land.",
+   "shots": [
+    "Night runway from the terminal: runway lights off, the control tower dark against the stars"
+   ],
+   "shows": "Night runway from the terminal: runway lights off, the control tower dark against the stars",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "jet far"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S02"
+  },
+  {
+   "chapter": "Hook: Day 29",
+   "day": 29,
+   "type": "hook",
+   "narration": "The only way to tell him is a lamp at the top of a tower full of the dead. Twelve hours. Four people. One runway.",
+   "shots": [
+    "The four survivors in the dark ops room, looking up at the tower through the window"
+   ],
+   "shows": "The four survivors in the dark ops room, looking up at the tower through the window",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "12 HOURS"
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S03"
+  },
+  {
+   "chapter": "Day 0: the delay",
+   "day": 0,
+   "type": "story",
+   "narration": "Twenty-nine days ago, you were only trying to catch a plane home.",
+   "shots": [
+    "Day: hero walks into the bright departures hall with a backpack and boarding pass, crowds of travellers"
+   ],
+   "shows": "Day: hero walks into the bright departures hall with a backpack and boarding pass, crowds of travellers",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "mall chatter"
+   ],
+   "music": "Z2 airport bright",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S04"
+  },
+  {
+   "chapter": "Day 0: the delay",
+   "day": 0,
+   "type": "story",
+   "narration": "Day zero. Your flight is delayed. Then delayed again. Then, line by line, the whole departures board turns red: cancelled.",
+   "shots": [
+    "The departures board flipping row by row to red CANCELLED, hero looking up"
+   ],
+   "shows": "The departures board flipping row by row to red CANCELLED, hero looking up",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "CANCELLED"
+   ],
+   "sfx": [
+    "announcement chime"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S05"
+  },
+  {
+   "chapter": "Day 0: the delay",
+   "day": 0,
+   "type": "story",
+   "narration": "Down in arrivals, a man collapses by the baggage belt. When he gets up, his head hangs to one side, and he grabs the woman who stopped to help him.",
+   "shots": [
+    "Arrivals: a passenger staggers up beside the baggage carousel, head tilted, reaching for a woman"
+   ],
+   "shows": "Arrivals: a passenger staggers up beside the baggage carousel, head tilted, reaching for a woman",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "thud",
+    "groan"
+   ],
+   "music": "Z3 sting",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S06"
+  },
+  {
+   "chapter": "Day 0: the delay",
+   "day": 0,
+   "type": "story",
+   "narration": "In ninety seconds, arrivals is full of screaming. In five minutes, it's full of the dead.",
+   "shots": [
+    "Wide: travellers running from the arrivals hall, the dead shambling after them"
+   ],
+   "shows": "Wide: travellers running from the arrivals hall, the dead shambling after them",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "groans"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S07"
+  },
+  {
+   "chapter": "Day 0: the delay",
+   "day": 0,
+   "type": "story",
+   "narration": "A pilot in a white shirt grabs your arm. 'Airside,' she says. 'Through security. Now.'",
+   "shots": [
+    "Ines grabs the hero's arm and pulls him towards the security gates"
+   ],
+   "shows": "Ines grabs the hero's arm and pulls him towards the security gates",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "footsteps"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S08"
+  },
+  {
+   "chapter": "Day 0: the delay",
+   "day": 0,
+   "type": "story",
+   "narration": "She slams the security gate behind you and wedges it with a luggage trolley. On the other side, hands start to bang on the glass.",
+   "shots": [
+    "Security gate slammed, trolley wedged; hands slap the glass behind it"
+   ],
+   "shows": "Security gate slammed, trolley wedged; hands slap the glass behind it",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "door bang",
+    "trolley crash"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S09"
+  },
+  {
+   "chapter": "Day 0: the delay",
+   "day": 0,
+   "type": "story",
+   "narration": "Captain Ines Duarte. Twenty-six years of flying, and today her plane isn't going anywhere.",
+   "shots": [
+    "Character card: Ines, pilot's shirt and four gold stripes"
+   ],
+   "shows": "Character card: Ines, pilot's shirt and four gold stripes",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "INES"
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S10"
+  },
+  {
+   "chapter": "Day 0: the delay",
+   "day": 0,
+   "type": "story",
+   "narration": "Under the desk at Gate Fourteen, you find two more. Omar, a baggage handler in a bright orange vest. And Zoe, eleven, flying alone, with a pouch round her neck that says Unaccompanied Minor.",
+   "shots": [
+    "Character cards: Omar in his hi-vis vest, Zoe with her pouch"
+   ],
+   "shows": "Character cards: Omar in his hi-vis vest, Zoe with her pouch",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "OMAR",
+    "ZOE"
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S11"
+  },
+  {
+   "chapter": "Day 0: the delay",
+   "day": 0,
+   "type": "story",
+   "narration": "Every phone buzzes at once. 'Stay where you are. Rescue flights will begin on day thirty.'",
+   "shots": [
+    "Phone screen: EMERGENCY ALERT, DAY 30, RESCUE FLIGHTS"
+   ],
+   "shows": "Phone screen: EMERGENCY ALERT, DAY 30, RESCUE FLIGHTS",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "DAY 30"
+   ],
+   "sfx": [
+    "phone alert"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S12"
+  },
+  {
+   "chapter": "Day 0: the delay",
+   "day": 0,
+   "type": "story",
+   "narration": "Through the big window, the runway is empty. No planes in. No planes out. Just the dead, wandering across the tarmac in the evening sun.",
+   "shots": [
+    "Evening apron through the gate window: the dead wandering between parked planes"
+   ],
+   "shows": "Evening apron through the gate window: the dead wandering between parked planes",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "groans",
+    "wind"
+   ],
+   "music": "Z4 tension",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S13"
+  },
+  {
+   "chapter": "Day 1: the gate",
+   "day": 1,
+   "type": "story",
+   "narration": "Day one. You turn Gate Fourteen into a camp: rows of seats pushed into a wall, coats for blankets, the door to the jet bridge bolted shut.",
+   "shots": [
+    "Gate lounge: seats pushed into a barricade, coats as blankets, the jet bridge door"
+   ],
+   "shows": "Gate lounge: seats pushed into a barricade, coats as blankets, the jet bridge door",
+   "hud": {
+    "water": 100,
+    "food": 96,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "metal scrape"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S14"
+  },
+  {
+   "chapter": "Day 1: the gate",
+   "day": 1,
+   "type": "story",
+   "narration": "Omar knows this place like his own kitchen. 'Under our feet there's a second airport,' he says. 'Tunnels, belts, the baggage hall. Nobody ever sees it.'",
+   "shots": [
+    "Omar draws the hidden tunnels on the back of a floor plan"
+   ],
+   "shows": "Omar draws the hidden tunnels on the back of a floor plan",
+   "hud": {
+    "water": 100,
+    "food": 96,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "marker squeak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S15"
+  },
+  {
+   "chapter": "Day 1: the gate",
+   "day": 1,
+   "type": "story",
+   "narration": "Ines finds the operations room: twelve screens, one for every camera on the airfield.",
+   "shots": [
+    "Operations room: wall of CCTV monitors, Ines at the desk"
+   ],
+   "shows": "Operations room: wall of CCTV monitors, Ines at the desk",
+   "hud": {
+    "water": 100,
+    "food": 96,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "computer hum"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S16"
+  },
+  {
+   "chapter": "Day 1: the gate",
+   "day": 1,
+   "type": "story",
+   "narration": "Most of them show the dead. Check-in. Arrivals. The car park. On one screen, a plane still sits at Gate Two, its door wide open.",
+   "shots": [
+    "Close-up of monitors: crowds on each screen, one showing a parked plane"
+   ],
+   "shows": "Close-up of monitors: crowds on each screen, one showing a parked plane",
+   "hud": {
+    "water": 100,
+    "food": 96,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "static"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S17"
+  },
+  {
+   "chapter": "Day 1: the gate",
+   "day": 1,
+   "type": "story",
+   "narration": "That night, Zoe tries to call her dad. Straight to voicemail. She falls asleep holding her boarding pass.",
+   "shots": [
+    "Night gate lounge: Zoe asleep on the seats, boarding pass in her hand, Omar putting his vest over her"
+   ],
+   "shows": "Night gate lounge: Zoe asleep on the seats, boarding pass in her hand, Omar putting his vest over her",
+   "hud": {
+    "water": 100,
+    "food": 96,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "phone beep"
+   ],
+   "music": "Z8 sad",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S18"
+  },
+  {
+   "chapter": "Day 2: home",
+   "day": 2,
+   "type": "story",
+   "narration": "Day two. Living in an airport sounds impossible. But somebody has done it before.",
+   "shots": [
+    "Day gate lounge: the camp, morning light through the big window"
+   ],
+   "shows": "Day gate lounge: the camp, morning light through the big window",
+   "hud": {
+    "water": 100,
+    "food": 92,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S19"
+  },
+  {
+   "chapter": "Day 2: home",
+   "day": 2,
+   "type": "fact",
+   "narration": "Mehran Karimi Nasseri lived in Terminal One of Charles de Gaulle Airport in Paris from 1988 until 2006. About eighteen years. His story inspired the film The Terminal.",
+   "shots": [
+    "Fact card 'REAL': a man on a red bench with his suitcases in a terminal, a calendar flipping years"
+   ],
+   "shows": "Fact card 'REAL': a man on a red bench with his suitcases in a terminal, a calendar flipping years",
+   "hud": {
+    "water": 100,
+    "food": 92,
+    "barricade": 100
+   },
+   "onscreen": [
+    "REAL",
+    "18 YEARS"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F1"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S20"
+  },
+  {
+   "chapter": "Day 2: home",
+   "day": 2,
+   "type": "story",
+   "narration": "He had a bench, his suitcases, and a routine. So Ines gives you all a routine too. Wash at six. Watch at eight. Nobody goes anywhere alone.",
+   "shots": [
+    "Ines pins a routine list on the gate desk; the others nod"
+   ],
+   "shows": "Ines pins a routine list on the gate desk; the others nod",
+   "hud": {
+    "water": 100,
+    "food": 92,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "paper rustle"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S21"
+  },
+  {
+   "chapter": "Day 3: water",
+   "day": 3,
+   "type": "story",
+   "narration": "Day three. The taps cough, splutter, and stop.",
+   "shots": [
+    "Washroom: a tap sputters and stops"
+   ],
+   "shows": "Washroom: a tap sputters and stops",
+   "hud": {
+    "water": 100,
+    "food": 88,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "tap sputter"
+   ],
+   "music": "Z4 tension",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S22"
+  },
+  {
+   "chapter": "Day 3: water",
+   "day": 3,
+   "type": "story",
+   "narration": "Ines counts what's left in the caf\u00e9s and duty free. Bottled water, juice, fizzy drinks. A week, if you're careful.",
+   "shots": [
+    "Duty free: Ines counting bottles on bright shelves"
+   ],
+   "shows": "Duty free: Ines counting bottles on bright shelves",
+   "hud": {
+    "water": 100,
+    "food": 88,
+    "barricade": 100
+   },
+   "onscreen": [
+    "1 WEEK"
+   ],
+   "sfx": [
+    "plastic clatter"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S23"
+  },
+  {
+   "chapter": "Day 3: water",
+   "day": 3,
+   "type": "story",
+   "narration": "Omar has an idea. 'Every plane carries its own water,' he says. 'A tank under the floor. And there's a plane at Gate Two.'",
+   "shots": [
+    "Omar at the window pointing across the apron at the plane at Gate Two"
+   ],
+   "shows": "Omar at the window pointing across the apron at the plane at Gate Two",
+   "hud": {
+    "water": 100,
+    "food": 88,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S24"
+  },
+  {
+   "chapter": "Day 3: water",
+   "day": 3,
+   "type": "choice",
+   "narration": "Do you raid the shops for every last bottle? Or cross the airfield to the plane at Gate Two?",
+   "shots": [
+    "Choice cards: A 'RAID THE SHOPS' / B 'CROSS TO THE PLANE'"
+   ],
+   "shows": "Choice cards: A 'RAID THE SHOPS' / B 'CROSS TO THE PLANE'",
+   "hud": {
+    "water": 100,
+    "food": 88,
+    "barricade": 100
+   },
+   "onscreen": [
+    "RAID THE SHOPS",
+    "CROSS TO THE PLANE"
+   ],
+   "sfx": [
+    "clock tick"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 2.0,
+   "id": "S25"
+  },
+  {
+   "chapter": "Day 3: water",
+   "day": 3,
+   "type": "story",
+   "narration": "You cross to the plane. Omar takes you down through the baggage tunnels, past belts that haven't moved in three days.",
+   "shots": [
+    "Baggage hall: still conveyor belts, abandoned suitcases, the group walking through by torchlight"
+   ],
+   "shows": "Baggage hall: still conveyor belts, abandoned suitcases, the group walking through by torchlight",
+   "hud": {
+    "water": 100,
+    "food": 88,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "drip",
+    "footsteps"
+   ],
+   "music": "Z7 dark",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S26"
+  },
+  {
+   "chapter": "Day 3: water",
+   "day": 3,
+   "type": "story",
+   "narration": "You come up beside Gate Two. Six of the dead stand around the plane's stairs, swaying in the sun.",
+   "shots": [
+    "Apron in daylight: the parked plane, six dead around its stairs"
+   ],
+   "shows": "Apron in daylight: the parked plane, six dead around its stairs",
+   "hud": {
+    "water": 100,
+    "food": 88,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "groans",
+    "wind"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S27"
+  },
+  {
+   "chapter": "Day 3: water",
+   "day": 3,
+   "type": "story",
+   "narration": "Zoe throws an empty can as far as she can. Every head turns, and every one of them follows the sound.",
+   "shots": [
+    "Zoe throws a can; the dead turn and shuffle after it"
+   ],
+   "shows": "Zoe throws a can; the dead turn and shuffle after it",
+   "hud": {
+    "water": 100,
+    "food": 88,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "can clink"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S28"
+  },
+  {
+   "chapter": "Day 3: water",
+   "day": 3,
+   "type": "story",
+   "narration": "In the galley, Omar fills twelve bottles from the plane's tap and grins. 'Same time tomorrow?'",
+   "shots": [
+    "Plane galley: Omar filling bottles, everyone grinning"
+   ],
+   "shows": "Plane galley: Omar filling bottles, everyone grinning",
+   "hud": {
+    "water": 100,
+    "food": 88,
+    "barricade": 100
+   },
+   "onscreen": [
+    "12"
+   ],
+   "sfx": [
+    "drip",
+    "laughter"
+   ],
+   "music": "Z5 hope",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S29"
+  },
+  {
+   "chapter": "Day 5: food",
+   "day": 5,
+   "type": "story",
+   "narration": "Day five. Food. The sandwiches in the caf\u00e9s are already turning green.",
+   "shots": [
+    "Food court counter: sandwiches going green behind the glass"
+   ],
+   "shows": "Food court counter: sandwiches going green behind the glass",
+   "hud": {
+    "water": 100,
+    "food": 80,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "fridge hum"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S30"
+  },
+  {
+   "chapter": "Day 5: food",
+   "day": 5,
+   "type": "story",
+   "narration": "So Omar takes you to catering, where the airline meals are made. Thousands of trays, frozen, in a freezer the size of a garage.",
+   "shots": [
+    "Catering freezer: stacks of foil meal trays, frost, the group in coats"
+   ],
+   "shows": "Catering freezer: stacks of foil meal trays, frost, the group in coats",
+   "hud": {
+    "water": 100,
+    "food": 80,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "fridge hum"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S31"
+  },
+  {
+   "chapter": "Day 5: food",
+   "day": 5,
+   "type": "story",
+   "narration": "The power is still on. For now, you all eat like first class.",
+   "shots": [
+    "Gate lounge: the four eating airline trays, Zoe with a tiny dessert"
+   ],
+   "shows": "Gate lounge: the four eating airline trays, Zoe with a tiny dessert",
+   "hud": {
+    "water": 100,
+    "food": 80,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "spoon clink"
+   ],
+   "music": "Z5 hope",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S32"
+  },
+  {
+   "chapter": "Day 7: the numbers",
+   "day": 7,
+   "type": "story",
+   "narration": "Day seven. The dead are learning the airport too. They've found the stairs down to the baggage hall.",
+   "shots": [
+    "Ops monitor: the dead shuffling down a service staircase"
+   ],
+   "shows": "Ops monitor: the dead shuffling down a service staircase",
+   "hud": {
+    "water": 100,
+    "food": 72,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "static",
+    "groans"
+   ],
+   "music": "Z4 tension",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S33"
+  },
+  {
+   "chapter": "Day 7: the numbers",
+   "day": 7,
+   "type": "story",
+   "narration": "Omar takes Zoe down to bolt the doors. Through a hatch, she sees the giant numbers painted at the end of the runway. Two, seven. Why twenty-seven?",
+   "shots": [
+    "Zoe peering through a hatch at the runway end: a huge white 27"
+   ],
+   "shows": "Zoe peering through a hatch at the runway end: a huge white 27",
+   "hud": {
+    "water": 100,
+    "food": 72,
+    "barricade": 100
+   },
+   "onscreen": [
+    "27"
+   ],
+   "sfx": [
+    "hatch creak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S34"
+  },
+  {
+   "chapter": "Day 7: the numbers",
+   "day": 7,
+   "type": "fact",
+   "narration": "Runway numbers are compass directions. A runway pointing west, at two hundred and seventy degrees, drops the last zero: runway twenty-seven. Its other end points east, at ninety degrees: runway nine.",
+   "shots": [
+    "Fact card 'REAL': runway seen from above with a compass rose, 270 and 090 at each end"
+   ],
+   "shows": "Fact card 'REAL': runway seen from above with a compass rose, 270 and 090 at each end",
+   "hud": {
+    "water": 100,
+    "food": 72,
+    "barricade": 100
+   },
+   "onscreen": [
+    "REAL",
+    "27"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F2"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S35"
+  },
+  {
+   "chapter": "Day 7: the numbers",
+   "day": 7,
+   "type": "story",
+   "narration": "Zoe writes it on her hand in pen. Two, seven: west. She doesn't know yet how much she'll need it.",
+   "shots": [
+    "Close-up: Zoe writing 27 and an arrow W on the back of her hand"
+   ],
+   "shows": "Close-up: Zoe writing 27 and an arrow W on the back of her hand",
+   "hud": {
+    "water": 100,
+    "food": 72,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "marker squeak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S36"
+  },
+  {
+   "chapter": "Day 9: the wall",
+   "day": 9,
+   "type": "story",
+   "narration": "Day nine. Three in the morning. The security gate starts to rattle.",
+   "shots": [
+    "Night: the security gate shaking, the trolley wedge sliding"
+   ],
+   "shows": "Night: the security gate shaking, the trolley wedge sliding",
+   "hud": {
+    "water": 100,
+    "food": 64,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "trolley rattle"
+   ],
+   "music": "Z7 dark",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S37"
+  },
+  {
+   "chapter": "Day 9: the wall",
+   "day": 9,
+   "type": "story",
+   "narration": "Twenty of the dead are pushing on it, and the luggage trolley is sliding.",
+   "shots": [
+    "Close-up: hands through the gate bars, the trolley wheels scraping"
+   ],
+   "shows": "Close-up: hands through the gate bars, the trolley wheels scraping",
+   "hud": {
+    "water": 100,
+    "food": 64,
+    "barricade": 100
+   },
+   "onscreen": [
+    "20"
+   ],
+   "sfx": [
+    "metal scrape",
+    "groans"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S38"
+  },
+  {
+   "chapter": "Day 9: the wall",
+   "day": 9,
+   "type": "story",
+   "narration": "You and Omar drag every bench, every bin and every abandoned suitcase into a wall. By sunrise it's taller than you.",
+   "shots": [
+    "Hero and Omar stacking suitcases and benches into a wall"
+   ],
+   "shows": "Hero and Omar stacking suitcases and benches into a wall",
+   "hud": {
+    "water": 100,
+    "food": 64,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "metal scrape",
+    "thud"
+   ],
+   "music": "Z9 action",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S39"
+  },
+  {
+   "chapter": "Day 9: the wall",
+   "day": 9,
+   "type": "story",
+   "narration": "It holds. Ines draws one line on the window for every day you've survived. Nine.",
+   "shots": [
+    "Ines drawing tally marks on the window with a marker"
+   ],
+   "shows": "Ines drawing tally marks on the window with a marker",
+   "hud": {
+    "water": 100,
+    "food": 64,
+    "barricade": 100
+   },
+   "onscreen": [
+    "IIII IIII"
+   ],
+   "sfx": [
+    "marker squeak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S40"
+  },
+  {
+   "chapter": "Day 12: dark",
+   "day": 12,
+   "type": "story",
+   "narration": "Day twelve. Midnight. Every light in the airport goes out at once.",
+   "shots": [
+    "Night gate lounge: the lights snap off one by one"
+   ],
+   "shows": "Night gate lounge: the lights snap off one by one",
+   "hud": {
+    "water": 95,
+    "food": 52,
+    "barricade": 85
+   },
+   "onscreen": [],
+   "sfx": [
+    "power down"
+   ],
+   "music": "Z7 dark",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S41"
+  },
+  {
+   "chapter": "Day 12: dark",
+   "day": 12,
+   "type": "story",
+   "narration": "Down in catering, the freezers fall silent. Thousands of meals start to thaw.",
+   "shots": [
+    "Dark freezer: frost dripping, torch beam on the stacked trays"
+   ],
+   "shows": "Dark freezer: frost dripping, torch beam on the stacked trays",
+   "hud": {
+    "water": 95,
+    "food": 52,
+    "barricade": 85
+   },
+   "onscreen": [],
+   "sfx": [
+    "drip"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S42"
+  },
+  {
+   "chapter": "Day 12: dark",
+   "day": 12,
+   "type": "story",
+   "narration": "Ines decides fast. 'We eat what's thawing, and we eat it first.' For three days, you have chicken curry for breakfast, lunch and dinner.",
+   "shots": [
+    "Torchlit gate: the four eating curry trays, Omar pulling a face, Zoe laughing"
+   ],
+   "shows": "Torchlit gate: the four eating curry trays, Omar pulling a face, Zoe laughing",
+   "hud": {
+    "water": 95,
+    "food": 52,
+    "barricade": 85
+   },
+   "onscreen": [],
+   "sfx": [
+    "laughter"
+   ],
+   "music": "Z5 hope",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S43"
+  },
+  {
+   "chapter": "Day 14: the cockpit",
+   "day": 14,
+   "type": "story",
+   "narration": "Day fourteen. Ines wants a radio. A real one. And the plane at Gate Two has two of them, up in the cockpit.",
+   "shots": [
+    "Gate Two plane at dawn; Ines pointing at the cockpit windows"
+   ],
+   "shows": "Gate Two plane at dawn; Ines pointing at the cockpit windows",
+   "hud": {
+    "water": 85,
+    "food": 44,
+    "barricade": 75
+   },
+   "onscreen": [],
+   "sfx": [
+    "wind"
+   ],
+   "music": "Z4 tension",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S44"
+  },
+  {
+   "chapter": "Day 14: the cockpit",
+   "day": 14,
+   "type": "story",
+   "narration": "You climb in at dawn. Hundreds of switches. Two empty seats. A coffee cup, still in its holder.",
+   "shots": [
+    "Cockpit interior: instrument panels, two seats, a coffee cup"
+   ],
+   "shows": "Cockpit interior: instrument panels, two seats, a coffee cup",
+   "hud": {
+    "water": 85,
+    "food": 44,
+    "barricade": 75
+   },
+   "onscreen": [],
+   "sfx": [
+    "creak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S45"
+  },
+  {
+   "chapter": "Day 14: the cockpit",
+   "day": 14,
+   "type": "story",
+   "narration": "Behind a panel at the back, Zoe finds a bright orange box. 'That's a black box,' Ines says. 'It just isn't black.'",
+   "shots": [
+    "Zoe holding up a bright orange flight recorder, Ines smiling"
+   ],
+   "shows": "Zoe holding up a bright orange flight recorder, Ines smiling",
+   "hud": {
+    "water": 85,
+    "food": 44,
+    "barricade": 75
+   },
+   "onscreen": [],
+   "sfx": [
+    "hatch creak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S46"
+  },
+  {
+   "chapter": "Day 14: the cockpit",
+   "day": 14,
+   "type": "fact",
+   "narration": "Flight recorders, the famous black boxes, are painted bright orange, so they're easy to find after a crash.",
+   "shots": [
+    "Fact card 'REAL': an orange flight recorder half-buried in grass, easy to spot"
+   ],
+   "shows": "Fact card 'REAL': an orange flight recorder half-buried in grass, easy to spot",
+   "hud": {
+    "water": 85,
+    "food": 44,
+    "barricade": 75
+   },
+   "onscreen": [
+    "REAL"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F4"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S47"
+  },
+  {
+   "chapter": "Day 14: the cockpit",
+   "day": 14,
+   "type": "story",
+   "narration": "Ines wires the radio to the plane's battery, puts on the headset, and starts to call.",
+   "shots": [
+    "Ines in the captain's seat with a headset, pressing the radio button"
+   ],
+   "shows": "Ines in the captain's seat with a headset, pressing the radio button",
+   "hud": {
+    "water": 85,
+    "food": 44,
+    "barricade": 75
+   },
+   "onscreen": [],
+   "sfx": [
+    "radio static"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S48"
+  },
+  {
+   "chapter": "Day 14: the cockpit",
+   "day": 14,
+   "type": "story",
+   "narration": "Static. More static. Nothing.",
+   "shots": [
+    "Close-up: the radio panel, needle flat; Ines lowers the microphone"
+   ],
+   "shows": "Close-up: the radio panel, needle flat; Ines lowers the microphone",
+   "hud": {
+    "water": 85,
+    "food": 44,
+    "barricade": 75
+   },
+   "onscreen": [],
+   "sfx": [
+    "static"
+   ],
+   "music": "Z8 sad",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S49"
+  },
+  {
+   "chapter": "Day 15: the tug",
+   "day": 15,
+   "type": "story",
+   "narration": "Day fifteen. Zoe's dad still doesn't answer. She stops trying.",
+   "shots": [
+    "Zoe alone at the window, phone face down beside her"
+   ],
+   "shows": "Zoe alone at the window, phone face down beside her",
+   "hud": {
+    "water": 80,
+    "food": 40,
+    "barricade": 70
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": "Z8 sad",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S50"
+  },
+  {
+   "chapter": "Day 15: the tug",
+   "day": 15,
+   "type": "story",
+   "narration": "So Omar teaches her to drive a baggage tug round the empty hall, faster and faster, until she laughs for the first time in a week.",
+   "shots": [
+    "Baggage hall: Zoe driving a small tug towing carts, Omar running beside it laughing"
+   ],
+   "shows": "Baggage hall: Zoe driving a small tug towing carts, Omar running beside it laughing",
+   "hud": {
+    "water": 80,
+    "food": 40,
+    "barricade": 70
+   },
+   "onscreen": [],
+   "sfx": [
+    "laughter",
+    "whoosh"
+   ],
+   "music": "Z5 hope",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S51"
+  },
+  {
+   "chapter": "Day 16: the kitchen",
+   "day": 16,
+   "type": "story",
+   "narration": "Day sixteen. The last of the thawed food is gone. What's left: chocolate from duty free, and a kitchen in catering full of the dead.",
+   "shots": [
+    "Duty free chocolate shelf half empty; ops monitor showing the dead in the catering kitchen"
+   ],
+   "shows": "Duty free chocolate shelf half empty; ops monitor showing the dead in the catering kitchen",
+   "hud": {
+    "water": 75,
+    "food": 36,
+    "barricade": 65
+   },
+   "onscreen": [],
+   "sfx": [
+    "static"
+   ],
+   "music": "Z4 tension",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S52"
+  },
+  {
+   "chapter": "Day 16: the kitchen",
+   "day": 16,
+   "type": "choice",
+   "narration": "Do you live on duty free chocolate? Or clear the kitchen in catering?",
+   "shots": [
+    "Choice cards: A 'EAT THE CHOCOLATE' / B 'CLEAR THE KITCHEN'"
+   ],
+   "shows": "Choice cards: A 'EAT THE CHOCOLATE' / B 'CLEAR THE KITCHEN'",
+   "hud": {
+    "water": 75,
+    "food": 36,
+    "barricade": 65
+   },
+   "onscreen": [
+    "EAT THE CHOCOLATE",
+    "CLEAR THE KITCHEN"
+   ],
+   "sfx": [
+    "clock tick"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 2.0,
+   "id": "S53"
+  },
+  {
+   "chapter": "Day 16: the kitchen",
+   "day": 16,
+   "type": "story",
+   "narration": "You clear the kitchen. Zoe sets an alarm on a phone, zips it into a suitcase, and sends it down the baggage chute.",
+   "shots": [
+    "Zoe zipping a phone into a suitcase and pushing it down the chute"
+   ],
+   "shows": "Zoe zipping a phone into a suitcase and pushing it down the chute",
+   "hud": {
+    "water": 75,
+    "food": 36,
+    "barricade": 65
+   },
+   "onscreen": [],
+   "sfx": [
+    "zip",
+    "whoosh"
+   ],
+   "music": "Z9 action",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S54"
+  },
+  {
+   "chapter": "Day 16: the kitchen",
+   "day": 16,
+   "type": "story",
+   "narration": "Beep. Beep. Beep. Twenty of the dead follow the sound down into the baggage hall, and Ines bolts the door behind them.",
+   "shots": [
+    "The dead shuffling after the beeping suitcase; Ines slamming the bolt"
+   ],
+   "shows": "The dead shuffling after the beeping suitcase; Ines slamming the bolt",
+   "hud": {
+    "water": 75,
+    "food": 36,
+    "barricade": 65
+   },
+   "onscreen": [],
+   "sfx": [
+    "phone beep",
+    "lock clunk"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S55"
+  },
+  {
+   "chapter": "Day 16: the kitchen",
+   "day": 16,
+   "type": "story",
+   "narration": "The kitchen is yours. Rice, tins, flour, and a camping stove from the outdoor shop. That night, Omar makes flatbread, and it's the best thing you've ever eaten.",
+   "shots": [
+    "Gate lounge: Omar flipping flatbread on a camping stove, the four sharing it"
+   ],
+   "shows": "Gate lounge: Omar flipping flatbread on a camping stove, the four sharing it",
+   "hud": {
+    "water": 75,
+    "food": 36,
+    "barricade": 65
+   },
+   "onscreen": [],
+   "sfx": [
+    "sizzle",
+    "laughter"
+   ],
+   "music": "Z5 hope",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S56"
+  },
+  {
+   "chapter": "Day 18: three letters",
+   "day": 18,
+   "type": "story",
+   "narration": "Day eighteen. Zoe shows you the tag on her suitcase. Three letters: O, R, D. That's where her dad is. Chicago.",
+   "shots": [
+    "Close-up: a luggage tag reading ORD; Zoe pointing at it"
+   ],
+   "shows": "Close-up: a luggage tag reading ORD; Zoe pointing at it",
+   "hud": {
+    "water": 65,
+    "food": 53,
+    "barricade": 55
+   },
+   "onscreen": [
+    "ORD"
+   ],
+   "sfx": [
+    "paper rustle"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S57"
+  },
+  {
+   "chapter": "Day 18: three letters",
+   "day": 18,
+   "type": "story",
+   "narration": "'Why O-R-D?' she asks. 'There isn't even a D in Chicago.'",
+   "shots": [
+    "Zoe frowning at the tag; Omar shrugging"
+   ],
+   "shows": "Zoe frowning at the tag; Omar shrugging",
+   "hud": {
+    "water": 65,
+    "food": 53,
+    "barricade": 55
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S58"
+  },
+  {
+   "chapter": "Day 18: three letters",
+   "day": 18,
+   "type": "fact",
+   "narration": "Chicago's O'Hare airport was built on a place called Orchard Field. It was renamed in 1949, but its code never changed: O, R, D, for ORcharD.",
+   "shots": [
+    "Fact card 'REAL': an old airfield in an orchard, the sign ORCHARD with O-R-D highlighted"
+   ],
+   "shows": "Fact card 'REAL': an old airfield in an orchard, the sign ORCHARD with O-R-D highlighted",
+   "hud": {
+    "water": 65,
+    "food": 53,
+    "barricade": 55
+   },
+   "onscreen": [
+    "REAL",
+    "ORD"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F5"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S59"
+  },
+  {
+   "chapter": "Day 18: three letters",
+   "day": 18,
+   "type": "story",
+   "narration": "Zoe grins for the rest of the day. When she gets to Chicago, she's going to tell her dad.",
+   "shots": [
+    "Zoe grinning, holding the tag; Ines smiling"
+   ],
+   "shows": "Zoe grinning, holding the tag; Ines smiling",
+   "hud": {
+    "water": 65,
+    "food": 53,
+    "barricade": 55
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S60"
+  },
+  {
+   "chapter": "Day 19: the crack",
+   "day": 19,
+   "type": "story",
+   "narration": "Day nineteen. Outside Gate Fourteen, the dead keep coming. Two hundred now, pressed against the window.",
+   "shots": [
+    "Gate window from inside: the dead packed against the glass"
+   ],
+   "shows": "Gate window from inside: the dead packed against the glass",
+   "hud": {
+    "water": 60,
+    "food": 49,
+    "barricade": 25
+   },
+   "onscreen": [
+    "200"
+   ],
+   "sfx": [
+    "groans"
+   ],
+   "music": "Z6 rehook",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S61"
+  },
+  {
+   "chapter": "Day 19: the crack",
+   "day": 19,
+   "type": "story",
+   "narration": "Under their weight, the glass begins to creak. Then a thin white line crawls across it.",
+   "shots": [
+    "Close-up: a crack spreading across the gate window"
+   ],
+   "shows": "Close-up: a crack spreading across the gate window",
+   "hud": {
+    "water": 60,
+    "food": 49,
+    "barricade": 25
+   },
+   "onscreen": [],
+   "sfx": [
+    "glass crack"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S62"
+  },
+  {
+   "chapter": "Day 19: the crack",
+   "day": 19,
+   "type": "story",
+   "narration": "Omar tapes it. Ines counts the dead. And every hour, the crack grows a little longer.",
+   "shots": [
+    "Omar taping the crack; Ines with a notepad; the crack longer"
+   ],
+   "shows": "Omar taping the crack; Ines with a notepad; the crack longer",
+   "hud": {
+    "water": 60,
+    "food": 49,
+    "barricade": 25
+   },
+   "onscreen": [],
+   "sfx": [
+    "fabric rip"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S63"
+  },
+  {
+   "chapter": "Day 20: the voice",
+   "day": 20,
+   "type": "story",
+   "narration": "Day twenty. Ines tries the plane's radio one more time. And this time, somebody answers.",
+   "shots": [
+    "Cockpit: Ines with the headset, eyes wide"
+   ],
+   "shows": "Cockpit: Ines with the headset, eyes wide",
+   "hud": {
+    "water": 55,
+    "food": 45,
+    "barricade": 20
+   },
+   "onscreen": [],
+   "sfx": [
+    "radio static"
+   ],
+   "music": "Z5 hope",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S64"
+  },
+  {
+   "chapter": "Day 20: the voice",
+   "day": 20,
+   "type": "story",
+   "narration": "A pilot, flying rescue runs along the coast. 'Kestrel Bay,' he says. 'Dawn, day thirty. Have your runway clear.'",
+   "shots": [
+    "Radio close-up: the needle jumping; Ines gripping the headset, the others crowding in"
+   ],
+   "shows": "Radio close-up: the needle jumping; Ines gripping the headset, the others crowding in",
+   "hud": {
+    "water": 55,
+    "food": 45,
+    "barricade": 20
+   },
+   "onscreen": [
+    "DAY 30"
+   ],
+   "sfx": [
+    "radio static"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S65"
+  },
+  {
+   "chapter": "Day 20: the voice",
+   "day": 20,
+   "type": "story",
+   "narration": "Then the plane's battery dies, and the radio goes dark.",
+   "shots": [
+    "Cockpit panel lights going out; silence"
+   ],
+   "shows": "Cockpit panel lights going out; silence",
+   "hud": {
+    "water": 55,
+    "food": 45,
+    "barricade": 20
+   },
+   "onscreen": [],
+   "sfx": [
+    "power down"
+   ],
+   "music": "Z8 sad",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S66"
+  },
+  {
+   "chapter": "Day 20: the voice",
+   "day": 20,
+   "type": "story",
+   "narration": "Ines looks out at the runway. A fuel truck parked right across it. A dozen abandoned baggage carts. And the dead, everywhere.",
+   "shots": [
+    "Apron/runway: fuel truck across the runway, baggage carts, the dead wandering"
+   ],
+   "shows": "Apron/runway: fuel truck across the runway, baggage carts, the dead wandering",
+   "hud": {
+    "water": 55,
+    "food": 45,
+    "barricade": 20
+   },
+   "onscreen": [],
+   "sfx": [
+    "wind"
+   ],
+   "music": "Z4 tension",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S67"
+  },
+  {
+   "chapter": "Day 21: the plan",
+   "day": 21,
+   "type": "story",
+   "narration": "Day twenty-one. Ines draws the plan on the back of a departures board: clear the runway, reach the tower, wait for dawn.",
+   "shots": [
+    "Ines drawing a red route on an airport map: runway, tower, a sun"
+   ],
+   "shows": "Ines drawing a red route on an airport map: runway, tower, a sun",
+   "hud": {
+    "water": 50,
+    "food": 41,
+    "barricade": 15
+   },
+   "onscreen": [],
+   "sfx": [
+    "marker squeak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S68"
+  },
+  {
+   "chapter": "Day 21: the plan",
+   "day": 21,
+   "type": "story",
+   "narration": "'The fire station,' Omar says. 'Every airport has its own fire engines, and they're built to be fast.'",
+   "shots": [
+    "Omar pointing at the fire station on the map"
+   ],
+   "shows": "Omar pointing at the fire station on the map",
+   "hud": {
+    "water": 50,
+    "food": 41,
+    "barricade": 15
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S69"
+  },
+  {
+   "chapter": "Day 21: the plan",
+   "day": 21,
+   "type": "fact",
+   "narration": "In Europe, the rules say an airport's fire crews should be able to reach any point of a working runway within three minutes, and they aim for two.",
+   "shots": [
+    "Fact card 'REAL': a fire engine racing along a runway, a stopwatch at 3:00"
+   ],
+   "shows": "Fact card 'REAL': a fire engine racing along a runway, a stopwatch at 3:00",
+   "hud": {
+    "water": 50,
+    "food": 41,
+    "barricade": 15
+   },
+   "onscreen": [
+    "REAL",
+    "3 MIN"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F6"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S70"
+  },
+  {
+   "chapter": "Day 21: the plan",
+   "day": 21,
+   "type": "story",
+   "narration": "A fire engine can push baggage carts off a runway. It might even push a fuel truck.",
+   "shots": [
+    "Map close-up: a fire engine icon pushing carts off the runway line"
+   ],
+   "shows": "Map close-up: a fire engine icon pushing carts off the runway line",
+   "hud": {
+    "water": 50,
+    "food": 41,
+    "barricade": 15
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S71"
+  },
+  {
+   "chapter": "Day 22: the glass",
+   "day": 22,
+   "type": "story",
+   "narration": "Day twenty-two. Four in the morning. The window at Gate Fourteen finally gives way.",
+   "shots": [
+    "Night: the gate window shattering inwards, the dead tumbling through"
+   ],
+   "shows": "Night: the gate window shattering inwards, the dead tumbling through",
+   "hud": {
+    "water": 45,
+    "food": 37,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "glass smash"
+   ],
+   "music": "Z9 action",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S72"
+  },
+  {
+   "chapter": "Day 22: the glass",
+   "day": 22,
+   "type": "story",
+   "narration": "You grab the water, the food and Zoe, and you run for the operations room. Behind you, the dead pour over the wall of suitcases.",
+   "shots": [
+    "The four running down a dark corridor, torch beams, the dead behind"
+   ],
+   "shows": "The four running down a dark corridor, torch beams, the dead behind",
+   "hud": {
+    "water": 45,
+    "food": 37,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "footsteps",
+    "groans"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S73"
+  },
+  {
+   "chapter": "Day 22: the glass",
+   "day": 22,
+   "type": "story",
+   "narration": "Omar holds the door until the last second. The lock clicks. His hands are shaking.",
+   "shots": [
+    "Omar slamming the ops room door, back against it, breathing hard"
+   ],
+   "shows": "Omar slamming the ops room door, back against it, breathing hard",
+   "hud": {
+    "water": 45,
+    "food": 37,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "door bang",
+    "lock clunk"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S74"
+  },
+  {
+   "chapter": "Day 22: the glass",
+   "day": 22,
+   "type": "story",
+   "narration": "The ops room is safe. But the rescue plane lands in eight days, and the tower is on the far side of the airfield.",
+   "shots": [
+    "Ops room: the four in torchlight, the tower visible through the window"
+   ],
+   "shows": "Ops room: the four in torchlight, the tower visible through the window",
+   "hud": {
+    "water": 45,
+    "food": 37,
+    "barricade": 10
+   },
+   "onscreen": [
+    "8 DAYS"
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "music": "Z6 rehook",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S75"
+  },
+  {
+   "chapter": "Day 24: half",
+   "day": 24,
+   "type": "story",
+   "narration": "Day twenty-four. Half rations. When she thinks nobody is looking, Ines slips her chocolate into Zoe's bag.",
+   "shots": [
+    "Ops room: Ines quietly putting her chocolate bar into Zoe's backpack"
+   ],
+   "shows": "Ops room: Ines quietly putting her chocolate bar into Zoe's backpack",
+   "hud": {
+    "water": 35,
+    "food": 29,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "rustle"
+   ],
+   "music": "Z8 sad",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S76"
+  },
+  {
+   "chapter": "Day 25: the fire engine",
+   "day": 25,
+   "type": "story",
+   "narration": "Day twenty-five. You and Omar crawl through the baggage tunnels to the fire station at the edge of the runway.",
+   "shots": [
+    "Low tunnel: hero and Omar crawling with torches"
+   ],
+   "shows": "Low tunnel: hero and Omar crawling with torches",
+   "hud": {
+    "water": 30,
+    "food": 25,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "footsteps",
+    "drip"
+   ],
+   "music": "Z7 dark",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S77"
+  },
+  {
+   "chapter": "Day 25: the fire engine",
+   "day": 25,
+   "type": "story",
+   "narration": "Inside: two huge yellow fire engines. Keys on their hooks. Tanks still full.",
+   "shots": [
+    "Fire station: two big yellow fire engines, keys on a board"
+   ],
+   "shows": "Fire station: two big yellow fire engines, keys on a board",
+   "hud": {
+    "water": 30,
+    "food": 25,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "creak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S78"
+  },
+  {
+   "chapter": "Day 25: the fire engine",
+   "day": 25,
+   "type": "story",
+   "narration": "'Nine years driving baggage tugs,' Omar says. 'How different can it be?' The engine roars, and every head on the airfield turns.",
+   "shots": [
+    "Omar in the fire engine cab turning the key; the dead on the apron turning towards the noise"
+   ],
+   "shows": "Omar in the fire engine cab turning the key; the dead on the apron turning towards the noise",
+   "hud": {
+    "water": 30,
+    "food": 25,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "engine roar",
+    "groans"
+   ],
+   "music": "Z9 action",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S79"
+  },
+  {
+   "chapter": "Day 25: the fire engine",
+   "day": 25,
+   "type": "story",
+   "narration": "At walking pace, you push the baggage carts off runway two-seven and into the grass, one by one.",
+   "shots": [
+    "Runway: the fire engine nudging baggage carts off onto the grass, a big 27 on the tarmac"
+   ],
+   "shows": "Runway: the fire engine nudging baggage carts off onto the grass, a big 27 on the tarmac",
+   "hud": {
+    "water": 30,
+    "food": 25,
+    "barricade": 10
+   },
+   "onscreen": [
+    "27"
+   ],
+   "sfx": [
+    "metal scrape"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S80"
+  },
+  {
+   "chapter": "Day 26: the fuel truck",
+   "day": 26,
+   "type": "story",
+   "narration": "Day twenty-six. The fuel truck. The fire engine groans. The truck slides, one metre at a time, towards the grass.",
+   "shots": [
+    "Fire engine pushing the long fuel truck sideways off the runway"
+   ],
+   "shows": "Fire engine pushing the long fuel truck sideways off the runway",
+   "hud": {
+    "water": 25,
+    "food": 21,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "metal scrape",
+    "engine roar"
+   ],
+   "music": "Z9 action",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S81"
+  },
+  {
+   "chapter": "Day 26: the fuel truck",
+   "day": 26,
+   "type": "story",
+   "narration": "Then the engine stalls. In the silence, thirty of the dead turn your way.",
+   "shots": [
+    "The fire engine stopped; thirty dead turning towards it on the runway"
+   ],
+   "shows": "The fire engine stopped; thirty dead turning towards it on the runway",
+   "hud": {
+    "water": 25,
+    "food": 21,
+    "barricade": 10
+   },
+   "onscreen": [
+    "30"
+   ],
+   "sfx": [
+    "power down",
+    "groans"
+   ],
+   "music": "Z7 dark",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S82"
+  },
+  {
+   "chapter": "Day 26: the fuel truck",
+   "day": 26,
+   "type": "story",
+   "narration": "On the roof of the ops building, Ines and Zoe bang two pans together until every head turns back to them. On the fourth try, the engine starts.",
+   "shots": [
+    "Ops roof: Ines and Zoe banging pans; the dead turning; the engine smoking back to life"
+   ],
+   "shows": "Ops roof: Ines and Zoe banging pans; the dead turning; the engine smoking back to life",
+   "hud": {
+    "water": 25,
+    "food": 21,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "pan bang",
+    "engine roar"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S83"
+  },
+  {
+   "chapter": "Day 27: the lamp",
+   "day": 27,
+   "type": "story",
+   "narration": "Day twenty-seven. The runway is clear. But the radio is dead. So how do you tell a pilot it's safe to land?",
+   "shots": [
+    "Dawn runway, clear now; the four on the ops roof looking at the tower"
+   ],
+   "shows": "Dawn runway, clear now; the four on the ops roof looking at the tower",
+   "hud": {
+    "water": 20,
+    "food": 17,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "wind"
+   ],
+   "music": "Z4 tension",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S84"
+  },
+  {
+   "chapter": "Day 27: the lamp",
+   "day": 27,
+   "type": "story",
+   "narration": "Ines knows. Every control tower keeps a signal lamp for exactly this: a plane that can't use its radio.",
+   "shots": [
+    "Ines sketching a signal lamp with a pistol grip on the map"
+   ],
+   "shows": "Ines sketching a signal lamp with a pistol grip on the map",
+   "hud": {
+    "water": 20,
+    "food": 17,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "marker squeak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S85"
+  },
+  {
+   "chapter": "Day 27: the lamp",
+   "day": 27,
+   "type": "fact",
+   "narration": "When the radio can't be used, the tower talks to the plane with a light gun. A steady green light to a plane in the air means: cleared to land. A flashing red means: the airport isn't safe, don't land.",
+   "shots": [
+    "Fact card 'REAL': a tower lamp beaming at a plane, a green beam labelled LAND and a red flashing one labelled DON'T"
+   ],
+   "shows": "Fact card 'REAL': a tower lamp beaming at a plane, a green beam labelled LAND and a red flashing one labelled DON'T",
+   "hud": {
+    "water": 20,
+    "food": 17,
+    "barricade": 10
+   },
+   "onscreen": [
+    "REAL",
+    "GREEN = LAND"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F3"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S86"
+  },
+  {
+   "chapter": "Day 27: the lamp",
+   "day": 27,
+   "type": "story",
+   "narration": "The lamp is at the top of the control tower. And the tower is full of the dead.",
+   "shots": [
+    "Tower from below at dusk: the dead visible behind the cab windows"
+   ],
+   "shows": "Tower from below at dusk: the dead visible behind the cab windows",
+   "hud": {
+    "water": 20,
+    "food": 17,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "groans"
+   ],
+   "music": "Z7 dark",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S87"
+  },
+  {
+   "chapter": "Day 28: rehearsal",
+   "day": 28,
+   "type": "story",
+   "narration": "Day twenty-eight. Ines plans the route: ops room, tunnel, tower stairs, the top. Two hundred steps.",
+   "shots": [
+    "Ines drawing the route up the tower stairs; the others watching"
+   ],
+   "shows": "Ines drawing the route up the tower stairs; the others watching",
+   "hud": {
+    "water": 15,
+    "food": 13,
+    "barricade": 10
+   },
+   "onscreen": [
+    "200 STEPS"
+   ],
+   "sfx": [
+    "marker squeak"
+   ],
+   "music": "Z4 tension",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S88"
+  },
+  {
+   "chapter": "Day 28: rehearsal",
+   "day": 28,
+   "type": "story",
+   "narration": "You rehearse it again and again in the dark, until Zoe can do it with her eyes shut. Then she writes two-seven on her hand again.",
+   "shots": [
+    "Corridor in the dark: the four practising with torches; Zoe writing 27 on her hand"
+   ],
+   "shows": "Corridor in the dark: the four practising with torches; Zoe writing 27 on her hand",
+   "hud": {
+    "water": 15,
+    "food": 13,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "footsteps",
+    "marker squeak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S89"
+  },
+  {
+   "chapter": "Day 29: the tower",
+   "day": 29,
+   "type": "story",
+   "narration": "Day twenty-nine. Back to tonight. Four hundred of the dead around the terminal. The plane lands at dawn.",
+   "shots": [
+    "The gate window from the hook, the dead pressed on the glass"
+   ],
+   "shows": "The gate window from the hook, the dead pressed on the glass",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "400"
+   ],
+   "sfx": [
+    "groans"
+   ],
+   "music": "Z6 rehook",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S90"
+  },
+  {
+   "chapter": "Day 29: the tower",
+   "day": 29,
+   "type": "choice",
+   "narration": "Do you climb the tower tonight, in the dark? Or wait for first light, and race the plane?",
+   "shots": [
+    "Choice cards: A 'CLIMB TONIGHT' / B 'WAIT FOR LIGHT'"
+   ],
+   "shows": "Choice cards: A 'CLIMB TONIGHT' / B 'WAIT FOR LIGHT'",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "CLIMB TONIGHT",
+    "WAIT FOR LIGHT"
+   ],
+   "sfx": [
+    "clock tick"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 2.0,
+   "id": "S91"
+  },
+  {
+   "chapter": "Day 29: the tower",
+   "day": 29,
+   "type": "story",
+   "narration": "You climb tonight. Torches off. Glow sticks on every landing. Two hundred steps, in silence.",
+   "shots": [
+    "Tower stairwell: glow sticks on each landing, the four climbing quietly"
+   ],
+   "shows": "Tower stairwell: glow sticks on each landing, the four climbing quietly",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "footsteps",
+    "heartbeat"
+   ],
+   "music": "Z7 dark",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S92"
+  },
+  {
+   "chapter": "Day 29: the tower",
+   "day": 29,
+   "type": "story",
+   "narration": "At the top: windows all round, dead screens, and five of the dead, asleep on their feet.",
+   "shots": [
+    "Tower cab at night: consoles, windows all round, five dead standing still"
+   ],
+   "shows": "Tower cab at night: consoles, windows all round, five dead standing still",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "5"
+   ],
+   "sfx": [
+    "groans"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S93"
+  },
+  {
+   "chapter": "Day 29: the tower",
+   "day": 29,
+   "type": "story",
+   "narration": "Omar sends a beeping phone bouncing down the stairs. All five follow it. The door shuts behind them, and there's the lamp, hanging on its hook.",
+   "shots": [
+    "Omar tossing the phone down the stairwell; the dead following; Ines lifting the signal lamp off its hook"
+   ],
+   "shows": "Omar tossing the phone down the stairwell; the dead following; Ines lifting the signal lamp off its hook",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "phone beep",
+    "door bang"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S94"
+  },
+  {
+   "chapter": "Day 30: green",
+   "day": 30,
+   "type": "story",
+   "narration": "Day thirty. Five fifty in the morning. Far away, over the sea: engines.",
+   "shots": [
+    "Tower cab at dawn: the four at the windows, a tiny light in the grey sky"
+   ],
+   "shows": "Tower cab at dawn: the four at the windows, a tiny light in the grey sky",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "5:50 AM"
+   ],
+   "sfx": [
+    "jet far"
+   ],
+   "music": "Z5 hope",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S95"
+  },
+  {
+   "chapter": "Day 30: green",
+   "day": 30,
+   "type": "story",
+   "narration": "The plane's lights line up with the runway. Zoe checks her hand. Two, seven. West. 'That's us.'",
+   "shots": [
+    "Zoe looking at 27 on her hand; through the window the plane lining up with the runway"
+   ],
+   "shows": "Zoe looking at 27 on her hand; through the window the plane lining up with the runway",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "27"
+   ],
+   "sfx": [
+    "jet far"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S96"
+  },
+  {
+   "chapter": "Day 30: green",
+   "day": 30,
+   "type": "story",
+   "narration": "Ines raises the lamp and squeezes the trigger. A steady green light, straight at the cockpit.",
+   "shots": [
+    "Ines aiming the signal lamp; a green beam shoots out across the airfield"
+   ],
+   "shows": "Ines aiming the signal lamp; a green beam shoots out across the airfield",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "lamp click"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S97"
+  },
+  {
+   "chapter": "Day 30: green",
+   "day": 30,
+   "type": "story",
+   "narration": "Far out over the water, the plane rocks its wings. Message received.",
+   "shots": [
+    "The plane in the dawn sky rocking its wings left and right"
+   ],
+   "shows": "The plane in the dawn sky rocking its wings left and right",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "jet far"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S98"
+  },
+  {
+   "chapter": "Day 30: green",
+   "day": 30,
+   "type": "story",
+   "narration": "It touches down at the far end of runway two-seven, roaring, and turns towards the tower.",
+   "shots": [
+    "The plane landing on runway 27 in the sunrise, reverse thrust"
+   ],
+   "shows": "The plane landing on runway 27 in the sunrise, reverse thrust",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "jet loud"
+   ],
+   "music": "Z9 action",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S99"
+  },
+  {
+   "chapter": "Day 30: green",
+   "day": 30,
+   "type": "story",
+   "narration": "You run. Down two hundred steps, across the tarmac, with the dead pouring out of the terminal behind you.",
+   "shots": [
+    "The four sprinting across the apron towards the plane, the dead behind them"
+   ],
+   "shows": "The four sprinting across the apron towards the plane, the dead behind them",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "footsteps",
+    "groans"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S100"
+  },
+  {
+   "chapter": "Day 30: green",
+   "day": 30,
+   "type": "story",
+   "narration": "The rear door is open. Omar lifts Zoe in. Ines pulls you up. The door slams shut.",
+   "shots": [
+    "At the plane's rear stairs: Omar lifting Zoe, Ines pulling the hero up"
+   ],
+   "shows": "At the plane's rear stairs: Omar lifting Zoe, Ines pulling the hero up",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "door bang"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S101"
+  },
+  {
+   "chapter": "Day 30: green",
+   "day": 30,
+   "type": "story",
+   "narration": "The plane climbs out over the sea. Below you, Kestrel Bay Airport gets smaller and smaller, until it's only a grey line on the coast.",
+   "shots": [
+    "Plane window view: the airport shrinking below, sunrise over the sea"
+   ],
+   "shows": "Plane window view: the airport shrinking below, sunrise over the sea",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "jet loud"
+   ],
+   "music": "Z5 hope",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S102"
+  },
+  {
+   "chapter": "Ending",
+   "day": 30,
+   "type": "ending",
+   "narration": "You survived thirty days in an airport. Not by fighting. By knowing how an airport really works: its tunnels, its numbers, its codes and its lights.",
+   "shots": [
+    "Inside the plane: the four in their seats, exhausted, smiling"
+   ],
+   "shows": "Inside the plane: the four in their seats, exhausted, smiling",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S103"
+  },
+  {
+   "chapter": "Ending",
+   "day": 30,
+   "type": "ending",
+   "narration": "Zoe falls asleep against the window, still holding her suitcase tag. O, R, D.",
+   "shots": [
+    "Close-up: Zoe asleep against the window, the ORD tag in her hand"
+   ],
+   "shows": "Close-up: Zoe asleep against the window, the ORD tag in her hand",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": "Z8 sad",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S104"
+  },
+  {
+   "chapter": "Ending",
+   "day": 30,
+   "type": "ending",
+   "narration": "Would you have climbed the tower in the dark, or waited for the light? Tell us in the comments.",
+   "shots": [
+    "A or B card: CLIMB TONIGHT / WAIT FOR LIGHT"
+   ],
+   "shows": "A or B card: CLIMB TONIGHT / WAIT FOR LIGHT",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "A or B?"
+   ],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S105"
+  },
+  {
+   "chapter": "End",
+   "day": 30,
+   "type": "ending",
+   "narration": "Where should you survive next? Next episode: thirty more days, somewhere new.",
+   "shots": [
+    "End screen: next-episode frame and subscribe button"
+   ],
+   "shows": "End screen: next-episode frame and subscribe button",
+   "hud": {
+    "water": 15,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "NEXT EPISODE"
+   ],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S106"
+  }
+ ]
+}
