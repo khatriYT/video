@@ -21,7 +21,7 @@ ZOUT = [("#6A7A9A", "#3A3A44", "#2A2622", "tracksuit"), ("#D8D8D0", "#3A3E4A", "
         ("#4F7F8F", "#2A3040", "#2A2024", "lanyard"), ("#9A4E3E", "#4A4038", "#2A2024", "jacket")]
 
 # expression extensions on top of rig.face: sad -> exhausted face + drooped pose, sly -> determined
-FACE_MAP = {"sly": "determined", "lonely": "sad"}
+FACE_MAP = {"sly": "determined", "lonely": "sad", "happy": "relief"}
 
 
 def _hex(a):

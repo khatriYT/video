@@ -623,7 +623,7 @@ def plate_security(day=4, night=False):
         cv.flat([("ellipse", px, py, 6, 6)], "#C8402F")
     # whiteboard tally right
     if day >= 4:
-        tally_board(cv, L, 1640, 520, min(day, 30), 1.1)
+        tally_board(cv, L, 1610, 520, min(day, 30), 1.0)
     # key cabinet + steel door far right
     cv.paint([("rrect", 1480, 140, 1560, 300, 4)], "#5A5E66", L, outline=3)
     for i in range(6):

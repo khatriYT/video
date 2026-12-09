@@ -100,7 +100,7 @@ def _render_one(args):
     if os.path.exists(out) and not preview:
         return out, 0.0
     t = time.time()
-    prev_dir = "/tmp/claude-0/-home-user-video/1cc01685-78ba-54d1-8407-ffb4226e8c01/scratchpad/previews"
+    prev_dir = os.environ.get("SCRATCH", "/tmp") + "/previews"
     render_shot(shot, out if not preview else os.path.join(prev_dir, f"{shot.name}_preview.mp4"),
                 preview_every=12 if preview else 0, scale=0.5 if preview else 1.0)
     return out, time.time() - t
@@ -151,7 +151,7 @@ def main():
             im = render_still(sh, sh.dur * 0.6).resize((tw, th))
             sheet.paste(im, ((i % cols) * tw, (i // cols) * (th + 20)))
             d.text(((i % cols) * tw + 4, (i // cols) * (th + 20) + th + 2), sh.name, fill=(240, 230, 200))
-        out = "/tmp/claude-0/-home-user-video/1cc01685-78ba-54d1-8407-ffb4226e8c01/scratchpad/stills_" + "_".join(ids[:3]) + ".png"
+        out = os.environ.get("SCRATCH", "/tmp") + "/stills_" + "_".join(ids[:3]) + ".png"
         sheet.save(out)
         print(out)
     elif cmd == "list":

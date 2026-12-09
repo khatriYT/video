@@ -15,7 +15,7 @@ EP = os.environ.get("EP", "museum")
 PROJ_DIR, TIMED_F, PFX, OUTN = {"museum": ("zombie_museum_s1e1", "museum_scenes_timed_v2.json", "museum", "museum_s1e1"),
                                 "castle": ("zombie_castle_s1e2", "castle_scenes_timed_v1.json", "castle",
                                            "castle_s1e2"),
-                                "mall": ("zombie_mall_s1e3", "mall_scenes_timed_v1.json", "mall", "mall_s1e3")}[EP]
+                                "mall": ("zombie_mall_s1e3", "mall_scenes_timed_v2.json", "mall", "mall_s1e3")}[EP]
 PROJ = os.path.join(HERE, "../../01_PROJECTS", PROJ_DIR)
 R = os.path.join(PROJ, "renders")
 EX = os.path.join(PROJ, "12_Exports")

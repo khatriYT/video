@@ -20,7 +20,7 @@ W, H = 1920, 1080
 # EP=castle selects the castle episode; default is the museum episode
 EPISODES = {"museum": ("zombie_museum_s1e1", "museum_scenes_timed_v2.json", "scenes_museum"),
             "castle": ("zombie_castle_s1e2", "castle_scenes_timed_v1.json", "scenes_castle"),
-            "mall": ("zombie_mall_s1e3", "mall_scenes_timed_v1.json", "scenes_mall")}
+            "mall": ("zombie_mall_s1e3", "mall_scenes_timed_v2.json", "scenes_mall")}
 EP = os.environ.get("EP", "museum")
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../01_PROJECTS", EPISODES[EP][0])
 RENDERS = os.path.join(ROOT, "renders")

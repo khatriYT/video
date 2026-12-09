@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 EP = os.environ.get("EP", "museum")
 CFG = {"museum": ("zombie_museum_s1e1", "museum_scenes.json", "museum_scenes_timed_v2.json"),
        "castle": ("zombie_castle_s1e2", "castle_scenes_v6.json", "castle_scenes_timed_v1.json"),
-       "mall": ("zombie_mall_s1e3", "mall_scenes_v2.json", "mall_scenes_timed_v1.json")}[EP]
+       "mall": ("zombie_mall_s1e3", "mall_scenes_v2.json", "mall_scenes_timed_v2.json")}[EP]
 PROJ = os.path.join(HERE, "../../01_PROJECTS", CFG[0])
 LEAD, TAIL, MAX_SHOT = 0.2, (0.75 if os.environ.get("EP") in ("castle", "mall") else 0.45), 4.8
 PRE = {"S01": 1.0} if EP == "museum" else {"S01": 0.6}   # S01 opens on a black screen with the visor clank before the first word
@@ -32,6 +32,8 @@ def build():
         lead = LEAD + PRE.get(sid, 0)
         speak = lead + narr + TAIL
         pause = s.get("pause_after_s", 0.0) or 0.0
+        if EP == "mall" and sid == last_id and pause == 0.0:
+            pause = 20.0       # same 20 s end-screen hold as the castle episode (script v2 left it at 0)
         n = len(s["shots"])
         shares = [speak / n] * n
         if s["type"] == "choice":

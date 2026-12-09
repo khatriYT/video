@@ -18,7 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 EP = os.environ.get("EP", "museum")
 _CFG = {"museum": ("zombie_museum_s1e1", "museum_scenes_timed_v2.json", "museum"),
         "castle": ("zombie_castle_s1e2", "castle_scenes_timed_v1.json", "castle"),
-        "mall": ("zombie_mall_s1e3", "mall_scenes_timed_v1.json", "mall")}[EP]
+        "mall": ("zombie_mall_s1e3", "mall_scenes_timed_v2.json", "mall")}[EP]
 PROJ = os.path.join(HERE, "../../01_PROJECTS", _CFG[0])
 PFX = _CFG[2]
 SR = 48000
@@ -296,6 +296,8 @@ def cue_Z9(d, loop=False):     # cliffhanger (dark) / end-screen loop (calm them
 
 def cue(name, d):
     n = name.lower()
+    if EP == "mall":
+        n = MALL_MUSIC.get(n[:2], n).lower()
     if n.startswith("z1"):
         return cue_Z1(d) if "hit" not in n else np.concatenate([stinger(min(d, 2.5)), np.zeros(max(0, int((d - 2.5) * SR)))])
     if n.startswith("z2"):
@@ -606,6 +608,26 @@ ALIAS = {"gate thuds": "hatch bangs", "stone grinding": "glass creak", "waves": 
          "door slam": "door slam", "music cut": "silence", "paper rustle": "crinkle", "sizzle": "crackle",
          "trickle": "wind", "echo": "rope post tink"}
 SFX["riser"] = lambda: riser(1.5)
+# mall episode: its sound names mapped onto the generators above (applied only with EP=mall)
+MALL_ALIAS = {"birds": "soft shimmer", "button": "lamp click", "can clink": "mug clink", "car alarm": "alarm beep",
+              "car creak": "creak", "clock tick": "clock tick x2", "computer hum": "fridge hum", "door bang": "door slam",
+              "door creak": "creak", "door thuds": "knocks", "drip": "rope post tink", "escalator hum": "fridge hum",
+              "fabric rip": "scrape", "fluorescent buzz": "lantern hiss", "glass crack": "glass creak",
+              "glass smash": "glass shatter", "hammer tink": "metal knock", "hatch creak": "cupboard creak",
+              "helicopter far": "rotor thump fades in", "helicopter loud": "rotor roar", "laughter": "exhale laugh",
+              "lock clunk": "lock clicks", "mall chatter": "kids shouting", "marker squeak": "crinkle",
+              "metal scrape": "scrape", "music stop": "silence", "paint roller": "paper unroll", "pan bang": "heavy clank",
+              "phone alert": "phone buzz", "phone beep": "alarm beep", "plastic clatter": "label gun clatter",
+              "power down": "power-down thunk", "quiet singing": "soft shimmer", "rope": "rope creak",
+              "rustle": "crinkle", "shutters": "shutter slam", "skateboard": "scrape", "snap": "single thud",
+              "spoon clink": "spoon clinks", "stopwatch": "lamp click", "toy beep": "HUD recalc tone",
+              "toy tune": "soft shimmer", "trolley crash": "case smash", "trolley rattle": "bolt rattle",
+              "whoosh": "rewind whoosh", "zip": "drawer slide"}
+# mall music labels -> the shared original cues (mood, not number, decides)
+MALL_MUSIC = {"z1": "Z1", "z2": "Z7", "z3": "Z1 hit", "z4": "Z4", "z5": "Z5", "z6": "Z9", "z7": "Z1", "z8": "Z6 sad",
+              "z9": "Z8"}
+if EP == "mall":
+    ALIAS.update(MALL_ALIAS)
 SFX_GAIN = {"alarm bells": 0.35, "rotor roar": 0.5, "rotor": 0.45, "groans rising": 0.6, "heroic sting": 0.5,
             "title hit": 0.8, "stinger": 0.7, "heavy breathing": 0.4, "lantern hiss": 0.4, "wind": 0.5}
 

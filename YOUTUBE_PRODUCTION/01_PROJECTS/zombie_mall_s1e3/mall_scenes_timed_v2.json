@@ -1,0 +1,5463 @@
+{
+ "episode": "Zombie Outbreak S1E3 (mall)",
+ "title": "Zombie Outbreak: 30 Days Trapped in a Shopping Mall (ANIMATED)",
+ "script_version": "v2",
+ "sources": {
+  "F1": {
+   "claim": "Southdale Center in Edina, Minnesota, opened on 8 October 1956 and is widely credited as the first fully enclosed, climate-controlled shopping mall in the United States; designed by Victor Gruen, built to keep about 75 F all year (History.com; Wikipedia)",
+   "url": "https://www.history.com/this-day-in-history/october-8/first-shopping-mall",
+   "url2": "https://en.wikipedia.org/wiki/Southdale_Center"
+  },
+  "F2": {
+   "claim": "Sylvan Goldman introduced the shopping cart, inspired by a folding chair, at his Humpty Dumpty supermarkets in Oklahoma City on 4 June 1937; at first shoppers ridiculed it and would not use it (Smithsonian; History.com)",
+   "url": "https://www.smithsonianmag.com/history/industrious-grocer-1930s-wanted-make-easier-customers-buy-more-just-needed-push-180987633/",
+   "url2": "https://www.history.com/news/shopping-cart-inventor-sylvan-goldman-supermarkets"
+  },
+  "F3": {
+   "claim": "Peter Durand patented food canning in 1810; the first can openers came decades later (Robert Yeates, England, 1855; Ezra Warner, US patent 19,063, 1858); early cans were opened with knives, bayonets, or a hammer and chisel (Smithsonian; Wikipedia)",
+   "url": "https://www.smithsonianmag.com/smart-news/why-can-opener-wasnt-invented-until-almost-50-years-after-can-180964590/",
+   "url2": "https://en.wikipedia.org/wiki/Can_opener"
+  },
+  "F4": {
+   "claim": "'Escalator' was an Otis Elevator Company trademark until 1950, when the US Patent Office ruled it had become a generic word (Haughton Elevator Co. v. Seeberger) (Wikipedia: list of generic trademarks)",
+   "url": "https://en.wikipedia.org/wiki/List_of_generic_and_genericized_trademarks"
+  },
+  "F5": {
+   "claim": "The 'Gruen transfer' is the moment shoppers, surrounded by an intentionally confusing layout, lose track of what they came for; named after Victor Gruen, who later disowned what malls had become (Wikipedia: Gruen transfer)",
+   "url": "https://en.wikipedia.org/wiki/Gruen_transfer"
+  },
+  "F6": {
+   "claim": "Mall of America in Minnesota has a gross area of about 4.87 million sq ft, which its owners say could hold seven Yankee Stadiums (Wikipedia; Across magazine citing owner Triple Five)",
+   "url": "https://en.wikipedia.org/wiki/Mall_of_America",
+   "url2": "https://www.across-magazine.com/the-minnesota-giant-expands/"
+  },
+  "F7": {
+   "claim": "As a rough rule of thumb a person can survive about three days without water; it varies with the person, and heat shortens it (Healthline; Medical News Today; Wikipedia: Rule of threes)",
+   "url": "https://www.healthline.com/health/food-nutrition/how-long-can-you-live-without-water",
+   "url2": "https://en.wikipedia.org/wiki/Rule_of_threes_(survival)"
+  }
+ },
+ "characters": {
+  "hero": "you: shopper in a grey hoodie, red scarf, came in for a phone charger",
+  "maya": "40s, mall security guard, navy uniform, radio, keys, big torch; calm and practical",
+  "ray": "60s, cook at Bun & Bao, white jacket, checked trousers, grey moustache; jokes when scared",
+  "leo": "15, skater, yellow bolt T-shirt, green overshirt, headphones, skateboard; fast and nervous"
+ },
+ "notes": "Harbour Point Shopping Centre and all store names are fictional. F1-F7 are real and shown with REAL stamps.",
+ "tts_speed": 0.88,
+ "voice": "am_fenrir (Kokoro v1.0, local)",
+ "total_s": 885.778,
+ "scenes": [
+  {
+   "chapter": "Hook: Day 22",
+   "day": 22,
+   "type": "hook",
+   "narration": "Day twenty-two. Three hundred of the dead are pressed against the front doors of Harbour Point Shopping Centre.",
+   "shots": [
+    "Low angle through the barricade: faces and palms pressed to the taped glass, eyes glowing"
+   ],
+   "shows": "Low angle through the barricade: faces and palms pressed to the taped glass, eyes glowing",
+   "hud": {
+    "water": 49,
+    "food": 20,
+    "barricade": 20
+   },
+   "onscreen": [
+    "300"
+   ],
+   "sfx": [
+    "glass creak",
+    "groans"
+   ],
+   "music": "Z1 dread drone",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S01",
+   "start": 0.0,
+   "narration_s": 6.549,
+   "narration_offset": 0.8,
+   "dur": 8.099,
+   "audio": "10_Audio/narration_v1/S01_v1.wav",
+   "shot_list": [
+    {
+     "id": "S01_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Low angle through the barricade: faces and palms pressed to the taped glass, eyes glowing",
+     "start": 0.0,
+     "dur": 4.05
+    },
+    {
+     "id": "S01_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Low angle through the barricade: faces and palms pressed to the taped glass, eyes glowing",
+     "start": 4.05,
+     "dur": 4.05
+    }
+   ]
+  },
+  {
+   "chapter": "Hook: Day 22",
+   "day": 22,
+   "type": "hook",
+   "narration": "The glass was built to keep out rain and cold. Tonight, a long white crack is crawling across it.",
+   "shots": [
+    "Close-up: a crack spreading across the glass behind the tape X"
+   ],
+   "shows": "Close-up: a crack spreading across the glass behind the tape X",
+   "hud": {
+    "water": 49,
+    "food": 20,
+    "barricade": 20
+   },
+   "onscreen": [],
+   "sfx": [
+    "glass crack"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S02",
+   "start": 8.099,
+   "narration_s": 6.656,
+   "narration_offset": 0.2,
+   "dur": 7.606,
+   "audio": "10_Audio/narration_v1/S02_v1.wav",
+   "shot_list": [
+    {
+     "id": "S02_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Close-up: a crack spreading across the glass behind the tape X",
+     "start": 8.099,
+     "dur": 3.803
+    },
+    {
+     "id": "S02_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Close-up: a crack spreading across the glass behind the tape X",
+     "start": 11.902,
+     "dur": 3.803
+    }
+   ]
+  },
+  {
+   "chapter": "Hook: Day 22",
+   "day": 22,
+   "type": "hook",
+   "narration": "Eight days until the rescue helicopter lands on the roof. Four people. One mall.",
+   "shots": [
+    "Wide: the four survivors behind the trolley barricade, torch beam on the doors"
+   ],
+   "shows": "Wide: the four survivors behind the trolley barricade, torch beam on the doors",
+   "hud": {
+    "water": 49,
+    "food": 20,
+    "barricade": 20
+   },
+   "onscreen": [
+    "8 DAYS"
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S03",
+   "start": 15.705,
+   "narration_s": 5.397,
+   "narration_offset": 0.2,
+   "dur": 6.347,
+   "audio": "10_Audio/narration_v1/S03_v1.wav",
+   "shot_list": [
+    {
+     "id": "S03_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Wide: the four survivors behind the trolley barricade, torch beam on the doors",
+     "start": 15.705,
+     "dur": 3.174
+    },
+    {
+     "id": "S03_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Wide: the four survivors behind the trolley barricade, torch beam on the doors",
+     "start": 18.879,
+     "dur": 3.174
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the charger",
+   "day": 0,
+   "type": "story",
+   "narration": "Twenty-two days ago, you only came in for a phone charger.",
+   "shots": [
+    "Day: hero walks into the bright atrium with a shopping bag, crowds of shoppers"
+   ],
+   "shows": "Day: hero walks into the bright atrium with a shopping bag, crowds of shoppers",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "mall chatter"
+   ],
+   "music": "Z2 mall bright",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S04",
+   "start": 22.052,
+   "narration_s": 3.627,
+   "narration_offset": 0.2,
+   "dur": 4.577,
+   "audio": "10_Audio/narration_v1/S04_v1.wav",
+   "shot_list": [
+    {
+     "id": "S04_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Day: hero walks into the bright atrium with a shopping bag, crowds of shoppers",
+     "start": 22.052,
+     "dur": 4.577
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the charger",
+   "day": 0,
+   "type": "story",
+   "narration": "Day zero. Saturday afternoon, the busiest day of the year. You're in the queue at PhoneFix when a man on the escalator falls forward and doesn't put out his hands.",
+   "shots": [
+    "Hero in the PhoneFix queue; on the escalator a shopper topples"
+   ],
+   "shows": "Hero in the PhoneFix queue; on the escalator a shopper topples",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "escalator hum",
+    "thud"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S05",
+   "start": 26.629,
+   "narration_s": 10.837,
+   "narration_offset": 0.2,
+   "dur": 11.787,
+   "audio": "10_Audio/narration_v1/S05_v1.wav",
+   "shot_list": [
+    {
+     "id": "S05_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Hero in the PhoneFix queue; on the escalator a shopper topples",
+     "start": 26.629,
+     "dur": 3.929
+    },
+    {
+     "id": "S05_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Hero in the PhoneFix queue; on the escalator a shopper topples",
+     "start": 30.558,
+     "dur": 3.929
+    },
+    {
+     "id": "S05_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Hero in the PhoneFix queue; on the escalator a shopper topples",
+     "start": 34.487,
+     "dur": 3.929
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the charger",
+   "day": 0,
+   "type": "story",
+   "narration": "He gets up wrong. His head hangs to one side. Then he turns towards the food court and starts to walk.",
+   "shots": [
+    "The first zombie stands at the foot of the escalator, head tilted, shuffling"
+   ],
+   "shows": "The first zombie stands at the foot of the escalator, head tilted, shuffling",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "groan"
+   ],
+   "music": "Z3 sting",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S06",
+   "start": 38.416,
+   "narration_s": 6.379,
+   "narration_offset": 0.2,
+   "dur": 7.329,
+   "audio": "10_Audio/narration_v1/S06_v1.wav",
+   "shot_list": [
+    {
+     "id": "S06_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "The first zombie stands at the foot of the escalator, head tilted, shuffling",
+     "start": 38.416,
+     "dur": 3.664
+    },
+    {
+     "id": "S06_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "The first zombie stands at the foot of the escalator, head tilted, shuffling",
+     "start": 42.081,
+     "dur": 3.664
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the charger",
+   "day": 0,
+   "type": "story",
+   "narration": "Maya, the security guard, is already moving. One hand on her radio, the other on the big red button behind the information desk.",
+   "shots": [
+    "Maya runs to the information desk, presses a red button"
+   ],
+   "shows": "Maya runs to the information desk, presses a red button",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "radio static",
+    "button"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S07",
+   "start": 45.745,
+   "narration_s": 8.64,
+   "narration_offset": 0.2,
+   "dur": 9.59,
+   "audio": "10_Audio/narration_v1/S07_v1.wav",
+   "shot_list": [
+    {
+     "id": "S07_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Maya runs to the information desk, presses a red button",
+     "start": 45.745,
+     "dur": 4.795
+    },
+    {
+     "id": "S07_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Maya runs to the information desk, presses a red button",
+     "start": 50.54,
+     "dur": 4.795
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the charger",
+   "day": 0,
+   "type": "story",
+   "narration": "Every steel shutter in the building rolls down at once. The front doors lock with a clunk you feel in your teeth.",
+   "shots": [
+    "Shutters slamming down in a row; door bolts"
+   ],
+   "shows": "Shutters slamming down in a row; door bolts",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "shutters",
+    "lock clunk"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S08",
+   "start": 55.335,
+   "narration_s": 7.061,
+   "narration_offset": 0.2,
+   "dur": 8.011,
+   "audio": "10_Audio/narration_v1/S08_v1.wav",
+   "shot_list": [
+    {
+     "id": "S08_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Shutters slamming down in a row; door bolts",
+     "start": 55.335,
+     "dur": 4.005
+    },
+    {
+     "id": "S08_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Shutters slamming down in a row; door bolts",
+     "start": 59.34,
+     "dur": 4.005
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the charger",
+   "day": 0,
+   "type": "story",
+   "narration": "Inside, with you: Ray, the cook from Bun and Bao, still holding a ladle. And Leo, fifteen, who skated in to buy new wheels.",
+   "shots": [
+    "Character intro: Ray with ladle, Leo with skateboard"
+   ],
+   "shows": "Character intro: Ray with ladle, Leo with skateboard",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "RAY",
+    "LEO"
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S09",
+   "start": 63.346,
+   "narration_s": 8.533,
+   "narration_offset": 0.2,
+   "dur": 9.483,
+   "audio": "10_Audio/narration_v1/S09_v1.wav",
+   "shot_list": [
+    {
+     "id": "S09_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Character intro: Ray with ladle, Leo with skateboard",
+     "start": 63.346,
+     "dur": 4.741
+    },
+    {
+     "id": "S09_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Character intro: Ray with ladle, Leo with skateboard",
+     "start": 68.087,
+     "dur": 4.741
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the charger",
+   "day": 0,
+   "type": "story",
+   "narration": "Outside the glass, the car park is full of people. They are not running from the dead. They are the dead.",
+   "shots": [
+    "Through the entrance glass: shoppers in the car park turning, shambling towards the doors"
+   ],
+   "shows": "Through the entrance glass: shoppers in the car park turning, shambling towards the doors",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "groans"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S10",
+   "start": 72.829,
+   "narration_s": 6.059,
+   "narration_offset": 0.2,
+   "dur": 7.009,
+   "audio": "10_Audio/narration_v1/S10_v1.wav",
+   "shot_list": [
+    {
+     "id": "S10_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Through the entrance glass: shoppers in the car park turning, shambling towards the doors",
+     "start": 72.829,
+     "dur": 3.505
+    },
+    {
+     "id": "S10_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Through the entrance glass: shoppers in the car park turning, shambling towards the doors",
+     "start": 76.333,
+     "dur": 3.505
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the charger",
+   "day": 0,
+   "type": "story",
+   "narration": "Every phone buzzes at once. 'Stay indoors. Air evacuation from marked rooftops. Day thirty.'",
+   "shots": [
+    "Phone screen: EMERGENCY ALERT, DAY 30, ROOFTOPS"
+   ],
+   "shows": "Phone screen: EMERGENCY ALERT, DAY 30, ROOFTOPS",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "DAY 30"
+   ],
+   "sfx": [
+    "phone alert"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S11",
+   "start": 79.838,
+   "narration_s": 6.635,
+   "narration_offset": 0.2,
+   "dur": 7.585,
+   "audio": "10_Audio/narration_v1/S11_v1.wav",
+   "shot_list": [
+    {
+     "id": "S11_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Phone screen: EMERGENCY ALERT, DAY 30, ROOFTOPS",
+     "start": 79.838,
+     "dur": 3.792
+    },
+    {
+     "id": "S11_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Phone screen: EMERGENCY ALERT, DAY 30, ROOFTOPS",
+     "start": 83.63,
+     "dur": 3.792
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the charger",
+   "day": 0,
+   "type": "fact",
+   "narration": "The first fully enclosed mall in the United States, Southdale Center in Minnesota, opened in 1956. It was designed to shut the weather out and keep about seventy-five degrees Fahrenheit, all year round.",
+   "shots": [
+    "Fact card 'REAL': 1956 mall under a glass roof, snow outside, a thermometer at 75F inside"
+   ],
+   "shows": "Fact card 'REAL': 1956 mall under a glass roof, snow outside, a thermometer at 75F inside",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [
+    "REAL",
+    "1956"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F1"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S12",
+   "start": 87.423,
+   "narration_s": 14.955,
+   "narration_offset": 0.2,
+   "dur": 15.905,
+   "audio": "10_Audio/narration_v1/S12_v1.wav",
+   "shot_list": [
+    {
+     "id": "S12_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 4,
+     "desc": "Fact card 'REAL': 1956 mall under a glass roof, snow outside, a thermometer at 75F inside",
+     "start": 87.423,
+     "dur": 3.976
+    },
+    {
+     "id": "S12_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 4,
+     "desc": "Fact card 'REAL': 1956 mall under a glass roof, snow outside, a thermometer at 75F inside",
+     "start": 91.399,
+     "dur": 3.976
+    },
+    {
+     "id": "S12_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 4,
+     "desc": "Fact card 'REAL': 1956 mall under a glass roof, snow outside, a thermometer at 75F inside",
+     "start": 95.375,
+     "dur": 3.976
+    },
+    {
+     "id": "S12_1d",
+     "shot": 1,
+     "part": 3,
+     "parts": 4,
+     "desc": "Fact card 'REAL': 1956 mall under a glass roof, snow outside, a thermometer at 75F inside",
+     "start": 99.352,
+     "dur": 3.976
+    }
+   ]
+  },
+  {
+   "chapter": "Day 0: the charger",
+   "day": 0,
+   "type": "story",
+   "narration": "Shopping malls were built to keep the outside world out. Tonight, that's the only good news you've got.",
+   "shots": [
+    "Night: the atrium lit, the doors locked, dark car park beyond"
+   ],
+   "shows": "Night: the atrium lit, the doors locked, dark car park beyond",
+   "hud": {
+    "water": 100,
+    "food": 100,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S13",
+   "start": 103.328,
+   "narration_s": 6.229,
+   "narration_offset": 0.2,
+   "dur": 7.179,
+   "audio": "10_Audio/narration_v1/S13_v1.wav",
+   "shot_list": [
+    {
+     "id": "S13_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Night: the atrium lit, the doors locked, dark car park beyond",
+     "start": 103.328,
+     "dur": 3.59
+    },
+    {
+     "id": "S13_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Night: the atrium lit, the doors locked, dark car park beyond",
+     "start": 106.917,
+     "dur": 3.59
+    }
+   ]
+  },
+  {
+   "chapter": "Day 1: the cameras",
+   "day": 1,
+   "type": "story",
+   "narration": "Day one. Maya takes you into the security office: twelve screens, one for every camera in the building.",
+   "shots": [
+    "Security office: wall of 12 CCTV monitors, Maya at the desk"
+   ],
+   "shows": "Security office: wall of 12 CCTV monitors, Maya at the desk",
+   "hud": {
+    "water": 100,
+    "food": 95,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "computer hum"
+   ],
+   "music": "Z4 tension",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S14",
+   "start": 110.507,
+   "narration_s": 6.549,
+   "narration_offset": 0.2,
+   "dur": 7.499,
+   "audio": "10_Audio/narration_v1/S14_v1.wav",
+   "shot_list": [
+    {
+     "id": "S14_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Security office: wall of 12 CCTV monitors, Maya at the desk",
+     "start": 110.507,
+     "dur": 3.75
+    },
+    {
+     "id": "S14_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Security office: wall of 12 CCTV monitors, Maya at the desk",
+     "start": 114.256,
+     "dur": 3.75
+    }
+   ]
+  },
+  {
+   "chapter": "Day 1: the cameras",
+   "day": 1,
+   "type": "story",
+   "narration": "Nine of them show nothing but the dead. The car park. The bus stop. The loading dock at the back.",
+   "shots": [
+    "Close-up of monitors: crowds on each screen, counter ticking up"
+   ],
+   "shows": "Close-up of monitors: crowds on each screen, counter ticking up",
+   "hud": {
+    "water": 100,
+    "food": 95,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "static"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S15",
+   "start": 118.006,
+   "narration_s": 6.101,
+   "narration_offset": 0.2,
+   "dur": 7.051,
+   "audio": "10_Audio/narration_v1/S15_v1.wav",
+   "shot_list": [
+    {
+     "id": "S15_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Close-up of monitors: crowds on each screen, counter ticking up",
+     "start": 118.006,
+     "dur": 3.526
+    },
+    {
+     "id": "S15_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Close-up of monitors: crowds on each screen, counter ticking up",
+     "start": 121.531,
+     "dur": 3.526
+    }
+   ]
+  },
+  {
+   "chapter": "Day 1: the cameras",
+   "day": 1,
+   "type": "story",
+   "narration": "Three show the inside. Empty corridors, an empty food court, and a cinema still playing a film to nobody.",
+   "shots": [
+    "Monitors: empty food court, cinema with a film flickering on screen"
+   ],
+   "shows": "Monitors: empty food court, cinema with a film flickering on screen",
+   "hud": {
+    "water": 100,
+    "food": 95,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S16",
+   "start": 125.057,
+   "narration_s": 7.488,
+   "narration_offset": 0.2,
+   "dur": 8.438,
+   "audio": "10_Audio/narration_v1/S16_v1.wav",
+   "shot_list": [
+    {
+     "id": "S16_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Monitors: empty food court, cinema with a film flickering on screen",
+     "start": 125.057,
+     "dur": 4.219
+    },
+    {
+     "id": "S16_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Monitors: empty food court, cinema with a film flickering on screen",
+     "start": 129.276,
+     "dur": 4.219
+    }
+   ]
+  },
+  {
+   "chapter": "Day 1: the cameras",
+   "day": 1,
+   "type": "story",
+   "narration": "Maya pins a map of the mall to the wall. 'Two hundred shops,' she says. 'Two floors. One roof. We're going to need all of it.'",
+   "shots": [
+    "Maya pins the mall directory map; she circles the roof"
+   ],
+   "shows": "Maya pins the mall directory map; she circles the roof",
+   "hud": {
+    "water": 100,
+    "food": 95,
+    "barricade": 100
+   },
+   "onscreen": [
+    "ROOF"
+   ],
+   "sfx": [
+    "paper rustle"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S17",
+   "start": 133.495,
+   "narration_s": 8.171,
+   "narration_offset": 0.2,
+   "dur": 9.121,
+   "audio": "10_Audio/narration_v1/S17_v1.wav",
+   "shot_list": [
+    {
+     "id": "S17_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Maya pins the mall directory map; she circles the roof",
+     "start": 133.495,
+     "dur": 4.56
+    },
+    {
+     "id": "S17_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Maya pins the mall directory map; she circles the roof",
+     "start": 138.055,
+     "dur": 4.56
+    }
+   ]
+  },
+  {
+   "chapter": "Day 1: the cameras",
+   "day": 1,
+   "type": "story",
+   "narration": "That night, Leo tries to call his mum. Straight to voicemail. He sits by the fountain and doesn't talk for an hour. Ray brings him a bun, and for once doesn't make a joke.",
+   "shots": [
+    "Night atrium: Leo alone on the fountain rim with his phone, Ray offering a bun"
+   ],
+   "shows": "Night atrium: Leo alone on the fountain rim with his phone, Ray offering a bun",
+   "hud": {
+    "water": 100,
+    "food": 95,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "phone beep"
+   ],
+   "music": "Z8 sad",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S18",
+   "start": 142.616,
+   "narration_s": 11.029,
+   "narration_offset": 0.2,
+   "dur": 11.979,
+   "audio": "10_Audio/narration_v1/S18_v1.wav",
+   "shot_list": [
+    {
+     "id": "S18_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Night atrium: Leo alone on the fountain rim with his phone, Ray offering a bun",
+     "start": 142.616,
+     "dur": 3.993
+    },
+    {
+     "id": "S18_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Night atrium: Leo alone on the fountain rim with his phone, Ray offering a bun",
+     "start": 146.609,
+     "dur": 3.993
+    },
+    {
+     "id": "S18_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Night atrium: Leo alone on the fountain rim with his phone, Ray offering a bun",
+     "start": 150.602,
+     "dur": 3.993
+    }
+   ]
+  },
+  {
+   "chapter": "Day 2: water",
+   "day": 2,
+   "type": "story",
+   "narration": "Day two. The taps in the toilets cough, spit brown water, and stop.",
+   "shots": [
+    "Toilet sink: tap spluttering, then dry"
+   ],
+   "shows": "Toilet sink: tap spluttering, then dry",
+   "hud": {
+    "water": 89,
+    "food": 90,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "tap sputter"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S19",
+   "start": 154.595,
+   "narration_s": 4.011,
+   "narration_offset": 0.2,
+   "dur": 4.961,
+   "audio": "10_Audio/narration_v1/S19_v1.wav",
+   "shot_list": [
+    {
+     "id": "S19_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Toilet sink: tap spluttering, then dry",
+     "start": 154.595,
+     "dur": 2.481
+    },
+    {
+     "id": "S19_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Toilet sink: tap spluttering, then dry",
+     "start": 157.075,
+     "dur": 2.481
+    }
+   ]
+  },
+  {
+   "chapter": "Day 2: water",
+   "day": 2,
+   "type": "fact",
+   "narration": "Water is the first thing that runs out. As a rough rule, a person can survive only about three days without it, and in the heat it can be less.",
+   "shots": [
+    "Fact card 'REAL': a water drop with a 3-day calendar, sun making it shorter"
+   ],
+   "shows": "Fact card 'REAL': a water drop with a 3-day calendar, sun making it shorter",
+   "hud": {
+    "water": 89,
+    "food": 90,
+    "barricade": 100
+   },
+   "onscreen": [
+    "REAL",
+    "3 DAYS"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F7"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S20",
+   "start": 159.556,
+   "narration_s": 9.451,
+   "narration_offset": 0.2,
+   "dur": 10.401,
+   "audio": "10_Audio/narration_v1/S20_v1.wav",
+   "shot_list": [
+    {
+     "id": "S20_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Fact card 'REAL': a water drop with a 3-day calendar, sun making it shorter",
+     "start": 159.556,
+     "dur": 3.467
+    },
+    {
+     "id": "S20_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Fact card 'REAL': a water drop with a 3-day calendar, sun making it shorter",
+     "start": 163.023,
+     "dur": 3.467
+    },
+    {
+     "id": "S20_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Fact card 'REAL': a water drop with a 3-day calendar, sun making it shorter",
+     "start": 166.49,
+     "dur": 3.467
+    }
+   ]
+  },
+  {
+   "chapter": "Day 2: water",
+   "day": 2,
+   "type": "story",
+   "narration": "The food court has two fridges full of drinks. Ray counts them. 'Four hundred bottles,' he says. 'Fizzy, mostly.'",
+   "shots": [
+    "Ray counting bottles in the drinks fridge, notebook in hand"
+   ],
+   "shows": "Ray counting bottles in the drinks fridge, notebook in hand",
+   "hud": {
+    "water": 89,
+    "food": 90,
+    "barricade": 100
+   },
+   "onscreen": [
+    "400"
+   ],
+   "sfx": [
+    "fridge hum"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S21",
+   "start": 169.957,
+   "narration_s": 7.403,
+   "narration_offset": 0.2,
+   "dur": 8.353,
+   "audio": "10_Audio/narration_v1/S21_v1.wav",
+   "shot_list": [
+    {
+     "id": "S21_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Ray counting bottles in the drinks fridge, notebook in hand",
+     "start": 169.957,
+     "dur": 4.176
+    },
+    {
+     "id": "S21_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Ray counting bottles in the drinks fridge, notebook in hand",
+     "start": 174.133,
+     "dur": 4.176
+    }
+   ]
+  },
+  {
+   "chapter": "Day 2: water",
+   "day": 2,
+   "type": "story",
+   "narration": "Leo points up. The glass roof over the atrium is one huge gutter. When it rains, all of it pours into the drains.",
+   "shots": [
+    "Low angle: rain on the skylight, water running to the gutters"
+   ],
+   "shows": "Low angle: rain on the skylight, water running to the gutters",
+   "hud": {
+    "water": 89,
+    "food": 90,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "rain"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S22",
+   "start": 178.31,
+   "narration_s": 8.107,
+   "narration_offset": 0.2,
+   "dur": 9.057,
+   "audio": "10_Audio/narration_v1/S22_v1.wav",
+   "shot_list": [
+    {
+     "id": "S22_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Low angle: rain on the skylight, water running to the gutters",
+     "start": 178.31,
+     "dur": 4.528
+    },
+    {
+     "id": "S22_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Low angle: rain on the skylight, water running to the gutters",
+     "start": 182.838,
+     "dur": 4.528
+    }
+   ]
+  },
+  {
+   "chapter": "Day 2: water",
+   "day": 2,
+   "type": "choice",
+   "narration": "Do you drink the fridges dry? Or climb onto the roof to catch the rain?",
+   "shots": [
+    "Choice cards: A 'DRINK THE FRIDGES' / B 'CATCH THE RAIN'"
+   ],
+   "shows": "Choice cards: A 'DRINK THE FRIDGES' / B 'CATCH THE RAIN'",
+   "hud": {
+    "water": 89,
+    "food": 90,
+    "barricade": 100
+   },
+   "onscreen": [
+    "A: DRINK THE FRIDGES",
+    "B: CATCH THE RAIN"
+   ],
+   "sfx": [
+    "clock tick x2"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 2.0,
+   "id": "S23",
+   "start": 187.367,
+   "narration_s": 4.373,
+   "narration_offset": 0.2,
+   "dur": 7.323,
+   "audio": "10_Audio/narration_v1/S23_v1.wav",
+   "shot_list": [
+    {
+     "id": "S23_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Choice cards: A 'DRINK THE FRIDGES' / B 'CATCH THE RAIN'",
+     "start": 187.367,
+     "dur": 2.662
+    },
+    {
+     "id": "S23_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Choice cards: A 'DRINK THE FRIDGES' / B 'CATCH THE RAIN'",
+     "start": 190.028,
+     "dur": 2.662
+    },
+    {
+     "id": "S23_hold",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Choice cards hold: ticking clock, music and narration silent",
+     "start": 192.69,
+     "dur": 2.0,
+     "hold": true
+    }
+   ]
+  },
+  {
+   "chapter": "Day 3: the roof",
+   "day": 3,
+   "type": "story",
+   "narration": "You climb. The maintenance hatch opens onto a flat roof the size of three football pitches.",
+   "shots": [
+    "Hatch opening onto the roof: wide flat roof, car-park ramps, sky"
+   ],
+   "shows": "Hatch opening onto the roof: wide flat roof, car-park ramps, sky",
+   "hud": {
+    "water": 100,
+    "food": 85,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "hatch creak",
+    "wind"
+   ],
+   "music": "Z5 hope",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S24",
+   "start": 194.69,
+   "narration_s": 5.931,
+   "narration_offset": 0.2,
+   "dur": 6.881,
+   "audio": "10_Audio/narration_v1/S24_v1.wav",
+   "shot_list": [
+    {
+     "id": "S24_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Hatch opening onto the roof: wide flat roof, car-park ramps, sky",
+     "start": 194.69,
+     "dur": 3.441
+    },
+    {
+     "id": "S24_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Hatch opening onto the roof: wide flat roof, car-park ramps, sky",
+     "start": 198.13,
+     "dur": 3.441
+    }
+   ]
+  },
+  {
+   "chapter": "Day 3: the roof",
+   "day": 3,
+   "type": "story",
+   "narration": "Leo drags up every bucket, storage box and paddling pool from the toy shop and lines them up under the gutters.",
+   "shots": [
+    "Roof: rows of buckets and kiddie pools under gutter outlets"
+   ],
+   "shows": "Roof: rows of buckets and kiddie pools under gutter outlets",
+   "hud": {
+    "water": 100,
+    "food": 85,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "plastic clatter"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S25",
+   "start": 201.571,
+   "narration_s": 7.424,
+   "narration_offset": 0.2,
+   "dur": 8.374,
+   "audio": "10_Audio/narration_v1/S25_v1.wav",
+   "shot_list": [
+    {
+     "id": "S25_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Roof: rows of buckets and kiddie pools under gutter outlets",
+     "start": 201.571,
+     "dur": 4.187
+    },
+    {
+     "id": "S25_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Roof: rows of buckets and kiddie pools under gutter outlets",
+     "start": 205.758,
+     "dur": 4.187
+    }
+   ]
+  },
+  {
+   "chapter": "Day 3: the roof",
+   "day": 3,
+   "type": "story",
+   "narration": "That night it pours. By morning, you have three hundred litres of clean rainwater.",
+   "shots": [
+    "Dawn: brimming buckets, hero grinning"
+   ],
+   "shows": "Dawn: brimming buckets, hero grinning",
+   "hud": {
+    "water": 100,
+    "food": 85,
+    "barricade": 100
+   },
+   "onscreen": [
+    "300 L"
+   ],
+   "sfx": [
+    "rain"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S26",
+   "start": 209.945,
+   "narration_s": 4.864,
+   "narration_offset": 0.2,
+   "dur": 5.814,
+   "audio": "10_Audio/narration_v1/S26_v1.wav",
+   "shot_list": [
+    {
+     "id": "S26_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Dawn: brimming buckets, hero grinning",
+     "start": 209.945,
+     "dur": 2.907
+    },
+    {
+     "id": "S26_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Dawn: brimming buckets, hero grinning",
+     "start": 212.852,
+     "dur": 2.907
+    }
+   ]
+  },
+  {
+   "chapter": "Day 3: the roof",
+   "day": 3,
+   "type": "rehook",
+   "narration": "But from up there, you can see the whole town. And every street is moving.",
+   "shots": [
+    "Wide from the roof: the town, every street full of slow figures"
+   ],
+   "shows": "Wide from the roof: the town, every street full of slow figures",
+   "hud": {
+    "water": 100,
+    "food": 85,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "stinger"
+   ],
+   "music": "Z6 rehook",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S27",
+   "start": 215.759,
+   "narration_s": 4.203,
+   "narration_offset": 0.2,
+   "dur": 5.153,
+   "audio": "10_Audio/narration_v1/S27_v1.wav",
+   "shot_list": [
+    {
+     "id": "S27_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Wide from the roof: the town, every street full of slow figures",
+     "start": 215.759,
+     "dur": 2.577
+    },
+    {
+     "id": "S27_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Wide from the roof: the town, every street full of slow figures",
+     "start": 218.336,
+     "dur": 2.577
+    }
+   ]
+  },
+  {
+   "chapter": "Day 4: camp",
+   "day": 4,
+   "type": "story",
+   "narration": "Day four. You pick a home. The security office has a steel door and the only key. You drag in sleeping bags from the outdoor shop.",
+   "shots": [
+    "Security office turned bedroom: sleeping bags, pillows, monitors glowing"
+   ],
+   "shows": "Security office turned bedroom: sleeping bags, pillows, monitors glowing",
+   "hud": {
+    "water": 100,
+    "food": 80,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "zip"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S28",
+   "start": 220.912,
+   "narration_s": 9.109,
+   "narration_offset": 0.2,
+   "dur": 10.059,
+   "audio": "10_Audio/narration_v1/S28_v1.wav",
+   "shot_list": [
+    {
+     "id": "S28_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Security office turned bedroom: sleeping bags, pillows, monitors glowing",
+     "start": 220.912,
+     "dur": 3.353
+    },
+    {
+     "id": "S28_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Security office turned bedroom: sleeping bags, pillows, monitors glowing",
+     "start": 224.265,
+     "dur": 3.353
+    },
+    {
+     "id": "S28_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Security office turned bedroom: sleeping bags, pillows, monitors glowing",
+     "start": 227.618,
+     "dur": 3.353
+    }
+   ]
+  },
+  {
+   "chapter": "Day 4: camp",
+   "day": 4,
+   "type": "story",
+   "narration": "Maya draws one line on the whiteboard for every day. 'So we don't lose count,' she says. 'People in sieges always lose count.'",
+   "shots": [
+    "Whiteboard: four tally marks, Maya's marker"
+   ],
+   "shows": "Whiteboard: four tally marks, Maya's marker",
+   "hud": {
+    "water": 100,
+    "food": 80,
+    "barricade": 100
+   },
+   "onscreen": [
+    "IIII"
+   ],
+   "sfx": [
+    "marker squeak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S29",
+   "start": 230.971,
+   "narration_s": 8.021,
+   "narration_offset": 0.2,
+   "dur": 8.971,
+   "audio": "10_Audio/narration_v1/S29_v1.wav",
+   "shot_list": [
+    {
+     "id": "S29_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Whiteboard: four tally marks, Maya's marker",
+     "start": 230.971,
+     "dur": 4.486
+    },
+    {
+     "id": "S29_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Whiteboard: four tally marks, Maya's marker",
+     "start": 235.457,
+     "dur": 4.486
+    }
+   ]
+  },
+  {
+   "chapter": "Day 5: food",
+   "day": 5,
+   "type": "story",
+   "narration": "Day five. Food. Fresh Market, the supermarket at the end of the ground floor, is full of tins.",
+   "shots": [
+    "Supermarket aisle: shelves of tins and jars"
+   ],
+   "shows": "Supermarket aisle: shelves of tins and jars",
+   "hud": {
+    "water": 100,
+    "food": 75,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "fluorescent buzz"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S30",
+   "start": 239.942,
+   "narration_s": 5.995,
+   "narration_offset": 0.2,
+   "dur": 6.945,
+   "audio": "10_Audio/narration_v1/S30_v1.wav",
+   "shot_list": [
+    {
+     "id": "S30_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Supermarket aisle: shelves of tins and jars",
+     "start": 239.942,
+     "dur": 3.473
+    },
+    {
+     "id": "S30_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Supermarket aisle: shelves of tins and jars",
+     "start": 243.415,
+     "dur": 3.473
+    }
+   ]
+  },
+  {
+   "chapter": "Day 5: food",
+   "day": 5,
+   "type": "story",
+   "narration": "Beans, soup, peaches, spam. Hundreds of them. But the can openers are in the kitchenware shop, and the kitchenware shop is full of the dead.",
+   "shots": [
+    "Through a shop window: dead shoppers among pans and knives"
+   ],
+   "shows": "Through a shop window: dead shoppers among pans and knives",
+   "hud": {
+    "water": 100,
+    "food": 75,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "groans"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S31",
+   "start": 246.887,
+   "narration_s": 9.451,
+   "narration_offset": 0.2,
+   "dur": 10.401,
+   "audio": "10_Audio/narration_v1/S31_v1.wav",
+   "shot_list": [
+    {
+     "id": "S31_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Through a shop window: dead shoppers among pans and knives",
+     "start": 246.887,
+     "dur": 3.467
+    },
+    {
+     "id": "S31_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Through a shop window: dead shoppers among pans and knives",
+     "start": 250.354,
+     "dur": 3.467
+    },
+    {
+     "id": "S31_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Through a shop window: dead shoppers among pans and knives",
+     "start": 253.821,
+     "dur": 3.467
+    }
+   ]
+  },
+  {
+   "chapter": "Day 5: food",
+   "day": 5,
+   "type": "fact",
+   "narration": "That's not new. The tin can was patented in 1810. The first can openers came about fifty years later. Before that, people opened cans with knives, bayonets, or a hammer and chisel.",
+   "shots": [
+    "Fact card 'REAL': 1810 can and soldier with hammer and chisel, 1858 opener"
+   ],
+   "shows": "Fact card 'REAL': 1810 can and soldier with hammer and chisel, 1858 opener",
+   "hud": {
+    "water": 100,
+    "food": 75,
+    "barricade": 100
+   },
+   "onscreen": [
+    "REAL",
+    "1810"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F3"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S32",
+   "start": 257.288,
+   "narration_s": 14.315,
+   "narration_offset": 0.2,
+   "dur": 15.265,
+   "audio": "10_Audio/narration_v1/S32_v1.wav",
+   "shot_list": [
+    {
+     "id": "S32_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 4,
+     "desc": "Fact card 'REAL': 1810 can and soldier with hammer and chisel, 1858 opener",
+     "start": 257.288,
+     "dur": 3.816
+    },
+    {
+     "id": "S32_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 4,
+     "desc": "Fact card 'REAL': 1810 can and soldier with hammer and chisel, 1858 opener",
+     "start": 261.104,
+     "dur": 3.816
+    },
+    {
+     "id": "S32_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 4,
+     "desc": "Fact card 'REAL': 1810 can and soldier with hammer and chisel, 1858 opener",
+     "start": 264.921,
+     "dur": 3.816
+    },
+    {
+     "id": "S32_1d",
+     "shot": 1,
+     "part": 3,
+     "parts": 4,
+     "desc": "Fact card 'REAL': 1810 can and soldier with hammer and chisel, 1858 opener",
+     "start": 268.737,
+     "dur": 3.816
+    }
+   ]
+  },
+  {
+   "chapter": "Day 5: food",
+   "day": 5,
+   "type": "story",
+   "narration": "So Ray borrows a hammer and a screwdriver from the hardware shop. 'Old school,' he says, and opens a tin of peaches in four hits.",
+   "shots": [
+    "Ray hammering a screwdriver into a tin; peach juice spurts"
+   ],
+   "shows": "Ray hammering a screwdriver into a tin; peach juice spurts",
+   "hud": {
+    "water": 100,
+    "food": 75,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "hammer tink"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S33",
+   "start": 272.553,
+   "narration_s": 8.789,
+   "narration_offset": 0.2,
+   "dur": 9.739,
+   "audio": "10_Audio/narration_v1/S33_v1.wav",
+   "shot_list": [
+    {
+     "id": "S33_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Ray hammering a screwdriver into a tin; peach juice spurts",
+     "start": 272.553,
+     "dur": 3.246
+    },
+    {
+     "id": "S33_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Ray hammering a screwdriver into a tin; peach juice spurts",
+     "start": 275.799,
+     "dur": 3.246
+    },
+    {
+     "id": "S33_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Ray hammering a screwdriver into a tin; peach juice spurts",
+     "start": 279.046,
+     "dur": 3.246
+    }
+   ]
+  },
+  {
+   "chapter": "Day 6: food",
+   "day": 6,
+   "type": "story",
+   "narration": "Day six. Ray cooks on a camping stove in the food court, like it's still lunch rush. Beans and pasta. Peaches for dessert.",
+   "shots": [
+    "Food court: Ray at a camping stove, steam, Leo and hero at a table"
+   ],
+   "shows": "Food court: Ray at a camping stove, steam, Leo and hero at a table",
+   "hud": {
+    "water": 97,
+    "food": 70,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "sizzle"
+   ],
+   "music": "Z5 hope",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S34",
+   "start": 282.292,
+   "narration_s": 8.469,
+   "narration_offset": 0.2,
+   "dur": 9.419,
+   "audio": "10_Audio/narration_v1/S34_v1.wav",
+   "shot_list": [
+    {
+     "id": "S34_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Food court: Ray at a camping stove, steam, Leo and hero at a table",
+     "start": 282.292,
+     "dur": 4.709
+    },
+    {
+     "id": "S34_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Food court: Ray at a camping stove, steam, Leo and hero at a table",
+     "start": 287.002,
+     "dur": 4.709
+    }
+   ]
+  },
+  {
+   "chapter": "Day 6: food",
+   "day": 6,
+   "type": "story",
+   "narration": "For an hour, with the shutters down and the lights on, it feels almost normal.",
+   "shots": [
+    "Warm wide: four people eating, fairy lights from the toy shop"
+   ],
+   "shows": "Warm wide: four people eating, fairy lights from the toy shop",
+   "hud": {
+    "water": 97,
+    "food": 70,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "laughter"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S35",
+   "start": 291.711,
+   "narration_s": 4.693,
+   "narration_offset": 0.2,
+   "dur": 5.643,
+   "audio": "10_Audio/narration_v1/S35_v1.wav",
+   "shot_list": [
+    {
+     "id": "S35_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Warm wide: four people eating, fairy lights from the toy shop",
+     "start": 291.711,
+     "dur": 2.821
+    },
+    {
+     "id": "S35_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Warm wide: four people eating, fairy lights from the toy shop",
+     "start": 294.533,
+     "dur": 2.821
+    }
+   ]
+  },
+  {
+   "chapter": "Day 7: the doors",
+   "day": 7,
+   "type": "story",
+   "narration": "Day seven. The dead are pushing on the front doors now. Not hard. Just all the time.",
+   "shots": [
+    "Entrance: crowd pressing, doors flexing slightly"
+   ],
+   "shows": "Entrance: crowd pressing, doors flexing slightly",
+   "hud": {
+    "water": 94,
+    "food": 65,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "glass creak",
+    "groans"
+   ],
+   "music": "Z4 tension",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S36",
+   "start": 297.354,
+   "narration_s": 5.291,
+   "narration_offset": 0.2,
+   "dur": 6.241,
+   "audio": "10_Audio/narration_v1/S36_v1.wav",
+   "shot_list": [
+    {
+     "id": "S36_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Entrance: crowd pressing, doors flexing slightly",
+     "start": 297.354,
+     "dur": 3.121
+    },
+    {
+     "id": "S36_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Entrance: crowd pressing, doors flexing slightly",
+     "start": 300.475,
+     "dur": 3.121
+    }
+   ]
+  },
+  {
+   "chapter": "Day 7: the doors",
+   "day": 7,
+   "type": "story",
+   "narration": "You need a wall behind the glass. And the mall has hundreds of the perfect building block, lined up in the car park and the supermarket.",
+   "shots": [
+    "Rows of shopping trolleys in the supermarket bay"
+   ],
+   "shows": "Rows of shopping trolleys in the supermarket bay",
+   "hud": {
+    "water": 94,
+    "food": 65,
+    "barricade": 100
+   },
+   "onscreen": [],
+   "sfx": [
+    "trolley rattle"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S37",
+   "start": 303.595,
+   "narration_s": 8.619,
+   "narration_offset": 0.2,
+   "dur": 9.569,
+   "audio": "10_Audio/narration_v1/S37_v1.wav",
+   "shot_list": [
+    {
+     "id": "S37_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Rows of shopping trolleys in the supermarket bay",
+     "start": 303.595,
+     "dur": 4.784
+    },
+    {
+     "id": "S37_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Rows of shopping trolleys in the supermarket bay",
+     "start": 308.38,
+     "dur": 4.784
+    }
+   ]
+  },
+  {
+   "chapter": "Day 7: the doors",
+   "day": 7,
+   "type": "fact",
+   "narration": "The shopping trolley was invented in 1937 by an Oklahoma grocer called Sylvan Goldman, who got the idea from a folding chair. At first, shoppers refused to use them.",
+   "shots": [
+    "Fact card 'REAL': folding chair turning into a cart, 1937, shoppers frowning"
+   ],
+   "shows": "Fact card 'REAL': folding chair turning into a cart, 1937, shoppers frowning",
+   "hud": {
+    "water": 94,
+    "food": 65,
+    "barricade": 100
+   },
+   "onscreen": [
+    "REAL",
+    "1937"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F2"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S38",
+   "start": 313.164,
+   "narration_s": 13.291,
+   "narration_offset": 0.2,
+   "dur": 14.241,
+   "audio": "10_Audio/narration_v1/S38_v1.wav",
+   "shot_list": [
+    {
+     "id": "S38_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Fact card 'REAL': folding chair turning into a cart, 1937, shoppers frowning",
+     "start": 313.164,
+     "dur": 4.747
+    },
+    {
+     "id": "S38_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Fact card 'REAL': folding chair turning into a cart, 1937, shoppers frowning",
+     "start": 317.911,
+     "dur": 4.747
+    },
+    {
+     "id": "S38_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Fact card 'REAL': folding chair turning into a cart, 1937, shoppers frowning",
+     "start": 322.658,
+     "dur": 4.747
+    }
+   ]
+  },
+  {
+   "chapter": "Day 8: the wall",
+   "day": 8,
+   "type": "story",
+   "narration": "Day eight. Fifty trolleys, nested and roped together. Then tables from the food court, turned on their sides like shields.",
+   "shots": [
+    "Entrance: trolley wall roped with yellow rope, tables on their sides"
+   ],
+   "shows": "Entrance: trolley wall roped with yellow rope, tables on their sides",
+   "hud": {
+    "water": 91,
+    "food": 60,
+    "barricade": 96
+   },
+   "onscreen": [],
+   "sfx": [
+    "trolley crash",
+    "rope"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S39",
+   "start": 327.405,
+   "narration_s": 7.488,
+   "narration_offset": 0.2,
+   "dur": 8.438,
+   "audio": "10_Audio/narration_v1/S39_v1.wav",
+   "shot_list": [
+    {
+     "id": "S39_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Entrance: trolley wall roped with yellow rope, tables on their sides",
+     "start": 327.405,
+     "dur": 4.219
+    },
+    {
+     "id": "S39_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Entrance: trolley wall roped with yellow rope, tables on their sides",
+     "start": 331.624,
+     "dur": 4.219
+    }
+   ]
+  },
+  {
+   "chapter": "Day 8: the wall",
+   "day": 8,
+   "type": "story",
+   "narration": "Leo adds mannequins from the clothes shops, facing out. 'So they think someone's watching,' he says.",
+   "shots": [
+    "Leo carrying a mannequin, standing it behind the trolleys"
+   ],
+   "shows": "Leo carrying a mannequin, standing it behind the trolleys",
+   "hud": {
+    "water": 91,
+    "food": 60,
+    "barricade": 96
+   },
+   "onscreen": [],
+   "sfx": [
+    "thud"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S40",
+   "start": 335.843,
+   "narration_s": 6.549,
+   "narration_offset": 0.2,
+   "dur": 7.499,
+   "audio": "10_Audio/narration_v1/S40_v1.wav",
+   "shot_list": [
+    {
+     "id": "S40_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Leo carrying a mannequin, standing it behind the trolleys",
+     "start": 335.843,
+     "dur": 3.75
+    },
+    {
+     "id": "S40_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Leo carrying a mannequin, standing it behind the trolleys",
+     "start": 339.593,
+     "dur": 3.75
+    }
+   ]
+  },
+  {
+   "chapter": "Day 9: the wall",
+   "day": 9,
+   "type": "story",
+   "narration": "It looks ridiculous. It holds.",
+   "shots": [
+    "Wide: barricade holding as the crowd presses"
+   ],
+   "shows": "Wide: barricade holding as the crowd presses",
+   "hud": {
+    "water": 88,
+    "food": 55,
+    "barricade": 92
+   },
+   "onscreen": [],
+   "sfx": [
+    "groans"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S41",
+   "start": 343.342,
+   "narration_s": 1.899,
+   "narration_offset": 0.2,
+   "dur": 2.849,
+   "audio": "10_Audio/narration_v1/S41_v1.wav",
+   "shot_list": [
+    {
+     "id": "S41_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Wide: barricade holding as the crowd presses",
+     "start": 343.342,
+     "dur": 2.849
+    }
+   ]
+  },
+  {
+   "chapter": "Day 9: the wall",
+   "day": 9,
+   "type": "story",
+   "narration": "Day nine. Maya teaches you the mall's radio codes. Code red means fire. Code black means the dead. She admits she made the second one up.",
+   "shots": [
+    "Security office: Maya holding the radio, a code list on the whiteboard"
+   ],
+   "shows": "Security office: Maya holding the radio, a code list on the whiteboard",
+   "hud": {
+    "water": 88,
+    "food": 55,
+    "barricade": 92
+   },
+   "onscreen": [
+    "CODE BLACK"
+   ],
+   "sfx": [
+    "radio static"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S42",
+   "start": 346.191,
+   "narration_s": 9.365,
+   "narration_offset": 0.2,
+   "dur": 10.315,
+   "audio": "10_Audio/narration_v1/S42_v1.wav",
+   "shot_list": [
+    {
+     "id": "S42_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Security office: Maya holding the radio, a code list on the whiteboard",
+     "start": 346.191,
+     "dur": 3.438
+    },
+    {
+     "id": "S42_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Security office: Maya holding the radio, a code list on the whiteboard",
+     "start": 349.629,
+     "dur": 3.438
+    },
+    {
+     "id": "S42_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Security office: Maya holding the radio, a code list on the whiteboard",
+     "start": 353.068,
+     "dur": 3.438
+    }
+   ]
+  },
+  {
+   "chapter": "Day 10: lost",
+   "day": 10,
+   "type": "story",
+   "narration": "Day ten. Leo goes to the toy shop for batteries, and doesn't come back.",
+   "shots": [
+    "Security office: Leo's empty sleeping bag, clock"
+   ],
+   "shows": "Security office: Leo's empty sleeping bag, clock",
+   "hud": {
+    "water": 85,
+    "food": 50,
+    "barricade": 88
+   },
+   "onscreen": [],
+   "sfx": [
+    "clock tick"
+   ],
+   "music": "Z4 tension",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S43",
+   "start": 356.506,
+   "narration_s": 4.288,
+   "narration_offset": 0.2,
+   "dur": 5.238,
+   "audio": "10_Audio/narration_v1/S43_v1.wav",
+   "shot_list": [
+    {
+     "id": "S43_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Security office: Leo's empty sleeping bag, clock",
+     "start": 356.506,
+     "dur": 2.619
+    },
+    {
+     "id": "S43_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Security office: Leo's empty sleeping bag, clock",
+     "start": 359.125,
+     "dur": 2.619
+    }
+   ]
+  },
+  {
+   "chapter": "Day 10: lost",
+   "day": 10,
+   "type": "story",
+   "narration": "You find him an hour later, on the top floor, walking in circles past the same three shops.",
+   "shots": [
+    "Top floor corridor: Leo turning, same signs repeating"
+   ],
+   "shows": "Top floor corridor: Leo turning, same signs repeating",
+   "hud": {
+    "water": 85,
+    "food": 50,
+    "barricade": 88
+   },
+   "onscreen": [],
+   "sfx": [
+    "footsteps"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S44",
+   "start": 361.744,
+   "narration_s": 5.781,
+   "narration_offset": 0.2,
+   "dur": 6.731,
+   "audio": "10_Audio/narration_v1/S44_v1.wav",
+   "shot_list": [
+    {
+     "id": "S44_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Top floor corridor: Leo turning, same signs repeating",
+     "start": 361.744,
+     "dur": 3.365
+    },
+    {
+     "id": "S44_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Top floor corridor: Leo turning, same signs repeating",
+     "start": 365.11,
+     "dur": 3.365
+    }
+   ]
+  },
+  {
+   "chapter": "Day 10: lost",
+   "day": 10,
+   "type": "fact",
+   "narration": "That's on purpose. Mall designers even have a name for it: the Gruen transfer. The moment a confusing layout makes shoppers forget what they came for. It's named after Victor Gruen, the mall's own inventor, who later said he hated what malls had become.",
+   "shots": [
+    "Fact card 'REAL': maze-like mall plan, a shopper with spiral eyes"
+   ],
+   "shows": "Fact card 'REAL': maze-like mall plan, a shopper with spiral eyes",
+   "hud": {
+    "water": 85,
+    "food": 50,
+    "barricade": 88
+   },
+   "onscreen": [
+    "REAL",
+    "GRUEN TRANSFER"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F5"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S45",
+   "start": 368.475,
+   "narration_s": 16.128,
+   "narration_offset": 0.2,
+   "dur": 17.078,
+   "audio": "10_Audio/narration_v1/S45_v1.wav",
+   "shot_list": [
+    {
+     "id": "S45_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 4,
+     "desc": "Fact card 'REAL': maze-like mall plan, a shopper with spiral eyes",
+     "start": 368.475,
+     "dur": 4.269
+    },
+    {
+     "id": "S45_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 4,
+     "desc": "Fact card 'REAL': maze-like mall plan, a shopper with spiral eyes",
+     "start": 372.745,
+     "dur": 4.269
+    },
+    {
+     "id": "S45_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 4,
+     "desc": "Fact card 'REAL': maze-like mall plan, a shopper with spiral eyes",
+     "start": 377.014,
+     "dur": 4.269
+    },
+    {
+     "id": "S45_1d",
+     "shot": 1,
+     "part": 3,
+     "parts": 4,
+     "desc": "Fact card 'REAL': maze-like mall plan, a shopper with spiral eyes",
+     "start": 381.284,
+     "dur": 4.269
+    }
+   ]
+  },
+  {
+   "chapter": "Day 10: lost",
+   "day": 10,
+   "type": "story",
+   "narration": "So Maya paints arrows on the floor in red marker. Every one points home.",
+   "shots": [
+    "Floor: hand-drawn red arrows leading to the security office"
+   ],
+   "shows": "Floor: hand-drawn red arrows leading to the security office",
+   "hud": {
+    "water": 85,
+    "food": 50,
+    "barricade": 88
+   },
+   "onscreen": [],
+   "sfx": [
+    "marker squeak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S46",
+   "start": 385.553,
+   "narration_s": 4.864,
+   "narration_offset": 0.2,
+   "dur": 5.814,
+   "audio": "10_Audio/narration_v1/S46_v1.wav",
+   "shot_list": [
+    {
+     "id": "S46_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Floor: hand-drawn red arrows leading to the security office",
+     "start": 385.553,
+     "dur": 2.907
+    },
+    {
+     "id": "S46_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Floor: hand-drawn red arrows leading to the security office",
+     "start": 388.46,
+     "dur": 2.907
+    }
+   ]
+  },
+  {
+   "chapter": "Day 11: lost",
+   "day": 11,
+   "type": "rehook",
+   "narration": "But on the camera that night, one of the dead is standing very still in the cinema. Inside the mall.",
+   "shots": [
+    "CCTV monitor: a figure in the cinema aisle, not moving"
+   ],
+   "shows": "CCTV monitor: a figure in the cinema aisle, not moving",
+   "hud": {
+    "water": 82,
+    "food": 45,
+    "barricade": 84
+   },
+   "onscreen": [],
+   "sfx": [
+    "stinger"
+   ],
+   "music": "Z6 rehook",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S47",
+   "start": 391.367,
+   "narration_s": 6.315,
+   "narration_offset": 0.2,
+   "dur": 7.265,
+   "audio": "10_Audio/narration_v1/S47_v1.wav",
+   "shot_list": [
+    {
+     "id": "S47_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "CCTV monitor: a figure in the cinema aisle, not moving",
+     "start": 391.367,
+     "dur": 3.633
+    },
+    {
+     "id": "S47_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "CCTV monitor: a figure in the cinema aisle, not moving",
+     "start": 395.0,
+     "dur": 3.633
+    }
+   ]
+  },
+  {
+   "chapter": "Day 12: dark",
+   "day": 12,
+   "type": "story",
+   "narration": "Day twelve. Midday. Every light in Harbour Point goes out at once.",
+   "shots": [
+    "Atrium: lights switching off in sequence, darkness"
+   ],
+   "shows": "Atrium: lights switching off in sequence, darkness",
+   "hud": {
+    "water": 79,
+    "food": 40,
+    "barricade": 80
+   },
+   "onscreen": [],
+   "sfx": [
+    "power down"
+   ],
+   "music": "Z7 dark",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S48",
+   "start": 398.632,
+   "narration_s": 4.096,
+   "narration_offset": 0.2,
+   "dur": 5.046,
+   "audio": "10_Audio/narration_v1/S48_v1.wav",
+   "shot_list": [
+    {
+     "id": "S48_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Atrium: lights switching off in sequence, darkness",
+     "start": 398.632,
+     "dur": 2.523
+    },
+    {
+     "id": "S48_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Atrium: lights switching off in sequence, darkness",
+     "start": 401.155,
+     "dur": 2.523
+    }
+   ]
+  },
+  {
+   "chapter": "Day 12: dark",
+   "day": 12,
+   "type": "story",
+   "narration": "The shutters stay down. The fridges go silent. And the escalators stop dead in the middle of the hall.",
+   "shots": [
+    "Stopped escalator in the dark atrium"
+   ],
+   "shows": "Stopped escalator in the dark atrium",
+   "hud": {
+    "water": 79,
+    "food": 40,
+    "barricade": 80
+   },
+   "onscreen": [],
+   "sfx": [
+    "silence"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S49",
+   "start": 403.678,
+   "narration_s": 6.379,
+   "narration_offset": 0.2,
+   "dur": 7.329,
+   "audio": "10_Audio/narration_v1/S49_v1.wav",
+   "shot_list": [
+    {
+     "id": "S49_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Stopped escalator in the dark atrium",
+     "start": 403.678,
+     "dur": 3.664
+    },
+    {
+     "id": "S49_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Stopped escalator in the dark atrium",
+     "start": 407.343,
+     "dur": 3.664
+    }
+   ]
+  },
+  {
+   "chapter": "Day 12: dark",
+   "day": 12,
+   "type": "story",
+   "narration": "In the dark, every sound is louder. A dripping tap. A shutter rattling. Your own heartbeat.",
+   "shots": [
+    "Black frame with a torch circle moving across a shutter"
+   ],
+   "shows": "Black frame with a torch circle moving across a shutter",
+   "hud": {
+    "water": 79,
+    "food": 40,
+    "barricade": 80
+   },
+   "onscreen": [],
+   "sfx": [
+    "drip",
+    "heartbeat"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S50",
+   "start": 411.007,
+   "narration_s": 5.781,
+   "narration_offset": 0.2,
+   "dur": 6.731,
+   "audio": "10_Audio/narration_v1/S50_v1.wav",
+   "shot_list": [
+    {
+     "id": "S50_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Black frame with a torch circle moving across a shutter",
+     "start": 411.007,
+     "dur": 3.365
+    },
+    {
+     "id": "S50_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Black frame with a torch circle moving across a shutter",
+     "start": 414.373,
+     "dur": 3.365
+    }
+   ]
+  },
+  {
+   "chapter": "Day 12: dark",
+   "day": 12,
+   "type": "fact",
+   "narration": "A stopped escalator is just stairs. 'Escalator' was even a brand name once, owned by the Otis lift company, until 1950, when officials ruled it had become an everyday word.",
+   "shots": [
+    "Fact card 'REAL': escalator with a TM badge being peeled off, 1950"
+   ],
+   "shows": "Fact card 'REAL': escalator with a TM badge being peeled off, 1950",
+   "hud": {
+    "water": 79,
+    "food": 40,
+    "barricade": 80
+   },
+   "onscreen": [
+    "REAL",
+    "1950"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F4"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S51",
+   "start": 417.738,
+   "narration_s": 13.184,
+   "narration_offset": 0.2,
+   "dur": 14.134,
+   "audio": "10_Audio/narration_v1/S51_v1.wav",
+   "shot_list": [
+    {
+     "id": "S51_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Fact card 'REAL': escalator with a TM badge being peeled off, 1950",
+     "start": 417.738,
+     "dur": 4.711
+    },
+    {
+     "id": "S51_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Fact card 'REAL': escalator with a TM badge being peeled off, 1950",
+     "start": 422.449,
+     "dur": 4.711
+    },
+    {
+     "id": "S51_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Fact card 'REAL': escalator with a TM badge being peeled off, 1950",
+     "start": 427.161,
+     "dur": 4.711
+    }
+   ]
+  },
+  {
+   "chapter": "Day 12: dark",
+   "day": 12,
+   "type": "story",
+   "narration": "Maya hands out torches from the outdoor shop. Leo finds a box of glow sticks in the toy shop and hangs them on the arrows.",
+   "shots": [
+    "Night corridor: glow sticks along the red floor arrows, torch beams"
+   ],
+   "shows": "Night corridor: glow sticks along the red floor arrows, torch beams",
+   "hud": {
+    "water": 79,
+    "food": 40,
+    "barricade": 80
+   },
+   "onscreen": [],
+   "sfx": [
+    "snap"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S52",
+   "start": 431.872,
+   "narration_s": 8.725,
+   "narration_offset": 0.2,
+   "dur": 9.675,
+   "audio": "10_Audio/narration_v1/S52_v1.wav",
+   "shot_list": [
+    {
+     "id": "S52_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Night corridor: glow sticks along the red floor arrows, torch beams",
+     "start": 431.872,
+     "dur": 3.225
+    },
+    {
+     "id": "S52_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Night corridor: glow sticks along the red floor arrows, torch beams",
+     "start": 435.097,
+     "dur": 3.225
+    },
+    {
+     "id": "S52_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Night corridor: glow sticks along the red floor arrows, torch beams",
+     "start": 438.322,
+     "dur": 3.225
+    }
+   ]
+  },
+  {
+   "chapter": "Day 13: the cinema",
+   "day": 13,
+   "type": "story",
+   "narration": "Day thirteen. You have to know what's in the cinema.",
+   "shots": [
+    "Cinema lobby at night: popcorn machine, posters, dark doorway"
+   ],
+   "shows": "Cinema lobby at night: popcorn machine, posters, dark doorway",
+   "hud": {
+    "water": 76,
+    "food": 35,
+    "barricade": 76
+   },
+   "onscreen": [],
+   "sfx": [
+    "drip"
+   ],
+   "music": "Z4 tension",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S53",
+   "start": 441.547,
+   "narration_s": 2.624,
+   "narration_offset": 0.2,
+   "dur": 3.574,
+   "audio": "10_Audio/narration_v1/S53_v1.wav",
+   "shot_list": [
+    {
+     "id": "S53_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Cinema lobby at night: popcorn machine, posters, dark doorway",
+     "start": 441.547,
+     "dur": 3.574
+    }
+   ]
+  },
+  {
+   "chapter": "Day 13: the cinema",
+   "day": 13,
+   "type": "story",
+   "narration": "You go in with a torch, Maya behind you. Screen three. Rows of red seats. And at the front, a cinema usher, facing the blank screen.",
+   "shots": [
+    "Screen 3: torch beam down the aisle, usher zombie at the front, back to you"
+   ],
+   "shows": "Screen 3: torch beam down the aisle, usher zombie at the front, back to you",
+   "hud": {
+    "water": 76,
+    "food": 35,
+    "barricade": 76
+   },
+   "onscreen": [],
+   "sfx": [
+    "heartbeat"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S54",
+   "start": 445.121,
+   "narration_s": 9.515,
+   "narration_offset": 0.2,
+   "dur": 10.465,
+   "audio": "10_Audio/narration_v1/S54_v1.wav",
+   "shot_list": [
+    {
+     "id": "S54_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Screen 3: torch beam down the aisle, usher zombie at the front, back to you",
+     "start": 445.121,
+     "dur": 3.488
+    },
+    {
+     "id": "S54_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Screen 3: torch beam down the aisle, usher zombie at the front, back to you",
+     "start": 448.609,
+     "dur": 3.488
+    },
+    {
+     "id": "S54_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Screen 3: torch beam down the aisle, usher zombie at the front, back to you",
+     "start": 452.098,
+     "dur": 3.488
+    }
+   ]
+  },
+  {
+   "chapter": "Day 13: the cinema",
+   "day": 13,
+   "type": "story",
+   "narration": "She doesn't turn round. You close the doors very, very quietly, and Leo ties the handles together with skateboard laces.",
+   "shots": [
+    "Hero easing doors closed; laces tied round the handles"
+   ],
+   "shows": "Hero easing doors closed; laces tied round the handles",
+   "hud": {
+    "water": 76,
+    "food": 35,
+    "barricade": 76
+   },
+   "onscreen": [],
+   "sfx": [
+    "door creak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S55",
+   "start": 455.586,
+   "narration_s": 8.171,
+   "narration_offset": 0.2,
+   "dur": 9.121,
+   "audio": "10_Audio/narration_v1/S55_v1.wav",
+   "shot_list": [
+    {
+     "id": "S55_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Hero easing doors closed; laces tied round the handles",
+     "start": 455.586,
+     "dur": 4.56
+    },
+    {
+     "id": "S55_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Hero easing doors closed; laces tied round the handles",
+     "start": 460.147,
+     "dur": 4.56
+    }
+   ]
+  },
+  {
+   "chapter": "Day 14: the leak",
+   "day": 14,
+   "type": "story",
+   "narration": "Day fourteen. Rain again, but this time the skylight leaks. Water drips into the fountain all night.",
+   "shots": [
+    "Atrium at night: drips from the skylight into the fountain"
+   ],
+   "shows": "Atrium at night: drips from the skylight into the fountain",
+   "hud": {
+    "water": 73,
+    "food": 30,
+    "barricade": 72
+   },
+   "onscreen": [],
+   "sfx": [
+    "drip"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S56",
+   "start": 464.707,
+   "narration_s": 6.443,
+   "narration_offset": 0.2,
+   "dur": 7.393,
+   "audio": "10_Audio/narration_v1/S56_v1.wav",
+   "shot_list": [
+    {
+     "id": "S56_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Atrium at night: drips from the skylight into the fountain",
+     "start": 464.707,
+     "dur": 3.696
+    },
+    {
+     "id": "S56_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Atrium at night: drips from the skylight into the fountain",
+     "start": 468.404,
+     "dur": 3.696
+    }
+   ]
+  },
+  {
+   "chapter": "Day 14: the leak",
+   "day": 14,
+   "type": "story",
+   "narration": "Ray sits on the edge of it and tells you about the restaurant he ran for thirty years, before Bun and Bao. He doesn't say if anyone is waiting for him.",
+   "shots": [
+    "Ray on the fountain rim, ladle in his lap, torch light"
+   ],
+   "shows": "Ray on the fountain rim, ladle in his lap, torch light",
+   "hud": {
+    "water": 73,
+    "food": 30,
+    "barricade": 72
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": "Z8 sad",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S57",
+   "start": 472.1,
+   "narration_s": 9.963,
+   "narration_offset": 0.2,
+   "dur": 10.913,
+   "audio": "10_Audio/narration_v1/S57_v1.wav",
+   "shot_list": [
+    {
+     "id": "S57_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Ray on the fountain rim, ladle in his lap, torch light",
+     "start": 472.1,
+     "dur": 3.638
+    },
+    {
+     "id": "S57_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Ray on the fountain rim, ladle in his lap, torch light",
+     "start": 475.738,
+     "dur": 3.638
+    },
+    {
+     "id": "S57_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Ray on the fountain rim, ladle in his lap, torch light",
+     "start": 479.375,
+     "dur": 3.638
+    }
+   ]
+  },
+  {
+   "chapter": "Day 15: alone",
+   "day": 15,
+   "type": "story",
+   "narration": "Day fifteen. You do the night watch alone, for the first time. Just you, the cameras, and the sound of hands on glass.",
+   "shots": [
+    "Security office: hero alone with the monitors, lonely"
+   ],
+   "shows": "Security office: hero alone with the monitors, lonely",
+   "hud": {
+    "water": 70,
+    "food": 25,
+    "barricade": 68
+   },
+   "onscreen": [],
+   "sfx": [
+    "glass creak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S58",
+   "start": 483.013,
+   "narration_s": 7.403,
+   "narration_offset": 0.2,
+   "dur": 8.353,
+   "audio": "10_Audio/narration_v1/S58_v1.wav",
+   "shot_list": [
+    {
+     "id": "S58_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Security office: hero alone with the monitors, lonely",
+     "start": 483.013,
+     "dur": 4.176
+    },
+    {
+     "id": "S58_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Security office: hero alone with the monitors, lonely",
+     "start": 487.19,
+     "dur": 4.176
+    }
+   ]
+  },
+  {
+   "chapter": "Day 15: alone",
+   "day": 15,
+   "type": "story",
+   "narration": "Your phone has been dead for three days. You still check it.",
+   "shots": [
+    "Close-up: hero's hand turning over a dead phone"
+   ],
+   "shows": "Close-up: hero's hand turning over a dead phone",
+   "hud": {
+    "water": 70,
+    "food": 25,
+    "barricade": 68
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S59",
+   "start": 491.366,
+   "narration_s": 3.349,
+   "narration_offset": 0.2,
+   "dur": 4.299,
+   "audio": "10_Audio/narration_v1/S59_v1.wav",
+   "shot_list": [
+    {
+     "id": "S59_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Close-up: hero's hand turning over a dead phone",
+     "start": 491.366,
+     "dur": 4.299
+    }
+   ]
+  },
+  {
+   "chapter": "Day 16: six cans",
+   "day": 16,
+   "type": "story",
+   "narration": "Day sixteen. Ray lines up what's left from the supermarket on one table. Six cans.",
+   "shots": [
+    "Food court: six cans in a pyramid, Ray sad, hero pointing"
+   ],
+   "shows": "Food court: six cans in a pyramid, Ray sad, hero pointing",
+   "hud": {
+    "water": 67,
+    "food": 20,
+    "barricade": 64
+   },
+   "onscreen": [
+    "6"
+   ],
+   "sfx": [
+    "can clink"
+   ],
+   "music": "Z4 tension",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S60",
+   "start": 495.665,
+   "narration_s": 5.803,
+   "narration_offset": 0.2,
+   "dur": 6.753,
+   "audio": "10_Audio/narration_v1/S60_v1.wav",
+   "shot_list": [
+    {
+     "id": "S60_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Food court: six cans in a pyramid, Ray sad, hero pointing",
+     "start": 495.665,
+     "dur": 3.377
+    },
+    {
+     "id": "S60_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Food court: six cans in a pyramid, Ray sad, hero pointing",
+     "start": 499.042,
+     "dur": 3.377
+    }
+   ]
+  },
+  {
+   "chapter": "Day 16: six cans",
+   "day": 16,
+   "type": "story",
+   "narration": "There's more food in the building. In the cinema kiosk, the hotel kitchen, the staff canteen. All of it behind the dead.",
+   "shots": [
+    "Map: three red circles behind crowds"
+   ],
+   "shows": "Map: three red circles behind crowds",
+   "hud": {
+    "water": 67,
+    "food": 20,
+    "barricade": 64
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S61",
+   "start": 502.418,
+   "narration_s": 7.936,
+   "narration_offset": 0.2,
+   "dur": 8.886,
+   "audio": "10_Audio/narration_v1/S61_v1.wav",
+   "shot_list": [
+    {
+     "id": "S61_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Map: three red circles behind crowds",
+     "start": 502.418,
+     "dur": 4.443
+    },
+    {
+     "id": "S61_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Map: three red circles behind crowds",
+     "start": 506.861,
+     "dur": 4.443
+    }
+   ]
+  },
+  {
+   "chapter": "Day 16: six cans",
+   "day": 16,
+   "type": "story",
+   "narration": "Leo has an idea. The toy shop has forty remote-control cars, and every one of them has a speaker.",
+   "shots": [
+    "Toy Planet: shelves of RC cars, Leo holding one up"
+   ],
+   "shows": "Toy Planet: shelves of RC cars, Leo holding one up",
+   "hud": {
+    "water": 67,
+    "food": 20,
+    "barricade": 64
+   },
+   "onscreen": [
+    "40"
+   ],
+   "sfx": [
+    "toy beep"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S62",
+   "start": 511.304,
+   "narration_s": 7.061,
+   "narration_offset": 0.2,
+   "dur": 8.011,
+   "audio": "10_Audio/narration_v1/S62_v1.wav",
+   "shot_list": [
+    {
+     "id": "S62_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Toy Planet: shelves of RC cars, Leo holding one up",
+     "start": 511.304,
+     "dur": 4.005
+    },
+    {
+     "id": "S62_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Toy Planet: shelves of RC cars, Leo holding one up",
+     "start": 515.31,
+     "dur": 4.005
+    }
+   ]
+  },
+  {
+   "chapter": "Day 16: six cans",
+   "day": 16,
+   "type": "choice",
+   "narration": "Do you split up and raid all three kitchens at once? Or use the toys to lead the dead away first?",
+   "shots": [
+    "Choice cards: A 'SPLIT UP' / B 'USE THE TOYS'"
+   ],
+   "shows": "Choice cards: A 'SPLIT UP' / B 'USE THE TOYS'",
+   "hud": {
+    "water": 67,
+    "food": 20,
+    "barricade": 64
+   },
+   "onscreen": [
+    "A: SPLIT UP",
+    "B: USE THE TOYS"
+   ],
+   "sfx": [
+    "clock tick x2"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 2.0,
+   "id": "S63",
+   "start": 519.315,
+   "narration_s": 6.251,
+   "narration_offset": 0.2,
+   "dur": 9.201,
+   "audio": "10_Audio/narration_v1/S63_v1.wav",
+   "shot_list": [
+    {
+     "id": "S63_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Choice cards: A 'SPLIT UP' / B 'USE THE TOYS'",
+     "start": 519.315,
+     "dur": 3.601
+    },
+    {
+     "id": "S63_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Choice cards: A 'SPLIT UP' / B 'USE THE TOYS'",
+     "start": 522.916,
+     "dur": 3.601
+    },
+    {
+     "id": "S63_hold",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Choice cards hold: ticking clock, music and narration silent",
+     "start": 526.516,
+     "dur": 2.0,
+     "hold": true
+    }
+   ]
+  },
+  {
+   "chapter": "Day 17: the toys",
+   "day": 17,
+   "type": "story",
+   "narration": "You use the toys. Leo sends three cars down the service corridor, playing a nursery rhyme at full volume.",
+   "shots": [
+    "Service corridor: RC cars racing away with musical notes"
+   ],
+   "shows": "Service corridor: RC cars racing away with musical notes",
+   "hud": {
+    "water": 64,
+    "food": 45,
+    "barricade": 60
+   },
+   "onscreen": [],
+   "sfx": [
+    "toy tune"
+   ],
+   "music": "Z9 action",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S64",
+   "start": 528.516,
+   "narration_s": 7.381,
+   "narration_offset": 0.2,
+   "dur": 8.331,
+   "audio": "10_Audio/narration_v1/S64_v1.wav",
+   "shot_list": [
+    {
+     "id": "S64_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Service corridor: RC cars racing away with musical notes",
+     "start": 528.516,
+     "dur": 4.165
+    },
+    {
+     "id": "S64_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Service corridor: RC cars racing away with musical notes",
+     "start": 532.682,
+     "dur": 4.165
+    }
+   ]
+  },
+  {
+   "chapter": "Day 17: the toys",
+   "day": 17,
+   "type": "story",
+   "narration": "The dead follow the music like a parade. You and Maya slip into the staff canteen behind them.",
+   "shots": [
+    "Dead shuffling after the cars; hero and Maya slipping through a door behind"
+   ],
+   "shows": "Dead shuffling after the cars; hero and Maya slipping through a door behind",
+   "hud": {
+    "water": 64,
+    "food": 45,
+    "barricade": 60
+   },
+   "onscreen": [],
+   "sfx": [
+    "groans",
+    "footsteps"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S65",
+   "start": 536.847,
+   "narration_s": 6.315,
+   "narration_offset": 0.2,
+   "dur": 7.265,
+   "audio": "10_Audio/narration_v1/S65_v1.wav",
+   "shot_list": [
+    {
+     "id": "S65_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Dead shuffling after the cars; hero and Maya slipping through a door behind",
+     "start": 536.847,
+     "dur": 3.633
+    },
+    {
+     "id": "S65_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Dead shuffling after the cars; hero and Maya slipping through a door behind",
+     "start": 540.48,
+     "dur": 3.633
+    }
+   ]
+  },
+  {
+   "chapter": "Day 17: the toys",
+   "day": 17,
+   "type": "story",
+   "narration": "Rice. Flour. Eleven tins of tomatoes. And a whole box of instant noodles.",
+   "shots": [
+    "Canteen pantry: shelves, hero filling a backpack"
+   ],
+   "shows": "Canteen pantry: shelves, hero filling a backpack",
+   "hud": {
+    "water": 64,
+    "food": 45,
+    "barricade": 60
+   },
+   "onscreen": [
+    "+14 DAYS"
+   ],
+   "sfx": [
+    "rustle"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S66",
+   "start": 544.112,
+   "narration_s": 5.12,
+   "narration_offset": 0.2,
+   "dur": 6.07,
+   "audio": "10_Audio/narration_v1/S66_v1.wav",
+   "shot_list": [
+    {
+     "id": "S66_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Canteen pantry: shelves, hero filling a backpack",
+     "start": 544.112,
+     "dur": 3.035
+    },
+    {
+     "id": "S66_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Canteen pantry: shelves, hero filling a backpack",
+     "start": 547.147,
+     "dur": 3.035
+    }
+   ]
+  },
+  {
+   "chapter": "Day 17: the toys",
+   "day": 17,
+   "type": "story",
+   "narration": "On the way back, the last remote-control car runs out of battery in the middle of the atrium. The music stops. Every head turns towards you.",
+   "shots": [
+    "Atrium: RC car stops; a crowd of dead turning towards the hero"
+   ],
+   "shows": "Atrium: RC car stops; a crowd of dead turning towards the hero",
+   "hud": {
+    "water": 64,
+    "food": 45,
+    "barricade": 60
+   },
+   "onscreen": [],
+   "sfx": [
+    "music stop",
+    "stinger"
+   ],
+   "music": "Z6 rehook",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S67",
+   "start": 550.182,
+   "narration_s": 9.429,
+   "narration_offset": 0.2,
+   "dur": 10.379,
+   "audio": "10_Audio/narration_v1/S67_v1.wav",
+   "shot_list": [
+    {
+     "id": "S67_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Atrium: RC car stops; a crowd of dead turning towards the hero",
+     "start": 550.182,
+     "dur": 3.46
+    },
+    {
+     "id": "S67_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Atrium: RC car stops; a crowd of dead turning towards the hero",
+     "start": 553.642,
+     "dur": 3.46
+    },
+    {
+     "id": "S67_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Atrium: RC car stops; a crowd of dead turning towards the hero",
+     "start": 557.101,
+     "dur": 3.46
+    }
+   ]
+  },
+  {
+   "chapter": "Day 17: the toys",
+   "day": 17,
+   "type": "story",
+   "narration": "Leo skates past at full speed, banging a saucepan, and leads them in a wide loop around the fountain. You have never seen anyone that brave or that loud.",
+   "shots": [
+    "Leo on his skateboard banging a pan, crowd following round the fountain"
+   ],
+   "shows": "Leo on his skateboard banging a pan, crowd following round the fountain",
+   "hud": {
+    "water": 64,
+    "food": 45,
+    "barricade": 60
+   },
+   "onscreen": [],
+   "sfx": [
+    "skateboard",
+    "pan bang"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S68",
+   "start": 560.561,
+   "narration_s": 10.389,
+   "narration_offset": 0.2,
+   "dur": 11.339,
+   "audio": "10_Audio/narration_v1/S68_v1.wav",
+   "shot_list": [
+    {
+     "id": "S68_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Leo on his skateboard banging a pan, crowd following round the fountain",
+     "start": 560.561,
+     "dur": 3.78
+    },
+    {
+     "id": "S68_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Leo on his skateboard banging a pan, crowd following round the fountain",
+     "start": 564.341,
+     "dur": 3.78
+    },
+    {
+     "id": "S68_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Leo on his skateboard banging a pan, crowd following round the fountain",
+     "start": 568.12,
+     "dur": 3.78
+    }
+   ]
+  },
+  {
+   "chapter": "Day 18: the birthday",
+   "day": 18,
+   "type": "story",
+   "narration": "Day eighteen. Ray makes a cake out of instant noodles, peaches, and a candle from the gift shop.",
+   "shots": [
+    "Food court: weird noodle cake with one candle"
+   ],
+   "shows": "Food court: weird noodle cake with one candle",
+   "hud": {
+    "water": 61,
+    "food": 40,
+    "barricade": 56
+   },
+   "onscreen": [],
+   "sfx": [
+    "match strike"
+   ],
+   "music": "Z5 hope",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S69",
+   "start": 571.9,
+   "narration_s": 6.123,
+   "narration_offset": 0.2,
+   "dur": 7.073,
+   "audio": "10_Audio/narration_v1/S69_v1.wav",
+   "shot_list": [
+    {
+     "id": "S69_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Food court: weird noodle cake with one candle",
+     "start": 571.9,
+     "dur": 3.537
+    },
+    {
+     "id": "S69_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Food court: weird noodle cake with one candle",
+     "start": 575.437,
+     "dur": 3.537
+    }
+   ]
+  },
+  {
+   "chapter": "Day 18: the birthday",
+   "day": 18,
+   "type": "story",
+   "narration": "It's Leo's sixteenth birthday. He didn't tell anyone. Maya read it on his skateboard registration.",
+   "shots": [
+    "Leo surprised, the three singing quietly"
+   ],
+   "shows": "Leo surprised, the three singing quietly",
+   "hud": {
+    "water": 61,
+    "food": 40,
+    "barricade": 56
+   },
+   "onscreen": [
+    "16"
+   ],
+   "sfx": [
+    "quiet singing"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S70",
+   "start": 578.973,
+   "narration_s": 6.805,
+   "narration_offset": 0.2,
+   "dur": 7.755,
+   "audio": "10_Audio/narration_v1/S70_v1.wav",
+   "shot_list": [
+    {
+     "id": "S70_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Leo surprised, the three singing quietly",
+     "start": 578.973,
+     "dur": 3.877
+    },
+    {
+     "id": "S70_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Leo surprised, the three singing quietly",
+     "start": 582.851,
+     "dur": 3.877
+    }
+   ]
+  },
+  {
+   "chapter": "Day 19: the crack",
+   "day": 19,
+   "type": "story",
+   "narration": "Day nineteen. Three in the morning. A sound like ice breaking.",
+   "shots": [
+    "Entrance in the dark: a crack starts in the glass"
+   ],
+   "shows": "Entrance in the dark: a crack starts in the glass",
+   "hud": {
+    "water": 58,
+    "food": 35,
+    "barricade": 32
+   },
+   "onscreen": [],
+   "sfx": [
+    "glass crack"
+   ],
+   "music": "Z7 dark",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S71",
+   "start": 586.728,
+   "narration_s": 3.797,
+   "narration_offset": 0.2,
+   "dur": 4.747,
+   "audio": "10_Audio/narration_v1/S71_v1.wav",
+   "shot_list": [
+    {
+     "id": "S71_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Entrance in the dark: a crack starts in the glass",
+     "start": 586.728,
+     "dur": 4.747
+    }
+   ]
+  },
+  {
+   "chapter": "Day 19: the crack",
+   "day": 19,
+   "type": "story",
+   "narration": "The left-hand door has a crack from top to bottom. Behind it, the crowd is ten deep.",
+   "shots": [
+    "Torch on the crack; crowd ten deep behind"
+   ],
+   "shows": "Torch on the crack; crowd ten deep behind",
+   "hud": {
+    "water": 58,
+    "food": 35,
+    "barricade": 32
+   },
+   "onscreen": [],
+   "sfx": [
+    "groans"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S72",
+   "start": 591.475,
+   "narration_s": 5.611,
+   "narration_offset": 0.2,
+   "dur": 6.561,
+   "audio": "10_Audio/narration_v1/S72_v1.wav",
+   "shot_list": [
+    {
+     "id": "S72_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Torch on the crack; crowd ten deep behind",
+     "start": 591.475,
+     "dur": 3.28
+    },
+    {
+     "id": "S72_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Torch on the crack; crowd ten deep behind",
+     "start": 594.756,
+     "dur": 3.28
+    }
+   ]
+  },
+  {
+   "chapter": "Day 19: the crack",
+   "day": 19,
+   "type": "rehook",
+   "narration": "Glass doesn't break all at once. It bends, then it cracks, then it goes.",
+   "shots": [
+    "Extreme close-up: the crack splitting into branches"
+   ],
+   "shows": "Extreme close-up: the crack splitting into branches",
+   "hud": {
+    "water": 58,
+    "food": 35,
+    "barricade": 32
+   },
+   "onscreen": [],
+   "sfx": [
+    "stinger"
+   ],
+   "music": "Z6 rehook",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S73",
+   "start": 598.036,
+   "narration_s": 4.373,
+   "narration_offset": 0.2,
+   "dur": 5.323,
+   "audio": "10_Audio/narration_v1/S73_v1.wav",
+   "shot_list": [
+    {
+     "id": "S73_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Extreme close-up: the crack splitting into branches",
+     "start": 598.036,
+     "dur": 2.662
+    },
+    {
+     "id": "S73_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Extreme close-up: the crack splitting into branches",
+     "start": 600.698,
+     "dur": 2.662
+    }
+   ]
+  },
+  {
+   "chapter": "Day 20: the plan",
+   "day": 20,
+   "type": "story",
+   "narration": "Day twenty. You can't fix the glass. So you build a second wall behind the first one.",
+   "shots": [
+    "Hero and Maya dragging shelving units behind the trolleys"
+   ],
+   "shows": "Hero and Maya dragging shelving units behind the trolleys",
+   "hud": {
+    "water": 55,
+    "food": 30,
+    "barricade": 28
+   },
+   "onscreen": [],
+   "sfx": [
+    "metal scrape"
+   ],
+   "music": "Z9 action",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S74",
+   "start": 603.359,
+   "narration_s": 5.099,
+   "narration_offset": 0.2,
+   "dur": 6.049,
+   "audio": "10_Audio/narration_v1/S74_v1.wav",
+   "shot_list": [
+    {
+     "id": "S74_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Hero and Maya dragging shelving units behind the trolleys",
+     "start": 603.359,
+     "dur": 3.025
+    },
+    {
+     "id": "S74_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Hero and Maya dragging shelving units behind the trolleys",
+     "start": 606.384,
+     "dur": 3.025
+    }
+   ]
+  },
+  {
+   "chapter": "Day 20: the plan",
+   "day": 20,
+   "type": "story",
+   "narration": "Shelving from the supermarket. Treadmills from the sports shop. A giant teddy bear from Toy Planet, wedged into the gap.",
+   "shots": [
+    "Second barricade: shelves, treadmills, a huge teddy"
+   ],
+   "shows": "Second barricade: shelves, treadmills, a huge teddy",
+   "hud": {
+    "water": 55,
+    "food": 30,
+    "barricade": 28
+   },
+   "onscreen": [],
+   "sfx": [
+    "thud"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S75",
+   "start": 609.408,
+   "narration_s": 7.979,
+   "narration_offset": 0.2,
+   "dur": 8.929,
+   "audio": "10_Audio/narration_v1/S75_v1.wav",
+   "shot_list": [
+    {
+     "id": "S75_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Second barricade: shelves, treadmills, a huge teddy",
+     "start": 609.408,
+     "dur": 4.465
+    },
+    {
+     "id": "S75_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Second barricade: shelves, treadmills, a huge teddy",
+     "start": 613.873,
+     "dur": 4.465
+    }
+   ]
+  },
+  {
+   "chapter": "Day 21: the plan",
+   "day": 21,
+   "type": "story",
+   "narration": "Day twenty-one. Maya climbs to the roof with a tin of yellow paint and paints a giant H on the car park, big enough to see from the sky.",
+   "shots": [
+    "Roof car park: Maya painting a huge yellow H"
+   ],
+   "shows": "Roof car park: Maya painting a huge yellow H",
+   "hud": {
+    "water": 52,
+    "food": 25,
+    "barricade": 24
+   },
+   "onscreen": [
+    "H"
+   ],
+   "sfx": [
+    "paint roller"
+   ],
+   "music": "Z5 hope",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S76",
+   "start": 618.337,
+   "narration_s": 9.067,
+   "narration_offset": 0.2,
+   "dur": 10.017,
+   "audio": "10_Audio/narration_v1/S76_v1.wav",
+   "shot_list": [
+    {
+     "id": "S76_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Roof car park: Maya painting a huge yellow H",
+     "start": 618.337,
+     "dur": 3.339
+    },
+    {
+     "id": "S76_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Roof car park: Maya painting a huge yellow H",
+     "start": 621.676,
+     "dur": 3.339
+    },
+    {
+     "id": "S76_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Roof car park: Maya painting a huge yellow H",
+     "start": 625.015,
+     "dur": 3.339
+    }
+   ]
+  },
+  {
+   "chapter": "Day 21: the plan",
+   "day": 21,
+   "type": "story",
+   "narration": "Leo spends the afternoon beside it with a mirror from the clothes shop, flashing it at the sky every time he hears an engine.",
+   "shots": [
+    "Roof: Leo with a big mirror flashing sunlight at the sky"
+   ],
+   "shows": "Roof: Leo with a big mirror flashing sunlight at the sky",
+   "hud": {
+    "water": 52,
+    "food": 25,
+    "barricade": 24
+   },
+   "onscreen": [],
+   "sfx": [
+    "wind"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S77",
+   "start": 628.354,
+   "narration_s": 8.213,
+   "narration_offset": 0.2,
+   "dur": 9.163,
+   "audio": "10_Audio/narration_v1/S77_v1.wav",
+   "shot_list": [
+    {
+     "id": "S77_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Roof: Leo with a big mirror flashing sunlight at the sky",
+     "start": 628.354,
+     "dur": 4.581
+    },
+    {
+     "id": "S77_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Roof: Leo with a big mirror flashing sunlight at the sky",
+     "start": 632.936,
+     "dur": 4.581
+    }
+   ]
+  },
+  {
+   "chapter": "Day 22: the doors",
+   "day": 22,
+   "type": "story",
+   "narration": "Day twenty-two. The night it started. Three hundred of them on the glass, and the crack getting longer.",
+   "shots": [
+    "Same shot as the hook: faces on the glass, crack spreading"
+   ],
+   "shows": "Same shot as the hook: faces on the glass, crack spreading",
+   "hud": {
+    "water": 49,
+    "food": 20,
+    "barricade": 20
+   },
+   "onscreen": [
+    "300"
+   ],
+   "sfx": [
+    "glass creak",
+    "groans"
+   ],
+   "music": "Z1 dread drone",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S78",
+   "start": 637.517,
+   "narration_s": 5.824,
+   "narration_offset": 0.2,
+   "dur": 6.774,
+   "audio": "10_Audio/narration_v1/S78_v1.wav",
+   "shot_list": [
+    {
+     "id": "S78_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Same shot as the hook: faces on the glass, crack spreading",
+     "start": 637.517,
+     "dur": 3.387
+    },
+    {
+     "id": "S78_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Same shot as the hook: faces on the glass, crack spreading",
+     "start": 640.904,
+     "dur": 3.387
+    }
+   ]
+  },
+  {
+   "chapter": "Day 22: the doors",
+   "day": 22,
+   "type": "story",
+   "narration": "Maya counts the cracks. Leo counts the dead. Ray counts the hours until morning.",
+   "shots": [
+    "Close-ups: Maya with torch, Leo at the camera, Ray at the clock"
+   ],
+   "shows": "Close-ups: Maya with torch, Leo at the camera, Ray at the clock",
+   "hud": {
+    "water": 49,
+    "food": 20,
+    "barricade": 20
+   },
+   "onscreen": [],
+   "sfx": [
+    "clock tick"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S79",
+   "start": 644.291,
+   "narration_s": 5.461,
+   "narration_offset": 0.2,
+   "dur": 6.411,
+   "audio": "10_Audio/narration_v1/S79_v1.wav",
+   "shot_list": [
+    {
+     "id": "S79_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Close-ups: Maya with torch, Leo at the camera, Ray at the clock",
+     "start": 644.291,
+     "dur": 3.206
+    },
+    {
+     "id": "S79_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Close-ups: Maya with torch, Leo at the camera, Ray at the clock",
+     "start": 647.497,
+     "dur": 3.206
+    }
+   ]
+  },
+  {
+   "chapter": "Day 22: the doors",
+   "day": 22,
+   "type": "story",
+   "narration": "At dawn, the glass is still there. White as frost, held together by tape and luck.",
+   "shots": [
+    "Dawn light through the cracked, taped glass"
+   ],
+   "shows": "Dawn light through the cracked, taped glass",
+   "hud": {
+    "water": 49,
+    "food": 20,
+    "barricade": 20
+   },
+   "onscreen": [],
+   "sfx": [
+    "birds"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S80",
+   "start": 650.702,
+   "narration_s": 5.099,
+   "narration_offset": 0.2,
+   "dur": 6.049,
+   "audio": "10_Audio/narration_v1/S80_v1.wav",
+   "shot_list": [
+    {
+     "id": "S80_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Dawn light through the cracked, taped glass",
+     "start": 650.702,
+     "dur": 3.025
+    },
+    {
+     "id": "S80_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Dawn light through the cracked, taped glass",
+     "start": 653.727,
+     "dur": 3.025
+    }
+   ]
+  },
+  {
+   "chapter": "Day 23: the size",
+   "day": 23,
+   "type": "story",
+   "narration": "Day twenty-three. You walk the whole mall with Maya's map, every corridor, every fire door, every route to the roof.",
+   "shots": [
+    "Hero and Maya with the big map in the corridor"
+   ],
+   "shows": "Hero and Maya with the big map in the corridor",
+   "hud": {
+    "water": 46,
+    "food": 15,
+    "barricade": 16
+   },
+   "onscreen": [],
+   "sfx": [
+    "footsteps"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S81",
+   "start": 656.751,
+   "narration_s": 7.275,
+   "narration_offset": 0.2,
+   "dur": 8.225,
+   "audio": "10_Audio/narration_v1/S81_v1.wav",
+   "shot_list": [
+    {
+     "id": "S81_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Hero and Maya with the big map in the corridor",
+     "start": 656.751,
+     "dur": 4.113
+    },
+    {
+     "id": "S81_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Hero and Maya with the big map in the corridor",
+     "start": 660.864,
+     "dur": 4.113
+    }
+   ]
+  },
+  {
+   "chapter": "Day 23: the size",
+   "day": 23,
+   "type": "fact",
+   "narration": "Some malls are enormous. Mall of America in Minnesota is so big its owners say you could fit seven Yankee Stadiums inside it.",
+   "shots": [
+    "Fact card 'REAL': a giant mall outline with seven baseball stadiums inside"
+   ],
+   "shows": "Fact card 'REAL': a giant mall outline with seven baseball stadiums inside",
+   "hud": {
+    "water": 46,
+    "food": 15,
+    "barricade": 16
+   },
+   "onscreen": [
+    "REAL",
+    "7 STADIUMS"
+   ],
+   "sfx": [
+    "stamp"
+   ],
+   "music": null,
+   "sources": [
+    "F6"
+   ],
+   "pause_after_s": 0.0,
+   "id": "S82",
+   "start": 664.976,
+   "narration_s": 8.555,
+   "narration_offset": 0.2,
+   "dur": 9.505,
+   "audio": "10_Audio/narration_v1/S82_v1.wav",
+   "shot_list": [
+    {
+     "id": "S82_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Fact card 'REAL': a giant mall outline with seven baseball stadiums inside",
+     "start": 664.976,
+     "dur": 4.752
+    },
+    {
+     "id": "S82_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Fact card 'REAL': a giant mall outline with seven baseball stadiums inside",
+     "start": 669.729,
+     "dur": 4.752
+    }
+   ]
+  },
+  {
+   "chapter": "Day 23: the size",
+   "day": 23,
+   "type": "story",
+   "narration": "Harbour Point is smaller. But at night, with the power off, it feels just as big, and just as lost.",
+   "shots": [
+    "Dark wide corridor, tiny torch beam"
+   ],
+   "shows": "Dark wide corridor, tiny torch beam",
+   "hud": {
+    "water": 46,
+    "food": 15,
+    "barricade": 16
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S83",
+   "start": 674.481,
+   "narration_s": 6.272,
+   "narration_offset": 0.2,
+   "dur": 7.222,
+   "audio": "10_Audio/narration_v1/S83_v1.wav",
+   "shot_list": [
+    {
+     "id": "S83_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Dark wide corridor, tiny torch beam",
+     "start": 674.481,
+     "dur": 3.611
+    },
+    {
+     "id": "S83_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Dark wide corridor, tiny torch beam",
+     "start": 678.092,
+     "dur": 3.611
+    }
+   ]
+  },
+  {
+   "chapter": "Day 24: half rations",
+   "day": 24,
+   "type": "story",
+   "narration": "Day twenty-four. Half rations. Ray cuts every meal in four, and gives himself the smallest piece without saying so.",
+   "shots": [
+    "Food court: Ray dividing noodles into four bowls, his is smallest"
+   ],
+   "shows": "Food court: Ray dividing noodles into four bowls, his is smallest",
+   "hud": {
+    "water": 43,
+    "food": 10,
+    "barricade": 12
+   },
+   "onscreen": [],
+   "sfx": [
+    "spoon clink"
+   ],
+   "music": "Z8 sad",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S84",
+   "start": 681.703,
+   "narration_s": 7.829,
+   "narration_offset": 0.2,
+   "dur": 8.779,
+   "audio": "10_Audio/narration_v1/S84_v1.wav",
+   "shot_list": [
+    {
+     "id": "S84_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Food court: Ray dividing noodles into four bowls, his is smallest",
+     "start": 681.703,
+     "dur": 4.389
+    },
+    {
+     "id": "S84_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Food court: Ray dividing noodles into four bowls, his is smallest",
+     "start": 686.093,
+     "dur": 4.389
+    }
+   ]
+  },
+  {
+   "chapter": "Day 24: half rations",
+   "day": 24,
+   "type": "story",
+   "narration": "Maya gives Leo her spare torch. 'You're on lights now,' she says. He sleeps with it switched on.",
+   "shots": [
+    "Security office: Leo asleep hugging a lit torch"
+   ],
+   "shows": "Security office: Leo asleep hugging a lit torch",
+   "hud": {
+    "water": 43,
+    "food": 10,
+    "barricade": 12
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S85",
+   "start": 690.482,
+   "narration_s": 6.059,
+   "narration_offset": 0.2,
+   "dur": 7.009,
+   "audio": "10_Audio/narration_v1/S85_v1.wav",
+   "shot_list": [
+    {
+     "id": "S85_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Security office: Leo asleep hugging a lit torch",
+     "start": 690.482,
+     "dur": 3.505
+    },
+    {
+     "id": "S85_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Security office: Leo asleep hugging a lit torch",
+     "start": 693.987,
+     "dur": 3.505
+    }
+   ]
+  },
+  {
+   "chapter": "Day 25: the route",
+   "day": 25,
+   "type": "story",
+   "narration": "Day twenty-five. The route is decided. Security office, service corridor, loading dock ramp, roof. Four hundred metres.",
+   "shots": [
+    "Map with the red route, distance label"
+   ],
+   "shows": "Map with the red route, distance label",
+   "hud": {
+    "water": 40,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "400 m"
+   ],
+   "sfx": [
+    "marker squeak"
+   ],
+   "music": "Z4 tension",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S86",
+   "start": 697.491,
+   "narration_s": 8.576,
+   "narration_offset": 0.2,
+   "dur": 9.526,
+   "audio": "10_Audio/narration_v1/S86_v1.wav",
+   "shot_list": [
+    {
+     "id": "S86_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Map with the red route, distance label",
+     "start": 697.491,
+     "dur": 4.763
+    },
+    {
+     "id": "S86_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Map with the red route, distance label",
+     "start": 702.254,
+     "dur": 4.763
+    }
+   ]
+  },
+  {
+   "chapter": "Day 25: the route",
+   "day": 25,
+   "type": "story",
+   "narration": "The ramp is the problem. Cars parked on it in a panic, twenty-two days ago, block half the lanes.",
+   "shots": [
+    "Loading ramp: abandoned cars, a narrow gap"
+   ],
+   "shows": "Loading ramp: abandoned cars, a narrow gap",
+   "hud": {
+    "water": 40,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "wind"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S87",
+   "start": 707.017,
+   "narration_s": 6.4,
+   "narration_offset": 0.2,
+   "dur": 7.35,
+   "audio": "10_Audio/narration_v1/S87_v1.wav",
+   "shot_list": [
+    {
+     "id": "S87_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Loading ramp: abandoned cars, a narrow gap",
+     "start": 707.017,
+     "dur": 3.675
+    },
+    {
+     "id": "S87_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Loading ramp: abandoned cars, a narrow gap",
+     "start": 710.692,
+     "dur": 3.675
+    }
+   ]
+  },
+  {
+   "chapter": "Day 26: the ramp",
+   "day": 26,
+   "type": "story",
+   "narration": "Day twenty-six. You and Leo push two cars out of the way in neutral, one metre at a time, as quietly as you can.",
+   "shots": [
+    "Hero and Leo pushing a car down the ramp"
+   ],
+   "shows": "Hero and Leo pushing a car down the ramp",
+   "hud": {
+    "water": 37,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "car creak"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S88",
+   "start": 714.367,
+   "narration_s": 7.829,
+   "narration_offset": 0.2,
+   "dur": 8.779,
+   "audio": "10_Audio/narration_v1/S88_v1.wav",
+   "shot_list": [
+    {
+     "id": "S88_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Hero and Leo pushing a car down the ramp",
+     "start": 714.367,
+     "dur": 4.389
+    },
+    {
+     "id": "S88_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Hero and Leo pushing a car down the ramp",
+     "start": 718.757,
+     "dur": 4.389
+    }
+   ]
+  },
+  {
+   "chapter": "Day 26: the ramp",
+   "day": 26,
+   "type": "story",
+   "narration": "Halfway up, a car alarm goes off. Every head in the car park turns. You lie flat on the cold concrete for twenty minutes until it stops.",
+   "shots": [
+    "Ramp: car lights flashing, hero and Leo flat on the ground"
+   ],
+   "shows": "Ramp: car lights flashing, hero and Leo flat on the ground",
+   "hud": {
+    "water": 37,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "car alarm"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S89",
+   "start": 723.146,
+   "narration_s": 9.856,
+   "narration_offset": 0.2,
+   "dur": 10.806,
+   "audio": "10_Audio/narration_v1/S89_v1.wav",
+   "shot_list": [
+    {
+     "id": "S89_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Ramp: car lights flashing, hero and Leo flat on the ground",
+     "start": 723.146,
+     "dur": 3.602
+    },
+    {
+     "id": "S89_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Ramp: car lights flashing, hero and Leo flat on the ground",
+     "start": 726.748,
+     "dur": 3.602
+    },
+    {
+     "id": "S89_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Ramp: car lights flashing, hero and Leo flat on the ground",
+     "start": 730.35,
+     "dur": 3.602
+    }
+   ]
+  },
+  {
+   "chapter": "Day 27: the ramp",
+   "day": 27,
+   "type": "story",
+   "narration": "Day twenty-seven. Your scarf catches on a wing mirror and tears. You tie the end back on and keep going.",
+   "shots": [
+    "Close-up: the red scarf tearing, hero knotting it"
+   ],
+   "shows": "Close-up: the red scarf tearing, hero knotting it",
+   "hud": {
+    "water": 34,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "fabric rip"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S90",
+   "start": 733.952,
+   "narration_s": 7.083,
+   "narration_offset": 0.2,
+   "dur": 8.033,
+   "audio": "10_Audio/narration_v1/S90_v1.wav",
+   "shot_list": [
+    {
+     "id": "S90_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Close-up: the red scarf tearing, hero knotting it",
+     "start": 733.952,
+     "dur": 4.017
+    },
+    {
+     "id": "S90_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Close-up: the red scarf tearing, hero knotting it",
+     "start": 737.969,
+     "dur": 4.017
+    }
+   ]
+  },
+  {
+   "chapter": "Day 28: rehearsal",
+   "day": 28,
+   "type": "story",
+   "narration": "Day twenty-eight. You rehearse the route with the lights off. Six minutes the first time. Four the second. Three, the third.",
+   "shots": [
+    "Timer on screen: 6:00, 4:10, 3:05; four figures running the corridor"
+   ],
+   "shows": "Timer on screen: 6:00, 4:10, 3:05; four figures running the corridor",
+   "hud": {
+    "water": 31,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "3:05"
+   ],
+   "sfx": [
+    "footsteps",
+    "stopwatch"
+   ],
+   "music": "Z9 action",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S91",
+   "start": 741.985,
+   "narration_s": 7.317,
+   "narration_offset": 0.2,
+   "dur": 8.267,
+   "audio": "10_Audio/narration_v1/S91_v1.wav",
+   "shot_list": [
+    {
+     "id": "S91_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Timer on screen: 6:00, 4:10, 3:05; four figures running the corridor",
+     "start": 741.985,
+     "dur": 4.133
+    },
+    {
+     "id": "S91_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Timer on screen: 6:00, 4:10, 3:05; four figures running the corridor",
+     "start": 746.119,
+     "dur": 4.133
+    }
+   ]
+  },
+  {
+   "chapter": "Day 28: rehearsal",
+   "day": 28,
+   "type": "story",
+   "narration": "Ray is slowest. His knees aren't what they were. Leo says nothing, and starts carrying Ray's bag.",
+   "shots": [
+    "Leo taking Ray's bag; Ray grateful"
+   ],
+   "shows": "Leo taking Ray's bag; Ray grateful",
+   "hud": {
+    "water": 31,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S92",
+   "start": 750.252,
+   "narration_s": 6.272,
+   "narration_offset": 0.2,
+   "dur": 7.222,
+   "audio": "10_Audio/narration_v1/S92_v1.wav",
+   "shot_list": [
+    {
+     "id": "S92_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Leo taking Ray's bag; Ray grateful",
+     "start": 750.252,
+     "dur": 3.611
+    },
+    {
+     "id": "S92_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Leo taking Ray's bag; Ray grateful",
+     "start": 753.863,
+     "dur": 3.611
+    }
+   ]
+  },
+  {
+   "chapter": "Day 29: last night",
+   "day": 29,
+   "type": "story",
+   "narration": "Day twenty-nine. The last night. The doors have held for twenty-nine days.",
+   "shots": [
+    "Entrance at night: battered doors, glowing eyes behind"
+   ],
+   "shows": "Entrance at night: battered doors, glowing eyes behind",
+   "hud": {
+    "water": 28,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "groans"
+   ],
+   "music": "Z7 dark",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S93",
+   "start": 757.474,
+   "narration_s": 4.757,
+   "narration_offset": 0.2,
+   "dur": 5.707,
+   "audio": "10_Audio/narration_v1/S93_v1.wav",
+   "shot_list": [
+    {
+     "id": "S93_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Entrance at night: battered doors, glowing eyes behind",
+     "start": 757.474,
+     "dur": 2.853
+    },
+    {
+     "id": "S93_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Entrance at night: battered doors, glowing eyes behind",
+     "start": 760.328,
+     "dur": 2.853
+    }
+   ]
+  },
+  {
+   "chapter": "Day 29: last night",
+   "day": 29,
+   "type": "story",
+   "narration": "Ray cooks the last proper meal: rice, tomatoes, and the final tin of peaches, shared four ways.",
+   "shots": [
+    "Food court by torchlight: four bowls, the last peach tin"
+   ],
+   "shows": "Food court by torchlight: four bowls, the last peach tin",
+   "hud": {
+    "water": 28,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "spoon clink"
+   ],
+   "music": "Z8 sad",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S94",
+   "start": 763.181,
+   "narration_s": 6.635,
+   "narration_offset": 0.2,
+   "dur": 7.585,
+   "audio": "10_Audio/narration_v1/S94_v1.wav",
+   "shot_list": [
+    {
+     "id": "S94_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Food court by torchlight: four bowls, the last peach tin",
+     "start": 763.181,
+     "dur": 3.792
+    },
+    {
+     "id": "S94_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Food court by torchlight: four bowls, the last peach tin",
+     "start": 766.974,
+     "dur": 3.792
+    }
+   ]
+  },
+  {
+   "chapter": "Day 29: last night",
+   "day": 29,
+   "type": "rehook",
+   "narration": "At ten past midnight, the left door finally goes.",
+   "shots": [
+    "Glass bursting inward into the trolley wall"
+   ],
+   "shows": "Glass bursting inward into the trolley wall",
+   "hud": {
+    "water": 28,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "glass smash",
+    "stinger"
+   ],
+   "music": "Z6 rehook",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S95",
+   "start": 770.766,
+   "narration_s": 3.008,
+   "narration_offset": 0.2,
+   "dur": 3.958,
+   "audio": "10_Audio/narration_v1/S95_v1.wav",
+   "shot_list": [
+    {
+     "id": "S95_1",
+     "shot": 1,
+     "part": 0,
+     "parts": 1,
+     "desc": "Glass bursting inward into the trolley wall",
+     "start": 770.766,
+     "dur": 3.958
+    }
+   ]
+  },
+  {
+   "chapter": "Day 29: last night",
+   "day": 29,
+   "type": "story",
+   "narration": "The trolleys hold. The second wall holds. But the dead are inside the mall now, between you and the roof.",
+   "shots": [
+    "Dead squeezing past the barricade into the atrium"
+   ],
+   "shows": "Dead squeezing past the barricade into the atrium",
+   "hud": {
+    "water": 28,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "trolley crash",
+    "groans"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S96",
+   "start": 774.724,
+   "narration_s": 7.019,
+   "narration_offset": 0.2,
+   "dur": 7.969,
+   "audio": "10_Audio/narration_v1/S96_v1.wav",
+   "shot_list": [
+    {
+     "id": "S96_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Dead squeezing past the barricade into the atrium",
+     "start": 774.724,
+     "dur": 3.985
+    },
+    {
+     "id": "S96_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Dead squeezing past the barricade into the atrium",
+     "start": 778.709,
+     "dur": 3.985
+    }
+   ]
+  },
+  {
+   "chapter": "Day 29: last night",
+   "day": 29,
+   "type": "choice",
+   "narration": "Do you run for the roof now, in the dark? Or barricade the security office and wait for the helicopter's light?",
+   "shots": [
+    "Choice cards: A 'RUN NOW' / B 'HOLD TILL DAWN'"
+   ],
+   "shows": "Choice cards: A 'RUN NOW' / B 'HOLD TILL DAWN'",
+   "hud": {
+    "water": 28,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "A: RUN NOW",
+    "B: HOLD TILL DAWN"
+   ],
+   "sfx": [
+    "clock tick x2"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 2.0,
+   "id": "S97",
+   "start": 782.693,
+   "narration_s": 7.125,
+   "narration_offset": 0.2,
+   "dur": 10.075,
+   "audio": "10_Audio/narration_v1/S97_v1.wav",
+   "shot_list": [
+    {
+     "id": "S97_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Choice cards: A 'RUN NOW' / B 'HOLD TILL DAWN'",
+     "start": 782.693,
+     "dur": 4.037
+    },
+    {
+     "id": "S97_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Choice cards: A 'RUN NOW' / B 'HOLD TILL DAWN'",
+     "start": 786.731,
+     "dur": 4.037
+    },
+    {
+     "id": "S97_hold",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "Choice cards hold: ticking clock, music and narration silent",
+     "start": 790.768,
+     "dur": 2.0,
+     "hold": true
+    }
+   ]
+  },
+  {
+   "chapter": "Day 30: the roof",
+   "day": 30,
+   "type": "story",
+   "narration": "You hold. Steel door locked, desk against it, four people and a torch. The longest six hours of your life.",
+   "shots": [
+    "Security office: desk against the door, four faces in torchlight"
+   ],
+   "shows": "Security office: desk against the door, four faces in torchlight",
+   "hud": {
+    "water": 25,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "door thuds"
+   ],
+   "music": "Z4 tension",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S98",
+   "start": 792.768,
+   "narration_s": 6.976,
+   "narration_offset": 0.2,
+   "dur": 7.926,
+   "audio": "10_Audio/narration_v1/S98_v1.wav",
+   "shot_list": [
+    {
+     "id": "S98_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Security office: desk against the door, four faces in torchlight",
+     "start": 792.768,
+     "dur": 3.963
+    },
+    {
+     "id": "S98_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Security office: desk against the door, four faces in torchlight",
+     "start": 796.731,
+     "dur": 3.963
+    }
+   ]
+  },
+  {
+   "chapter": "Day 30: the roof",
+   "day": 30,
+   "type": "story",
+   "narration": "Day thirty. Five fifty in the morning. Over the hands on the door, you hear it. Rotor blades.",
+   "shots": [
+    "Close-up: the hero's face looking up; a faint thud-thud"
+   ],
+   "shows": "Close-up: the hero's face looking up; a faint thud-thud",
+   "hud": {
+    "water": 25,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "5:50 AM"
+   ],
+   "sfx": [
+    "helicopter far"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S99",
+   "start": 800.694,
+   "narration_s": 5.824,
+   "narration_offset": 0.2,
+   "dur": 6.774,
+   "audio": "10_Audio/narration_v1/S99_v1.wav",
+   "shot_list": [
+    {
+     "id": "S99_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Close-up: the hero's face looking up; a faint thud-thud",
+     "start": 800.694,
+     "dur": 3.387
+    },
+    {
+     "id": "S99_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Close-up: the hero's face looking up; a faint thud-thud",
+     "start": 804.081,
+     "dur": 3.387
+    }
+   ]
+  },
+  {
+   "chapter": "Day 30: the roof",
+   "day": 30,
+   "type": "story",
+   "narration": "Leo goes first, banging his saucepan down the main corridor to pull the dead one way. Maya opens the door and you run the other.",
+   "shots": [
+    "Leo running with the pan; hero, Maya, Ray running the other way"
+   ],
+   "shows": "Leo running with the pan; hero, Maya, Ray running the other way",
+   "hud": {
+    "water": 25,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "pan bang",
+    "footsteps"
+   ],
+   "music": "Z9 action",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S100",
+   "start": 807.468,
+   "narration_s": 8.768,
+   "narration_offset": 0.2,
+   "dur": 9.718,
+   "audio": "10_Audio/narration_v1/S100_v1.wav",
+   "shot_list": [
+    {
+     "id": "S100_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 3,
+     "desc": "Leo running with the pan; hero, Maya, Ray running the other way",
+     "start": 807.468,
+     "dur": 3.239
+    },
+    {
+     "id": "S100_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 3,
+     "desc": "Leo running with the pan; hero, Maya, Ray running the other way",
+     "start": 810.707,
+     "dur": 3.239
+    },
+    {
+     "id": "S100_1c",
+     "shot": 1,
+     "part": 2,
+     "parts": 3,
+     "desc": "Leo running with the pan; hero, Maya, Ray running the other way",
+     "start": 813.947,
+     "dur": 3.239
+    }
+   ]
+  },
+  {
+   "chapter": "Day 30: the roof",
+   "day": 30,
+   "type": "story",
+   "narration": "Service corridor. Loading dock. The ramp, three minutes, just like you rehearsed.",
+   "shots": [
+    "Running up the ramp past the cars, dawn light ahead"
+   ],
+   "shows": "Running up the ramp past the cars, dawn light ahead",
+   "hud": {
+    "water": 25,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "footsteps",
+    "heartbeat"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S101",
+   "start": 817.186,
+   "narration_s": 4.779,
+   "narration_offset": 0.2,
+   "dur": 5.729,
+   "audio": "10_Audio/narration_v1/S101_v1.wav",
+   "shot_list": [
+    {
+     "id": "S101_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Running up the ramp past the cars, dawn light ahead",
+     "start": 817.186,
+     "dur": 2.865
+    },
+    {
+     "id": "S101_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Running up the ramp past the cars, dawn light ahead",
+     "start": 820.051,
+     "dur": 2.865
+    }
+   ]
+  },
+  {
+   "chapter": "Day 30: the roof",
+   "day": 30,
+   "type": "story",
+   "narration": "The helicopter is on the H, rotors still turning. Maya and Ray get in. You turn round.",
+   "shots": [
+    "Roof at sunrise: helicopter on the yellow H, hero turning back"
+   ],
+   "shows": "Roof at sunrise: helicopter on the yellow H, hero turning back",
+   "hud": {
+    "water": 25,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "helicopter loud"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S102",
+   "start": 822.915,
+   "narration_s": 5.653,
+   "narration_offset": 0.2,
+   "dur": 6.603,
+   "audio": "10_Audio/narration_v1/S102_v1.wav",
+   "shot_list": [
+    {
+     "id": "S102_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Roof at sunrise: helicopter on the yellow H, hero turning back",
+     "start": 822.915,
+     "dur": 3.301
+    },
+    {
+     "id": "S102_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Roof at sunrise: helicopter on the yellow H, hero turning back",
+     "start": 826.217,
+     "dur": 3.301
+    }
+   ]
+  },
+  {
+   "chapter": "Day 30: the roof",
+   "day": 30,
+   "type": "story",
+   "narration": "Leo bursts out of the stairwell door, no saucepan, no skateboard, running faster than you've ever seen anyone run.",
+   "shots": [
+    "Leo sprinting out of the roof door"
+   ],
+   "shows": "Leo sprinting out of the roof door",
+   "hud": {
+    "water": 25,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "door bang"
+   ],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S103",
+   "start": 829.518,
+   "narration_s": 7.637,
+   "narration_offset": 0.2,
+   "dur": 8.587,
+   "audio": "10_Audio/narration_v1/S103_v1.wav",
+   "shot_list": [
+    {
+     "id": "S103_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Leo sprinting out of the roof door",
+     "start": 829.518,
+     "dur": 4.293
+    },
+    {
+     "id": "S103_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Leo sprinting out of the roof door",
+     "start": 833.812,
+     "dur": 4.293
+    }
+   ]
+  },
+  {
+   "chapter": "Day 30: the roof",
+   "day": 30,
+   "type": "story",
+   "narration": "You grab his hand. The door closes. Harbour Point gets smaller, and then it's just one grey roof among thousands.",
+   "shots": [
+    "Aerial: the mall shrinking below, yellow H visible"
+   ],
+   "shows": "Aerial: the mall shrinking below, yellow H visible",
+   "hud": {
+    "water": 25,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "helicopter loud"
+   ],
+   "music": "Z5 hope",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S104",
+   "start": 838.105,
+   "narration_s": 7.467,
+   "narration_offset": 0.2,
+   "dur": 8.417,
+   "audio": "10_Audio/narration_v1/S104_v1.wav",
+   "shot_list": [
+    {
+     "id": "S104_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Aerial: the mall shrinking below, yellow H visible",
+     "start": 838.105,
+     "dur": 4.208
+    },
+    {
+     "id": "S104_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Aerial: the mall shrinking below, yellow H visible",
+     "start": 842.314,
+     "dur": 4.208
+    }
+   ]
+  },
+  {
+   "chapter": "Ending",
+   "day": 30,
+   "type": "rehook",
+   "narration": "The pilot looks back at the four of you and asks: 'Is that everyone?'",
+   "shots": [
+    "Inside the helicopter: pilot looking back; four survivors exchange a look"
+   ],
+   "shows": "Inside the helicopter: pilot looking back; four survivors exchange a look",
+   "hud": {
+    "water": 25,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [],
+   "sfx": [
+    "stinger"
+   ],
+   "music": "Z6 rehook",
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S105",
+   "start": 846.522,
+   "narration_s": 3.883,
+   "narration_offset": 0.2,
+   "dur": 4.833,
+   "audio": "10_Audio/narration_v1/S105_v1.wav",
+   "shot_list": [
+    {
+     "id": "S105_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "Inside the helicopter: pilot looking back; four survivors exchange a look",
+     "start": 846.522,
+     "dur": 2.417
+    },
+    {
+     "id": "S105_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "Inside the helicopter: pilot looking back; four survivors exchange a look",
+     "start": 848.939,
+     "dur": 2.417
+    }
+   ]
+  },
+  {
+   "chapter": "Ending",
+   "day": 30,
+   "type": "outro",
+   "narration": "You'd have done it differently. Would you have run in the dark, or waited for the light? Tell me in the comments: A or B?",
+   "shots": [
+    "A/B cards with the four survivors in the helicopter"
+   ],
+   "shows": "A/B cards with the four survivors in the helicopter",
+   "hud": {
+    "water": 25,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "A or B?"
+   ],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S106",
+   "start": 851.355,
+   "narration_s": 7.211,
+   "narration_offset": 0.2,
+   "dur": 8.161,
+   "audio": "10_Audio/narration_v1/S106_v1.wav",
+   "shot_list": [
+    {
+     "id": "S106_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "A/B cards with the four survivors in the helicopter",
+     "start": 851.355,
+     "dur": 4.081
+    },
+    {
+     "id": "S106_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "A/B cards with the four survivors in the helicopter",
+     "start": 855.436,
+     "dur": 4.081
+    }
+   ]
+  },
+  {
+   "chapter": "End",
+   "day": 30,
+   "type": "outro",
+   "narration": "Next episode: thirty days somewhere new. Subscribe so you're there on day zero.",
+   "shots": [
+    "End screen: next episode card, subscribe button area"
+   ],
+   "shows": "End screen: next episode card, subscribe button area",
+   "hud": {
+    "water": 25,
+    "food": 10,
+    "barricade": 10
+   },
+   "onscreen": [
+    "NEXT EPISODE"
+   ],
+   "sfx": [],
+   "music": null,
+   "sources": [],
+   "pause_after_s": 0.0,
+   "id": "S107",
+   "start": 859.516,
+   "narration_s": 5.312,
+   "narration_offset": 0.2,
+   "dur": 26.262,
+   "audio": "10_Audio/narration_v1/S107_v1.wav",
+   "shot_list": [
+    {
+     "id": "S107_1a",
+     "shot": 1,
+     "part": 0,
+     "parts": 2,
+     "desc": "End screen: next episode card, subscribe button area",
+     "start": 859.516,
+     "dur": 3.131
+    },
+    {
+     "id": "S107_1b",
+     "shot": 1,
+     "part": 1,
+     "parts": 2,
+     "desc": "End screen: next episode card, subscribe button area",
+     "start": 862.647,
+     "dur": 3.131
+    },
+    {
+     "id": "S107_end",
+     "shot": 2,
+     "part": 0,
+     "parts": 1,
+     "desc": "End screen (exempt hold)",
+     "start": 865.778,
+     "dur": 20.0,
+     "exempt": true
+    }
+   ]
+  }
+ ]
+}
