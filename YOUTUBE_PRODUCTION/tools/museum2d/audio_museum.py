@@ -619,6 +619,9 @@ def sfx_track():
             name = ALIAS.get(name, name)
             if places is None:
                 places = [(min(i, len(shots) - 1), 0.25)]
+            if name == "silence":
+                log.append(f"{s['id']}: silence (intentional, no sound)")
+                continue
             if name not in SFX:
                 log.append(f"{s['id']}: no generator for '{name}' (skipped)")
                 continue
@@ -716,7 +719,7 @@ def next_version(folder, pattern):
 def build_all():
     out = os.path.join(PROJ, "10_Audio", "mix")
     os.makedirs(out, exist_ok=True)
-    v = next_version(out, PFX + "_premix_v{}.wav")
+    v = max(next_version(out, PFX + "_premix_v{}.wav"), next_version(out, "sfx_placement_v{}.txt"))
     narr = narration_track()
     music = music_track()
     sfx, log = sfx_track()

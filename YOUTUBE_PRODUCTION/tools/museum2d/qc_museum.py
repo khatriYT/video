@@ -18,6 +18,7 @@ import importlib
 importlib.import_module(EPISODES[EP][2])
 SRC_JSON = {"museum": "museum_scenes.json", "castle": "castle_scenes_v6.json"}[EP]
 NAME = {"museum": "museum_s1e1", "castle": "castle_s1e2"}[EP]
+TAG = {"museum": "S1E1 (museum)", "castle": "S1E2 (castle)"}[EP]
 
 PROJ = episode.ROOT
 EX = os.path.join(PROJ, "12_Exports")
@@ -95,7 +96,7 @@ def main():
     sheet = Image.new("RGB", (cols * 480, rws * 300 + 60), (16, 14, 22))
     dr = ImageDraw.Draw(sheet)
     f = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-SemiBold.otf", 16)
-    dr.text((10, 18), "Zombie Outbreak S1E1 (museum): QC contact sheet, one frame per scene", font=f,
+    dr.text((10, 18), f"Zombie Outbreak {TAG}: QC contact sheet, one frame per scene", font=f,
             fill=(240, 230, 200))
     for i, (s, im) in enumerate(thumbs):
         x, y = (i % cols) * 480, 60 + (i // cols) * 300
@@ -106,7 +107,7 @@ def main():
         dr.text((x + 6, y + 274), lab, font=f, fill=(240, 230, 200))
     v = nextv(NAME + "_QC_v{}.md")
     sheet.save(os.path.join(EX, f"{NAME}_QC_contact_v{v}.jpg"), quality=85)
-    md = [f"# QC report v{v}: Zombie Outbreak S1E1 (museum)", "",
+    md = [f"# QC report v{v}: Zombie Outbreak {TAG}", "",
           f"- Scenes: {len(scenes)}; shots: {sum(r[5] for r in rows)}; runtime {episode.TIMED['total_s']:.1f} s",
           f"- Loudness: {loud}", f"- Captions: {caps[-1] if caps else 'none'} ({ncap} cues)",
           f"- Contact sheet: {NAME}_QC_contact_v{v}.jpg", "", "## Automated checks", ""]
