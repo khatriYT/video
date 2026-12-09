@@ -89,7 +89,7 @@
   }
  },
  "next_video": {
-  "status": "RENDERING (Gate 1 approved). Script v6 (order fixed), narration v7 speed 0.88, timing castle_scenes_timed_v1.json 14:53, 275 shots",
+  "status": "GATE 2: review cut sent 2026-12-09, waiting for owner approval",
   "folder": "01_PROJECTS/zombie_castle_s1e2",
   "title": "Zombie Outbreak: 30 Days Trapped in a Medieval Castle (ANIMATED)",
   "files": {
@@ -120,6 +120,17 @@
    "envs_castle.py: plate_gate_bridge, plate_courtyard_well(+well()), plate_sea_stairs",
    "styleframes_castle.py -> 07_StyleFrames/*_v2.png"
   ],
-  "how_to_resume": "cd tools/museum2d; EP=castle python3 episode.py render S01..S98 (skips finished shots); then EP=castle python3 audio_museum.py; EP=castle python3 assemble_museum.py review; EP=castle python3 qc_museum.py"
+  "how_to_resume": "cd tools/museum2d; EP=castle python3 episode.py render S01..S98 (skips finished shots); then EP=castle python3 audio_museum.py; EP=castle python3 assemble_museum.py review; EP=castle python3 qc_museum.py",
+  "gate2": {
+   "review_light": "01_PROJECTS/zombie_castle_s1e2/12_Exports/castle_s1e2_REVIEW_720p_light_v1.mp4",
+   "review_spec_1.3GB_not_in_git": "castle_s1e2_REVIEW_720p_v1.mp4",
+   "qc": "castle_s1e2_QC_v1.md + QC_contact_v1.jpg, all automated checks pass, -14.1 LUFS, TP -1.5",
+   "audio": "mix v1 (rebuilt), sfx_placement_v2, captions v2",
+   "known_nits": [
+    "QC report/contact header says museum",
+    "3 sfx skipped"
+   ]
+  },
+  "after_gate2": "EP=castle python3 assemble_museum.py master; chapters; thumbnails"
  }
 }
