@@ -1,0 +1,114 @@
+S01 glass creak @ 0.25
+S01 groans @ 4.30
+S02 glass creak @ 8.35
+S03 heartbeat @ 15.96
+S04 kids shouting @ 22.30
+S05 fridge hum @ 26.88
+S05 thud @ 30.81
+S06 groan @ 38.67
+S07 lantern hiss @ 45.99
+S07 lamp click @ 50.79
+S08 shutter slam @ 55.59
+S08 lock clicks @ 59.59
+S09 rewind whoosh @ 63.60
+S10 groans @ 73.08
+S11 phone buzz @ 80.09
+S12 stamp @ 87.67
+S14 fridge hum @ 110.76
+S15 lantern hiss @ 118.26
+S17 crinkle @ 133.75
+S18 alarm beep @ 142.87
+S19 scrape @ 154.84
+S20 stamp @ 159.81
+S21 fridge hum @ 170.21
+S22 wind @ 178.56
+S23 clock tick x2 @ 187.62
+S24 cupboard creak @ 194.94
+S24 wind @ 198.38
+S25 label gun clatter @ 201.82
+S26 wind @ 210.19
+S27 stinger @ 216.01
+S28 drawer slide @ 221.16
+S29 crinkle @ 231.22
+S30 lantern hiss @ 240.19
+S31 groans @ 247.14
+S32 stamp @ 257.54
+S33 metal knock @ 272.80
+S34 crackle @ 282.54
+S35 exhale laugh @ 291.96
+S36 glass creak @ 297.60
+S36 groans @ 300.73
+S37 bolt rattle @ 303.85
+S38 stamp @ 313.41
+S39 case smash @ 327.65
+S39 rope creak @ 331.87
+S40 thud @ 336.09
+S41 groans @ 343.59
+S42 lantern hiss @ 346.44
+S43 clock tick x2 @ 356.76
+S44 footsteps @ 361.99
+S45 stamp @ 368.73
+S46 crinkle @ 385.80
+S47 stinger @ 391.62
+S48 power-down thunk @ 398.88
+S49: silence (intentional, no sound)
+S50 rope post tink @ 411.26
+S50 heartbeat @ 414.62
+S51 stamp @ 417.99
+S52 single thud @ 432.12
+S53 rope post tink @ 441.80
+S54 heartbeat @ 445.37
+S55 creak @ 455.84
+S56 rope post tink @ 464.96
+S58 glass creak @ 483.26
+S60 mug clink @ 495.92
+S62 HUD recalc tone @ 511.55
+S63 clock tick x2 @ 519.57
+S64 soft shimmer @ 528.77
+S65 groans @ 537.10
+S65 footsteps @ 540.73
+S66 crinkle @ 544.36
+S67: silence (intentional, no sound)
+S67 stinger @ 553.89
+S68 scrape @ 560.81
+S68 heavy clank @ 564.59
+S69 crackle @ 572.15
+S70 soft shimmer @ 579.22
+S71 glass creak @ 586.98
+S72 groans @ 591.73
+S73 stinger @ 598.29
+S74 scrape @ 603.61
+S75 thud @ 609.66
+S76 paper unroll @ 618.59
+S77 wind @ 628.60
+S78 glass creak @ 637.77
+S78 groans @ 641.15
+S79 clock tick x2 @ 644.54
+S80 soft shimmer @ 650.95
+S81 footsteps @ 657.00
+S82 stamp @ 665.23
+S84 spoon clinks @ 681.95
+S86 crinkle @ 697.74
+S87 wind @ 707.27
+S88 creak @ 714.62
+S89 alarm beep @ 723.40
+S90 scrape @ 734.20
+S91 footsteps @ 742.24
+S91 lamp click @ 746.37
+S93 groans @ 757.72
+S94 spoon clinks @ 763.43
+S95 glass shatter @ 771.02
+S95 stinger @ 771.02
+S96 case smash @ 774.97
+S96 groans @ 778.96
+S97 clock tick x2 @ 782.94
+S98 knocks @ 793.02
+S99 rotor thump fades in @ 800.94
+S100 heavy clank @ 807.72
+S100 footsteps @ 810.96
+S101 footsteps @ 817.44
+S101 heartbeat @ 820.30
+S102 rotor roar @ 823.16
+S103 door slam @ 829.77
+S104 rotor roar @ 838.36
+S105 stinger @ 846.77
