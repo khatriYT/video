@@ -143,9 +143,10 @@
  "next_video_3": {
   "title": "Zombie Outbreak: 30 Days Trapped in a Shopping Mall (ANIMATED)",
   "folder": "01_PROJECTS/zombie_mall_s1e3",
-  "status": "Gate 1 style frames v1 sent 2026-12-09; script not written yet (needs sourced mall facts)",
+  "status": "Gate 1 look approved by owner 2026-12-09; script v2 sent for approval (107 scenes, 2130 words, est 14:59, facts F1-F7)",
   "visual_bible": "VISUAL_BIBLE_v2.md (read first; review log \u00a712)",
   "code": "tools/museum2d/rig_mall.py, envs_mall.py, styleframes_mall.py",
-  "owner_request": "detailed visual bible + read/improve loops + watch final output before delivery"
+  "owner_request": "detailed visual bible + read/improve loops + watch final output before delivery",
+  "script": "mall_scenes_v2.json / MALL_SCRIPT_v2.md (built by tools/museum2d/script_mall.py)"
  }
 }
