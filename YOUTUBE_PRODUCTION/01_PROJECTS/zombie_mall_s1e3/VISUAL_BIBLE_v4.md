@@ -286,3 +286,9 @@ Accepted as they are (checked in motion):
 - S107 end screen: the empty frame and red bar are deliberate slots for YouTube end-screen elements (20 s).
 
 Re-cut scenes rendered as _v2 (S22, S23, S50, S63, S77, S87, S97); v1 files kept. New picture → mall_picture_v2, review → REVIEW_720p_v2.
+
+### Pass 7: owner note "first 10 seconds not look good" (on REVIEW v2)
+| # | Found | Fix |
+|---|---|---|
+| 35 | S01/S02 hook: zombies were flat grey circles with a dash mouth and rake hands; one huge see-through tape X over the frame; murky; S02 faces floated on pure black; no survivors until 16 s | New `glass_wall` FX: full rig zombies (clothes, open mouths, glowing eyes) in two ranks pressed on the glass, palms up; glass tint, diagonal reflections, palm smudges, thin opaque tape X per pane, steel door frames. S01_1a close-up through glass (+"300"); S01_1b the four survivors from behind facing the barricade; S02_1a crack grows on the glass over the zombies (shake); S02_1b reverse shot through the cracked glass: four frightened faces, dark palms on the glass. Rendered S01_v2/S02_v2 → REVIEW_720p_v3. |
+

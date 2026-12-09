@@ -143,7 +143,7 @@
  "next_video_3": {
   "title": "Zombie Outbreak: 30 Days Trapped in a Shopping Mall (ANIMATED)",
   "folder": "01_PROJECTS/zombie_mall_s1e3",
-  "status": "GATE 2 PENDING (owner review). Full render done (235 shots). Review cut 12_Exports/mall_s1e3_REVIEW_720p_v2.mp4 (14:46, QC v2 0 fails, -14.1 LUFS / -1.5 dBTP); light copy REVIEW_480p_light_v2.mp4. 2 s frame watch done (443 frames), fixes 30-34 in VISUAL_BIBLE_v4.md; S22/S23/S50/S63/S77/S87/S97 re-cut as _v2 (episode.VERSIONS). NEXT after approval: EP=mall OUTV=2 assemble_museum.py master -> upload cut. Disk: castle render caches deleted with owner OK (rebuildable).",
+  "status": "GATE 2 PENDING (owner review). Full render done (235 shots). Review cut 12_Exports/mall_s1e3_REVIEW_720p_v3.mp4 (hook S01/S02 rebuilt after owner note, fix 35) (14:46, QC v2 0 fails, -14.1 LUFS / -1.5 dBTP); light copy REVIEW_480p_light_v3.mp4. 2 s frame watch done (443 frames), fixes 30-34 in VISUAL_BIBLE_v4.md; S22/S23/S50/S63/S77/S87/S97 re-cut as _v2 (episode.VERSIONS). NEXT after approval: EP=mall OUTV=3 assemble_museum.py master -> upload cut. Disk: castle render caches deleted with owner OK (rebuildable).",
   "visual_bible": "VISUAL_BIBLE_v4.md (read first; passes 4-6)",
   "code": "tools/museum2d/rig_mall.py, envs_mall.py, styleframes_mall.py",
   "owner_request": "detailed visual bible + read/improve loops + watch final output before delivery",
