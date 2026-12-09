@@ -288,12 +288,24 @@ def lights_off(cv, t, u):
 
 
 def torch_circle(cv, t, u):
+    """Blackout: a torch beam sweeps a shop shutter that rattles; a tap drips in the dark (watch fix 30)."""
     cv.flat([("rrect", -20, -20, 1940, 1100, 0)], "#06070C")
     x = 400 + (t / 2.5) * 1100
-    for yy in range(200, 900, 22):
-        cv.flat([("line", [(x - 200, yy), (x + 200, yy)], 3)], "#4A4E58")
-    cv.soft([("ellipse", x, 540, 210, 210)], "#FFE6A8", blur=30, alpha=0.35, add=True)
-    cv.flat([("ellipse", x, 540, 1400, 1400), ("ellipse", x, 540, 200, 200, "sub")], "#06070C", alpha=0.0)
+    rattle = 4 * math.sin(t * 38) if 1.2 < t < 2.2 else 0.0
+    for yy in range(180, 920, 24):          # shutter slats, lit only near the beam centre
+        for xx in range(int(x - 300), int(x + 300), 30):
+            d = abs(xx + 15 - x) / 300 + abs(yy - 540) / 520
+            a = max(0.0, 1.0 - d) ** 1.4
+            if a > 0.03:
+                cv.flat([("line", [(xx, yy + rattle), (xx + 30, yy + rattle)], 6)], "#B8BCC6", alpha=a)
+    cv.soft([("ellipse", x, 540, 240, 240)], "#FFE6A8", blur=40, alpha=0.45, add=True)
+    k = (t * 0.8) % 1.0                     # drip from the dark tap at the left
+    cv.flat([("rrect", 200, 160, 260, 190, 6)], "#3A3E48")
+    cv.soft([("ellipse", 230, 200 + k * 680, 8, 12)], "#8AB4E8", blur=4, alpha=0.8, add=True)
+    beat = max(0.0, math.sin(t * 7.5)) ** 8  # heartbeat: the frame edges pulse red
+    if beat > 0.05:
+        cv.soft([("rrect", -100, -100, 2020, 60, 0), ("rrect", -100, 1020, 2020, 1180, 0)], "#7A1010",
+                blur=60, alpha=0.35 * beat)
 
 
 def laces(cv, t, u):
@@ -477,7 +489,7 @@ T["S20"] = [S("card", custom=water_fact)] * 3
 T["S21"] = [S("food_6", custom=ray_count, cast=[R_(900, 1010, 1.25, f=1, prop=None, e="determined")], no_text=()),
             S("food_6", custom=ray_count, c=cam((1.25, 1400, 560), (1.3, 1400, 560)))]
 T["S22"] = [S("atrium_n1", custom=skylight_rain, c=cam((1.3, 960, 200), (1.38, 960, 160))),
-            S("roof_rain", c=PUSH)]
+            S("roof_rain", cast=[E(1100, 1010, 1.25, f=-1, e="determined", armR=(165, -35))], c=PUSH)]
 T["S24"] = [S("roof_day", cast=[H(360, 1010, 1.2, e="happy", f=1), Y(160, 1010, 1.15, f=1)], c=cam((1.0, 960, 540),
                                                                                                  (1.06, 1000, 540))),
             S("roof_day", c=cam((1.0, 960, 450), (1.05, 960, 430)))]
@@ -607,7 +619,10 @@ T["S76"] = [S("roof_h", cast=[Y(760, 1000, 1.15, f=1, e="determined", armR=(170,
             S("roof_h", cast=[Y(1100, 1000, 1.2, f=-1, e="happy")])]
 T["S77"] = [S("roof_h", cast=[E(1180, 1000, 1.1, f=1, e="determined", armR=(160, -40), armL=(160, 30))],
               late=mirror_flash),
-            S("roof_day", c=cam((1.3, 1500, 200), (1.4, 1500, 160)))]
+            S("roof_h", cast=[E(1500, 1010, 1.25, f=0, back=True, armR=(170, 40))],
+              late=lambda cv, t, u: (int(t * 3) % 2 == 0) and cv.soft([("ellipse", 1580, 640, 60, 60)], "#FFFFFF",
+                                                                    blur=16, alpha=0.8, add=True),
+              c=cam((1.1, 1300, 520), (1.16, 1300, 500)))]
 T["S78"] = [S("entr_n22", fx=[("glass_faces", {}), ("crack", dict(x=980, y=420, grow=0.7))]),
             S("entr_n22", fx=[("glass_faces", dict(y=560, k=1.1)), ("crack", dict(x=980, y=420, grow=0.8))],
               c=cam((1.1, 960, 520), (1.16, 960, 520)))]
@@ -628,7 +643,8 @@ T["S85"] = [S("sec_24", cast=[E(960, 980, 1.2, a="lie", e="happy", f=1)],
               late=lambda cv, t, u: M.torch_prop(cv, LN, 1000, 940, -30, 1.0, True, 300), c=PUSH),
             S("sec_24", cast=[E(960, 980, 1.4, a="lie", e="happy", f=1)], c=cam((1.25, 960, 860), (1.3, 960, 860)))]
 T["S86"] = [S("card", custom=map_board(0, True)), S("card", custom=map_board(0, True), c=cam((1.1, 960, 540), (1.16, 960, 540)))]
-T["S87"] = [S("ramp_n", c=PUSH), S("ramp_n", cast=[H(960, 1020, 1.3, e="fear", f=0, back=True, prop="torch")])]
+T["S87"] = [S("ramp_n", cast=[H(560, 1030, 1.0, f=1, e="fear", prop="torch"), E(380, 1030, 0.9, f=1, e="fear")],
+              c=PUSH), S("ramp_n", cast=[H(960, 1020, 1.3, e="fear", f=0, back=True, prop="torch")])]
 T["S88"] = [S("ramp_n", custom=push_car, cast=[H(800, 1020, 1.2, a="walk", f=1, e="exhausted", lean=-20, armL=(90, -10),
                                                  armR=(90, 10)), E(620, 1020, 1.0, a="walk", f=1, lean=-20)]),
             S("ramp_n", custom=push_car, c=cam((1.15, 1100, 760), (1.2, 1150, 760)))]
@@ -700,7 +716,10 @@ def build(sid):
             spec = choice_spec(sid, a, b)[1]
         elif specs:
             spec = dict(specs[min(i, len(specs) - 1)])
-            if i >= len(specs):      # extra timed part: tighter camera on the last set-up
+            if i >= len(specs) and s["type"] == "choice":   # never crop the choice cards (watch fix 31)
+                a, b = ILL.get(sid, (None, None))
+                spec = choice_spec(sid, a, b)[1]
+            elif i >= len(specs):      # extra timed part: tighter camera on the last set-up
                 a_, b_ = spec.get("cam") or PUSH
                 spec["cam"] = ((b_[0] + 0.1, b_[1], b_[2]), (b_[0] + 0.16, b_[1], b_[2]))
         else:

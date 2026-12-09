@@ -20,6 +20,7 @@ PROJ = os.path.join(HERE, "../../01_PROJECTS", PROJ_DIR)
 R = os.path.join(PROJ, "renders")
 EX = os.path.join(PROJ, "12_Exports")
 MIXD = os.path.join(PROJ, "10_Audio", "mix")
+OUTV = os.environ.get("OUTV", "1")   # output version: new cuts get a new number, never overwrite
 
 
 def latest(sid):
@@ -57,7 +58,7 @@ def loudnorm():
 
 def video_concat():
     timed = json.load(open(os.path.join(PROJ, TIMED_F)))
-    out = os.path.join(R, f"{PFX}_picture_v1.mp4")
+    out = os.path.join(R, f"{PFX}_picture_v{OUTV}.mp4")
     lst = out + ".txt"
     with open(lst, "w") as fh:
         for s in timed["scenes"]:
@@ -71,10 +72,10 @@ def export(kind):
     os.makedirs(EX, exist_ok=True)
     pic, mix = video_concat(), loudnorm()
     if kind == "review":
-        out = os.path.join(EX, f"{OUTN}_REVIEW_720p_v1.mp4")
+        out = os.path.join(EX, f"{OUTN}_REVIEW_720p_v{OUTV}.mp4")
         v = ["-vf", "scale=1280:720:flags=lanczos", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23"]
     else:
-        out = os.path.join(EX, f"{OUTN}_MASTER_1080p_v1.mp4")
+        out = os.path.join(EX, f"{OUTN}_MASTER_1080p_v{OUTV}.mp4")
         v = ["-c:v", "libx264", "-profile:v", "high", "-preset", "slow", "-crf", "18"]
     if os.path.exists(out):
         raise SystemExit(f"{out} exists (versioned files are never overwritten)")
