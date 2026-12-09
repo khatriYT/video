@@ -89,7 +89,7 @@
   }
  },
  "next_video": {
-  "status": "GATE 2: review cut sent 2026-12-09, waiting for owner approval",
+  "status": "FINAL delivered 2026-12-09 (Gate 2 approved by owner)",
   "folder": "01_PROJECTS/zombie_castle_s1e2",
   "title": "Zombie Outbreak: 30 Days Trapped in a Medieval Castle (ANIMATED)",
   "files": {
@@ -131,6 +131,13 @@
     "3 sfx skipped"
    ]
   },
-  "after_gate2": "EP=castle python3 assemble_museum.py master; chapters; thumbnails"
+  "final": {
+   "upload": "12_Exports/castle_s1e2_UPLOAD_1080p_v2.mp4 (1.2 GB, in LFS, 11 Mbps)",
+   "master_spec_crf18": "castle_s1e2_MASTER_1080p_v2.mp4 4.7 GB, not in git",
+   "audio": "-14.2 LUFS, TP -1.8 dBTP (v1 files were -0.9 TP: superseded)",
+   "thumbs": "13_Thumbnails/thumb_A_200_outside_v1, B_124m_deep_v1, C_last_way_out_v1",
+   "upload_text": "14_Delivery/castle_s1e2_UPLOAD_TEXT_v1.md",
+   "chapters": "14_Delivery/castle_s1e2_CHAPTERS_v1.txt"
+  }
  }
 }
