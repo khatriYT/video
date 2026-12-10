@@ -93,8 +93,8 @@ def export(kind):
     pin = ["-f", "concat", "-safe", "0", "-i", pic] if lean else ["-i", pic]
     if kind == "upload":       # 1080p H.264 at a YouTube-friendly ~10 Mbps, straight from the shots
         out = os.path.join(EX, f"{OUTN}_UPLOAD_1080p_v{OUTV}.mp4")
-        v = ["-c:v", "libx264", "-profile:v", "high", "-preset", "slow", "-crf", "19", "-maxrate", "12M",
-             "-bufsize", "24M", "-g", "48", "-bf", "2"]
+        v = ["-c:v", "libx264", "-profile:v", "high", "-preset", "slow", "-crf", "20", "-maxrate", "8M",
+             "-bufsize", "16M", "-g", "48", "-bf", "2"]
     elif kind == "light":
         out = os.path.join(EX, f"{OUTN}_REVIEW_480p_light_v{OUTV}.mp4")
         v = ["-vf", "scale=854:480:flags=lanczos", "-c:v", "libx264", "-preset", "veryfast", "-crf", "30"]

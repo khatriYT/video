@@ -23,8 +23,8 @@ EPISODES = {"museum": ("zombie_museum_s1e1", "museum_scenes_timed_v2.json", "sce
             "mall": ("zombie_mall_s1e3", "mall_scenes_timed_v2.json", "scenes_mall"),
             "airport": ("zombie_airport_s1e4", "airport_scenes_timed_v1.json", "scenes_airport")}
 EP = os.environ.get("EP", "museum")
-GRAIN_K = 0.4 if EP == "airport" else 1.0
-SHOT_CRF = "17" if EP == "airport" else "14"
+GRAIN_K = 0.25 if EP == "airport" else 1.0
+SHOT_CRF = "20" if EP == "airport" else "14"
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../01_PROJECTS", EPISODES[EP][0])
 RENDERS = os.path.join(ROOT, "renders")
 PLATES = os.path.join(RENDERS, "plates")

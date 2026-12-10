@@ -342,12 +342,12 @@ GLASS = lambda **kw: (lambda cv, t, u: FX["glass_wall"](cv, t, u, tape=False, **
 T["S01"] = [S("black", custom=GLASS(), c=cam((1.0, 960, 540), (1.07, 960, 520))),
             S("g29n", custom=dead_at_glass(7, 1.25, 700), cast=four(1045, 1.2, "fear", back=True, x0=520, dx=290),
               c=cam((1.0, 960, 560), (1.05, 960, 540)))]
-T["S02"] = [S("ap_wide_n", c=cam((1.0, 960, 540), (1.12, 1500, 420))),
+T["S02"] = [S("ap_run_n", c=cam((1.0, 960, 540), (1.12, 1500, 420))),
             S("black", custom=lambda cv, t, u: FX["radio"](cv, t, u, off=True), c=PUSH)]
 T["S03"] = [S("ops29t", cast=[H(900, 1040, 1.2, f=1, back=True, e="fear"), I(1120, 1030, 1.2, f=1, back=True),
                               O(700, 1045, 1.25, f=1, back=True), Zo(1320, 1040, 0.95, f=1, back=True)],
               fx=[("torch", dict(x=700, y=700, ang=-30, length=600, s=0.8))], c=cam((1.0, 960, 540), (1.08, 1300, 480))),
-            S("ap_twr_dusk", c=cam((1.0, 1100, 700), (1.25, 1100, 560)), shake=1)]
+            S("ap_twr_dusk", c=cam((1.0, 1100, 600), (1.25, 1100, 420)), shake=1)]
 T["S04"] = [S("dep", fx=[("shoppers", dict(n=8, y=1010, k=0.78))],
               cast=[H(260, 1020, 1.15, a="walk", f=1, dx=110, e="happy")], c=cam((1.0, 960, 540), (1.06, 900, 560)))]
 T["S05"] = [S("dep", custom=lambda cv, t, u: FX["board_flip"](cv, t, u), c=cam((1.5, 960, 300), (1.6, 960, 300)), twos=False),
@@ -390,7 +390,7 @@ T["S13"] = [S("g0e", custom=wander_glass(7, 600, 0.42), c=PUSH),
             S("g0e", custom=wander_glass(6, 600, 0.42), cast=four(1045, 1.1, "fear", back=True), c=PUSH)]
 T["S14"] = [S("g1", cast=[O(700, 1040, 1.15, a="walk", f=1, dx=60, armL=(80, 10), armR=(90, 0)),
                           H(1100, 1045, 1.1, f=-1, e="determined"), I(1450, 1035, 1.1, f=-1), Zo(300, 1040, 0.86, f=1)]),
-            S("g1", c=cam((1.5, 850, 430), (1.6, 850, 430))),
+            S("g1", c=cam((1.35, 700, 470), (1.45, 720, 470))),
             S("g1", cast=[Zo(760, 1000, 0.9, a="sit", f=1, e="sad"), H(1100, 1040, 1.15, f=-1)], c=PUSH)]
 T["S15"] = [S("g1", cast=[O(260, 1030, 1.2, f=1, prop="marker", armR=(60, -20)), four(1040, 1.0)[0],
                           four(1040, 1.0)[1]], c=PUSH),
@@ -410,7 +410,7 @@ T["S18"] = [S("g1n", cast=[Zo(900, 900, 0.86, a="lie", e="exhausted"), O(1260, 1
 T["S19"] = [S("g2", cast=[I(500, 1035, 1.1, f=1), O(900, 1040, 1.15, a="walk", f=1, dx=80), Zo(1300, 1000, 0.86,
                                                                                              a="sit", f=-1)], c=PUSH),
             S("g2", cast=[H(960, 1045, 1.25, f=1, e="neutral")], c=cam((1.1, 960, 560), (1.15, 960, 560)))]
-T["S20"] = [S("card", custom=nasseri_fact, stamp_x=1600, stamp_y=300)] * 4
+T["S20"] = [S("card", custom=nasseri_fact, stamp_x=480, stamp_y=280)] * 4
 T["S21"] = [S("g2", cast=[I(260, 1030, 1.2, f=1, prop="marker", armR=(130, -20)), H(700, 1040, 1.1, f=-1),
                           O(950, 1035, 1.15, f=-1), Zo(1180, 1040, 0.86, f=-1)], c=PUSH),
             S("g2", cast=[O(800, 1040, 1.2, f=-1, e="happy", head=10), Zo(1050, 1040, 0.9, f=-1, e="happy")]),
@@ -611,7 +611,7 @@ T["S85"] = [S("black", custom=lambda cv, t, u: FX["map"](cv, t, u, "lamp"), c=PU
             S("ops27", cast=[I(960, 1030, 1.25, f=1, prop="marker", armR=(150, -20)), H(1300, 1040, 1.1, f=-1)], c=PUSH)]
 T["S86"] = [S("card", custom=lamp_fact, stamp_x=1600, stamp_y=250)] * 4
 T["S87"] = [S("ap_twr_dusk", c=cam((1.0, 1100, 700), (1.08, 1100, 640))),
-            S("ap_twr_dusk", c=cam((2.2, 1100, 420), (2.35, 1100, 400)))]
+            S("ap_twr_dusk", c=cam((1.9, 1100, 330), (2.05, 1100, 320)))]
 T["S88"] = [S("black", custom=lambda cv, t, u: FX["map"](cv, t, u, "stairs"), c=PUSH),
             S("ops27", cast=four(1040, 1.05, "determined", back=True), c=PUSH)]
 T["S89"] = [S("cor_n23", cast=[H(700, 1040, 1.15, a="creep", f=1, dx=60, prop="torch"), O(1000, 1040, 1.15, a="creep",

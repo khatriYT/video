@@ -787,9 +787,11 @@ def build_all():
     mixR = narr + musR + sfx
     mix = np.stack([mixL, mixR], axis=1)
     mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.89
-    for name, x in (("narration", narr), ("music", music), ("sfx", sfx)):
+    lean = EP == "airport"      # low disk: no stems, 16-bit premix (peak is 0.89, so no clipping)
+    for name, x in (() if lean else (("narration", narr), ("music", music), ("sfx", sfx))):
         sf.write(os.path.join(out, f"{PFX}_{name}_v{v}.wav"), norm(x, 0.89).astype(np.float32), SR)
-    sf.write(os.path.join(out, f"{PFX}_premix_v{v}.wav"), mix.astype(np.float32), SR)
+    sf.write(os.path.join(out, f"{PFX}_premix_v{v}.wav"), mix.astype(np.float32), SR,
+             subtype="PCM_16" if lean else None)
     ex = os.path.join(PROJ, "12_Exports")
     os.makedirs(ex, exist_ok=True)
     cap = {"museum": "museum_s1e1", "castle": "castle_s1e2", "mall": "mall_s1e3", "airport": "airport_s1e4"}[EP]

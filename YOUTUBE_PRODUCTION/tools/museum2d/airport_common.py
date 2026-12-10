@@ -35,7 +35,7 @@ for key, sky, view, kw in (("ap_g2", "day", "gate2", {}), ("ap_g2_dawn", "dawn",
                            ("ap_run_blk", "day", "runway", {"blocked": True}), ("ap_run_clr", "day", "runway", {"blocked": False}),
                            ("ap_run_eve", "evening", "runway", {"blocked": True}),
                            ("ap_run_dawn", "dawn", "runway", {"blocked": False}), ("ap_twr_dusk", "dusk", "tower", {"dead_tower": True}),
-                           ("ap_roof", "day", "roof", {}), ("ap_roof_dawn", "dawn", "roof", {}), ("ap_wide_n", "night", "wide", {})):
+                           ("ap_roof", "day", "roof", {}), ("ap_roof_dawn", "dawn", "roof", {}), ("ap_wide_n", "night", "wide", {}), ("ap_run_n", "night", "runway", {"blocked": False})):
     reg(key, (lambda sky=sky, view=view, kw=kw: lambda: A.plate_apron(sky, view, **kw))(), A.LIGHTS[sky],
         sky in ("night", "evening", "dusk"))
 for key, d, night, kw in (("ops1", 1, False, {}), ("ops7", 7, False, {}), ("ops21", 21, False, {}),

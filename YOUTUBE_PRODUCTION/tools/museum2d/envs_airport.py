@@ -349,7 +349,7 @@ def plate_apron(sky="day", view="gate2", blocked=True, dead_tower=False):
         cv.vgrad(SKY[sky], 0, 1080)
         if sky == "dusk":
             cv.soft([("ellipse", 400, 900, 500, 260)], "#FF9A70", blur=80, alpha=0.6, add=True)
-        tower(cv, L, 1100, 1300, 1.9, lit=False, dead=dead_tower, night=night)
+        tower(cv, L, 1100, 1220, 1.35, lit=False, dead=dead_tower, night=night)
         cv.flat([("rrect", 0, 940, 1920, 1080, 0)], "#2E2C38" if night else "#5A5A66")
         cv.paint([("rrect", 0, 900, 700, 1080, 0)], "#3A3A48" if night else "#8A8680", L, outline=3)
         for i in range(6):
