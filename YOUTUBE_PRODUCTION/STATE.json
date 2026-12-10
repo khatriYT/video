@@ -1,6 +1,6 @@
 {
  "_read_me_first": "Compact project state. Read this file instead of re-reading code/docs. Update it after each step.",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "repo": {
   "name": "khatriYT/video",
   "branch": "ccr-82bff6bd-fiyrgo",
@@ -160,7 +160,16 @@
   "title": "Zombie Outbreak: 30 Days Trapped in an Airport (ANIMATED)",
   "folder": "01_PROJECTS/zombie_airport_s1e4",
   "owner_instruction_2026-12-09": "owner going to sleep: make the next video end to end, no approval stops, deliver final + thumbnail + title",
-  "status": "script v1 built (106 scenes, 2052 words, est 15:17); facts F1-F6 by web search (source pages blocked here); TTS running; rig_mall has ines/omar/zoe",
-  "code": "tools/museum2d/script_airport.py, tts_airport.py; next: envs_airport.py, airport_common.py, scenes_airport.py, EP=airport"
+  "status": "FINAL (built overnight with no approval stops, as the owner asked). Upload file ready.",
+  "code": "tools/museum2d: script_airport, tts_airport, envs_airport, airport_common, scenes_airport, thumbs_airport (EP=airport)",
+  "final": {
+   "upload": "01_PROJECTS/zombie_airport_s1e4/12_Exports/airport_s1e4_UPLOAD_1080p_v3.mp4 (LFS, 1080p24, 14:32, 6.2 Mbps, -14.6 LUFS, -1.3 dBTP)",
+   "phone_review": "12_Exports/airport_s1e4_REVIEW_480p_light_v3.mp4",
+   "thumbnail": "13_Thumbnails/thumb_A_green_land_v3.png (alts thumb_B_12_hours_v1, thumb_C_400_outside_v1)",
+   "upload_text": "14_Delivery/airport_s1e4_UPLOAD_TEXT_v1.md + airport_s1e4_CHAPTERS_v1.txt; captions 12_Exports/airport_s1e4_captions_v1.srt",
+   "qc": "12_Exports/airport_s1e4_QC_v2.md all pass; watch pass log in VISUAL_BIBLE_v1.md section 6",
+   "lean_mode": "disk ~1 GB free: no 1080p master, no scene clips, no audio stems; upload v1/v2 superseded (untracked, gitignored)",
+   "rebuild": "EP=airport python3 episode.py render S01..S106; EP=airport OUTV=N ATRIM=-0.4 python3 assemble_museum.py upload"
+  }
  }
 }

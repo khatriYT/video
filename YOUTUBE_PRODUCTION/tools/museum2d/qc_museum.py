@@ -47,6 +47,9 @@ def main():
         shots = episode.build_scene(sid)
         clip = os.path.join(RENDERS, f"{sid}_v{episode.ver(sid)}.mp4")
         d = dur(clip) if os.path.exists(clip) else -1
+        if d < 0 and EP == "airport":   # lean mode: no scene clips, so sum the scene's shot files
+            fs = [os.path.join(RENDERS, "shots", f"{x.name}_v{episode.ver(sid)}.mp4") for x in shots]
+            d = sum(dur(f) for f in fs) if all(os.path.exists(f) for f in fs) else -1
         if d < 0:
             fails.append(f"{sid}: clip missing")
         elif abs(d - s["dur"]) > 0.1:
