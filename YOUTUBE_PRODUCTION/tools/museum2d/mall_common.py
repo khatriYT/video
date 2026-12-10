@@ -31,6 +31,7 @@ TOY = ("#D8D0C0", [(960, 40, 1000, "#FFF4DC", 0.45)])
 FOOD_DARK = ("#4A4868", [(960, 600, 700, "#FFC870", 0.45)])
 CARD = ("#9A9AB0", [(960, 540, 900, "#FFE0B0", 0.3)])
 NIGHTS = set()
+EXTRA_PROPS = {}
 
 
 def _p(fn, light, night=False, name=None):
@@ -364,6 +365,8 @@ def make_shot(sid, sh, spec, idx, nshots):
                 pan(cv, L, J["haR"], k)
             elif prop == "rc":
                 rc_car(cv, L, J["haR"][0], J["haR"][1] + 10 * k, k * 0.8)
+            elif prop in EXTRA_PROPS:          # later episodes register their own hand props here
+                EXTRA_PROPS[prop](cv, L, J, k, facing or 1, t)
         if late:
             late(cv, t, u)
     on = [o for o in s["onscreen"] if o != "REAL" and not o.startswith(("A: ", "B: "))]

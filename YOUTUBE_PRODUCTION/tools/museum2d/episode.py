@@ -122,7 +122,7 @@ def render_scenes(sids, preview=False, procs=4):
     with mp.get_context("fork").Pool(procs) as pool:
         for out, dt in pool.imap_unordered(_render_one, jobs):
             print("shot", os.path.basename(out), round(dt, 1), "s", flush=True)
-    if preview:
+    if preview or EP == "airport":     # airport: lean disk mode, no scene copies (assemble reads the shots directly)
         return
     for sid in sids:
         paths = [os.path.join(SHOTS, f"{sh.name}_v{ver(sid)}.mp4") for sh in build_scene(sid)]

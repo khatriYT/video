@@ -15,7 +15,8 @@ EP = os.environ.get("EP", "museum")
 PROJ_DIR, TIMED_F, PFX, OUTN = {"museum": ("zombie_museum_s1e1", "museum_scenes_timed_v2.json", "museum", "museum_s1e1"),
                                 "castle": ("zombie_castle_s1e2", "castle_scenes_timed_v1.json", "castle",
                                            "castle_s1e2"),
-                                "mall": ("zombie_mall_s1e3", "mall_scenes_timed_v2.json", "mall", "mall_s1e3")}[EP]
+                                "mall": ("zombie_mall_s1e3", "mall_scenes_timed_v2.json", "mall", "mall_s1e3"),
+                                "airport": ("zombie_airport_s1e4", "airport_scenes_timed_v1.json", "airport", "airport_s1e4")}[EP]
 PROJ = os.path.join(HERE, "../../01_PROJECTS", PROJ_DIR)
 R = os.path.join(PROJ, "renders")
 EX = os.path.join(PROJ, "12_Exports")
@@ -56,6 +57,23 @@ def loudnorm():
     return out
 
 
+def shot_list_file():
+    """Airport (lean disk): a concat list over the latest version of every shot, used directly as the input."""
+    timed = json.load(open(os.path.join(PROJ, TIMED_F)))
+    sh = os.path.join(R, "shots")
+    have = os.listdir(sh)
+    lst = os.path.join(R, f"{PFX}_shots_v{OUTV}.txt")
+    with open(lst, "w") as fh:
+        for s in timed["scenes"]:
+            for e in s["shot_list"]:
+                vs = [f for f in have if re.fullmatch(rf"{re.escape(e['id'])}_v(\d+)\.mp4", f)]
+                if not vs:
+                    raise SystemExit(f"missing shot {e['id']}")
+                best = max(vs, key=lambda f: int(re.findall(r"_v(\d+)\.mp4", f)[0]))
+                fh.write(f"file '{os.path.join(os.path.abspath(sh), best)}'\n")
+    return lst
+
+
 def video_concat():
     timed = json.load(open(os.path.join(PROJ, TIMED_F)))
     out = os.path.join(R, f"{PFX}_picture_v{OUTV}.mp4")
@@ -70,8 +88,17 @@ def video_concat():
 
 def export(kind):
     os.makedirs(EX, exist_ok=True)
-    pic, mix = video_concat(), loudnorm()
-    if kind == "review":
+    lean = EP == "airport"
+    pic, mix = (shot_list_file() if lean else video_concat()), loudnorm()
+    pin = ["-f", "concat", "-safe", "0", "-i", pic] if lean else ["-i", pic]
+    if kind == "upload":       # 1080p H.264 at a YouTube-friendly ~10 Mbps, straight from the shots
+        out = os.path.join(EX, f"{OUTN}_UPLOAD_1080p_v{OUTV}.mp4")
+        v = ["-c:v", "libx264", "-profile:v", "high", "-preset", "slow", "-crf", "19", "-maxrate", "12M",
+             "-bufsize", "24M", "-g", "48", "-bf", "2"]
+    elif kind == "light":
+        out = os.path.join(EX, f"{OUTN}_REVIEW_480p_light_v{OUTV}.mp4")
+        v = ["-vf", "scale=854:480:flags=lanczos", "-c:v", "libx264", "-preset", "veryfast", "-crf", "30"]
+    elif kind == "review":
         out = os.path.join(EX, f"{OUTN}_REVIEW_720p_v{OUTV}.mp4")
         v = ["-vf", "scale=1280:720:flags=lanczos", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23"]
     else:
@@ -79,7 +106,7 @@ def export(kind):
         v = ["-c:v", "libx264", "-profile:v", "high", "-preset", "slow", "-crf", "18"]
     if os.path.exists(out):
         raise SystemExit(f"{out} exists (versioned files are never overwritten)")
-    run(["ffmpeg", "-hide_banner", "-i", pic, "-i", mix, "-map", "0:v", "-map", "1:a", *v, "-pix_fmt", "yuv420p",
+    run(["ffmpeg", "-hide_banner", *pin, "-i", mix, "-map", "0:v", "-map", "1:a", *v, "-pix_fmt", "yuv420p",
          "-r", "24", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out])
     print(out)
 

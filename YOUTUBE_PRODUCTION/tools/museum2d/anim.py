@@ -20,8 +20,11 @@ W, H = 1920, 1080
 # EP=castle selects the castle episode; default is the museum episode
 EPISODES = {"museum": ("zombie_museum_s1e1", "museum_scenes_timed_v2.json", "scenes_museum"),
             "castle": ("zombie_castle_s1e2", "castle_scenes_timed_v1.json", "scenes_castle"),
-            "mall": ("zombie_mall_s1e3", "mall_scenes_timed_v2.json", "scenes_mall")}
+            "mall": ("zombie_mall_s1e3", "mall_scenes_timed_v2.json", "scenes_mall"),
+            "airport": ("zombie_airport_s1e4", "airport_scenes_timed_v1.json", "scenes_airport")}
 EP = os.environ.get("EP", "museum")
+GRAIN_K = 0.4 if EP == "airport" else 1.0
+SHOT_CRF = "17" if EP == "airport" else "14"
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../01_PROJECTS", EPISODES[EP][0])
 RENDERS = os.path.join(ROOT, "renders")
 PLATES = os.path.join(RENDERS, "plates")
@@ -161,7 +164,7 @@ class Shot:
 def plate_image(shot):
     os.makedirs(PLATES, exist_ok=True)
     here = os.path.dirname(os.path.abspath(__file__))
-    src = b"".join(open(os.path.join(here, f), "rb").read() for f in ("envs.py", "envs_castle.py", "envs_mall.py",
+    src = b"".join(open(os.path.join(here, f), "rb").read() for f in ("envs.py", "envs_castle.py", "envs_mall.py", "envs_airport.py",
                                                                          "rig.py", "rig_mall.py")
                    if os.path.exists(os.path.join(here, f)))
     ver = hashlib.md5(src).hexdigest()[:6]     # any change to the plate code gives fresh plates; old ones are left alone
@@ -194,7 +197,7 @@ def render_shot(shot, out_path, preview_every=0, scale=1.0):
     tmp = out_path + ".part.mp4"
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s",
                            f"{ow}x{oh}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf",
-                           "14", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+                           SHOT_CRF, "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     cache_key, cache = None, None
     ov_cache = [object(), None]
     rng = np.random.default_rng(int(hashlib.md5(shot.name.encode()).hexdigest()[:8], 16))
@@ -230,7 +233,7 @@ def render_shot(shot, out_path, preview_every=0, scale=1.0):
             im = im.convert("RGB")
         a = np.asarray(im, np.float32) / 255
         a = a * vignette_mask(shot.vignette)
-        g = rng.normal(0, shot.grain, (H // 2, W // 2, 1)).astype(np.float32).repeat(2, 0).repeat(2, 1)
+        g = rng.normal(0, shot.grain * GRAIN_K, (H // 2, W // 2, 1)).astype(np.float32).repeat(2, 0).repeat(2, 1)
         a = np.clip(a + g * (0.6 + 0.4 * a), 0, 1)
         out = Image.fromarray((a * 255).astype(np.uint8))
         if scale != 1.0:

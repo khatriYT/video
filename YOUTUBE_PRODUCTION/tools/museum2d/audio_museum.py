@@ -18,7 +18,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 EP = os.environ.get("EP", "museum")
 _CFG = {"museum": ("zombie_museum_s1e1", "museum_scenes_timed_v2.json", "museum"),
         "castle": ("zombie_castle_s1e2", "castle_scenes_timed_v1.json", "castle"),
-        "mall": ("zombie_mall_s1e3", "mall_scenes_timed_v2.json", "mall")}[EP]
+        "mall": ("zombie_mall_s1e3", "mall_scenes_timed_v2.json", "mall"),
+        "airport": ("zombie_airport_s1e4", "airport_scenes_timed_v1.json", "airport")}[EP]
 PROJ = os.path.join(HERE, "../../01_PROJECTS", _CFG[0])
 PFX = _CFG[2]
 SR = 48000
@@ -296,7 +297,7 @@ def cue_Z9(d, loop=False):     # cliffhanger (dark) / end-screen loop (calm them
 
 def cue(name, d):
     n = name.lower()
-    if EP == "mall":
+    if EP in ("mall", "airport"):
         n = MALL_MUSIC.get(n[:2], n).lower()
     if n.startswith("z1"):
         return cue_Z1(d) if "hit" not in n else np.concatenate([stinger(min(d, 2.5)), np.zeros(max(0, int((d - 2.5) * SR)))])
@@ -626,10 +627,38 @@ MALL_ALIAS = {"birds": "soft shimmer", "button": "lamp click", "can clink": "mug
 # mall music labels -> the shared original cues (mood, not number, decides)
 MALL_MUSIC = {"z1": "Z1", "z2": "Z7", "z3": "Z1 hit", "z4": "Z4", "z5": "Z5", "z6": "Z9", "z7": "Z1", "z8": "Z6 sad",
               "z9": "Z8"}
-if EP == "mall":
+if EP in ("mall", "airport"):
     ALIAS.update(MALL_ALIAS)
 SFX_GAIN = {"alarm bells": 0.35, "rotor roar": 0.5, "rotor": 0.45, "groans rising": 0.6, "heroic sting": 0.5,
             "title hit": 0.8, "stinger": 0.7, "heavy breathing": 0.4, "lantern hiss": 0.4, "wind": 0.5}
+
+# airport episode: three new original generators
+def _chime():
+    t = np.arange(int(1.6 * SR)) / SR
+    out = np.zeros_like(t)
+    for st, f in ((0.0, 784.0), (0.45, 622.3)):
+        tt = np.clip(t - st, 0, None)
+        env = (t >= st) * np.exp(-tt * 2.6)
+        out += env * (np.sin(2 * np.pi * f * tt) + 0.35 * np.sin(2 * np.pi * 2 * f * tt) + 0.12 * np.sin(2 * np.pi * 3 * f * tt))
+    return out * 0.5
+
+
+def _jet(d, loud):
+    n = int(d * SR)
+    rng = np.random.default_rng(14 if loud else 27)
+    w = rng.normal(0, 1, n)
+    k = 24 if loud else 60                     # moving-average low-pass: far = duller
+    lo = np.convolve(w, np.ones(k) / k, mode="same")
+    t = np.arange(n) / SR
+    whine = 0.08 * np.sin(2 * np.pi * (1800 + 400 * t / d) * t) if loud else 0
+    env = np.sin(np.pi * np.clip(t / d, 0, 1)) ** (1.2 if loud else 2.0)
+    return (lo * 6 + whine) * env
+
+
+SFX["announcement chime"] = _chime
+SFX["jet far"] = lambda: _jet(5.0, False)
+SFX["jet loud"] = lambda: _jet(4.0, True)
+SFX_GAIN.update({"jet far": 0.35, "jet loud": 0.55, "announcement chime": 0.5})
 
 
 def sfx_track():
@@ -763,7 +792,7 @@ def build_all():
     sf.write(os.path.join(out, f"{PFX}_premix_v{v}.wav"), mix.astype(np.float32), SR)
     ex = os.path.join(PROJ, "12_Exports")
     os.makedirs(ex, exist_ok=True)
-    cap = {"museum": "museum_s1e1", "castle": "castle_s1e2", "mall": "mall_s1e3"}[EP]
+    cap = {"museum": "museum_s1e1", "castle": "castle_s1e2", "mall": "mall_s1e3", "airport": "airport_s1e4"}[EP]
     cv_ = next_version(ex, cap + "_captions_v{}.srt")
     open(os.path.join(ex, f"{cap}_captions_v{cv_}.srt"), "w").write(captions())
     open(os.path.join(out, f"sfx_placement_v{v}.txt"), "w").write("\n".join(log))

@@ -16,9 +16,9 @@ import episode
 from anim import EP, EPISODES, RENDERS
 import importlib
 importlib.import_module(EPISODES[EP][2])
-SRC_JSON = {"museum": "museum_scenes.json", "castle": "castle_scenes_v6.json", "mall": "mall_scenes_v2.json"}[EP]
-NAME = {"museum": "museum_s1e1", "castle": "castle_s1e2", "mall": "mall_s1e3"}[EP]
-TAG = {"museum": "S1E1 (museum)", "castle": "S1E2 (castle)", "mall": "S1E3 (mall)"}[EP]
+SRC_JSON = {"museum": "museum_scenes.json", "castle": "castle_scenes_v6.json", "mall": "mall_scenes_v2.json", "airport": "airport_scenes_v1.json"}[EP]
+NAME = {"museum": "museum_s1e1", "castle": "castle_s1e2", "mall": "mall_s1e3", "airport": "airport_s1e4"}[EP]
+TAG = {"museum": "S1E1 (museum)", "castle": "S1E2 (castle)", "mall": "S1E3 (mall)", "airport": "S1E4 (airport)"}[EP]
 
 PROJ = episode.ROOT
 EX = os.path.join(PROJ, "12_Exports")
@@ -65,7 +65,7 @@ def main():
             fails.append(f"{sid}: choice scene without 2 s hold")
         rows.append((sid, s["type"], s["day"], s["hud"], d, len(shots), stamps, texts))
     # loudness
-    mixes = sorted(f for f in os.listdir(os.path.join(PROJ, "10_Audio", "mix")) if f.startswith(("museum_mix_v", "castle_mix_v", "mall_mix_v")))
+    mixes = sorted(f for f in os.listdir(os.path.join(PROJ, "10_Audio", "mix")) if f.startswith(("museum_mix_v", "castle_mix_v", "mall_mix_v", "airport_mix_v")))
     loud = "not measured (no loudness-normalised mix yet)"
     if mixes:
         p = subprocess.run(["ffmpeg", "-hide_banner", "-i", os.path.join(PROJ, "10_Audio", "mix", mixes[-1]), "-af",
