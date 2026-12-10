@@ -33,7 +33,7 @@ SUB_Y = 905                    # subtitle block bottom (spec: no text below y 91
 
 
 def load():
-    s = json.load(open(os.path.join(PROJ, "wb_script_v1.json")))
+    s = json.load(open(os.path.join(PROJ, "wb_script_v2.json")))
     durs = json.load(open(os.path.join(PROJ, "10_Audio/lines_v1/durations_v1.json")))
     return s, durs
 

@@ -1,5 +1,5 @@
 """Wrong Body S1E1: "I Woke Up as My School Bully". Original story, original characters.
-python3 script_wb.py -> 01_PROJECTS/wrong_body_s1e1/wb_script_v1.json
+python3 script_wb.py -> 01_PROJECTS/wrong_body_s1e1/wb_script_v2.json (v1 = first stand marks)
 
 Line = (speaker, mode, text[, opts]). mode: s = spoken, t = inner thought.
 opts: insert=<name> (full-frame 2D insert instead of the set), pose=<pose>, e=<expression>, who=[...] (on screen),
@@ -95,7 +95,7 @@ scene("S08", "flat", "table", "dawn", {O: "stove", M: "table"}, [
     (O, "s", "I already ate.", dict(e="happy")),
     (O, "t", "I haven't eaten. But she needs it more."),
 ])
-scene("S09", "flat", "door", "dawn", {D: "door", O: "table"}, [
+scene("S09", "flat", "door", "dawn", {D: "door", O: "doorin"}, [
     (D, "s", "I'm home.", dict(sfx="door", e="tired")),
     (D, "t", "Twelve-hour shift. My feet are on fire.", dict(e="tired")),
     (D, "t", "Wait. The dishes are done.", dict(e="confused")),
@@ -237,7 +237,7 @@ scene("S17", "flat", "couch", "day", {O: "couch"}, [
     (O, "t", "That's four hundred eighty dollars.", dict(e="shock")),
     (O, "t", "The lights stay on.", dict(e="happy")),
 ], music="rise", title="DAY 3")
-scene("S17b", "flat", "door", "day", {T: "door", O: "table"}, [
+scene("S17b", "flat", "door", "day", {T: "door", O: "doorin"}, [
     (T, "s", "Cole! Let's go. The mall. Same as always.", dict(e="smirk", sfx="knock")),
     (O, "t", "Same as always. Cole fills his pockets and walks out.", dict(e="worried")),
     (O, "s", "I'm not going, Trey.", dict(e="neutral")),
@@ -249,7 +249,7 @@ scene("S17b", "flat", "door", "day", {T: "door", O: "table"}, [
     (O, "t", "Sorry, Cole. I think your normal just changed.", dict(e="happy")),
 ])
 # ---------------------------------------------------------------- 7. mom
-scene("S18", "flat", "door", "dawn", {D: "door", O: "table"}, [
+scene("S18", "flat", "door", "dawn", {D: "door", O: "doorin"}, [
     (D, "s", "Cole. What is this?", dict(e="angry", insert="notice_paid", sfx="paper")),
     (D, "s", "Paid in full. One hundred eighty-six dollars.", dict(insert="notice_paid")),
     (D, "s", "Where did you get this money?", dict(e="angry")),
@@ -298,7 +298,7 @@ scene("S19", "shop", "counter", "day", {K: "counter", O: "aisle", M: "aisle2"}, 
     (O, "t", "Her old ones were two sizes too small. She never said a word.", dict(e="sad")),
 ], music="warm", title="DAY 5")
 # ---------------------------------------------------------------- 9. the turn
-scene("S20", "flat", "door", "night", {C: "door", O: "table"}, [
+scene("S20", "flat", "door", "night", {C: "door", O: "doorin"}, [
     (C, "s", "Price. We need to talk.", dict(sfx="knock", e="worried")),
     (O, "t", "My own face. Standing at Cole's door.", dict(e="shock")),
     (C, "s", "I found something in your comic folder. An old story about two kids who swap.", dict(e="worried")),
@@ -314,7 +314,7 @@ scene("S20", "flat", "door", "night", {C: "door", O: "table"}, [
     (O, "s", "Teach you what?", dict(e="confused")),
     (C, "s", "How to be him. The brother she sees now.", dict(e="cry")),
 ], music="tense", title="DAY 5, NIGHT")
-scene("S21", "flat", "door", "night", {C: "door", O: "table"}, [
+scene("S21", "flat", "door", "night", {C: "door", O: "doorin"}, [
     (O, "s", "Okay. Lesson one.", dict(e="happy")),
     (O, "s", "One egg. Half a bag of rice. And you share it.", dict(e="happy")),
     (C, "s", "That's it?", dict(e="confused")),
@@ -332,7 +332,7 @@ TITLE = "I Woke Up as My School Bully"
 if __name__ == "__main__":
     words = sum(len(l["text"].split()) for s in SC for l in s["lines"])
     n = sum(len(s["lines"]) for s in SC)
-    out = os.path.join(os.path.dirname(__file__), "..", "..", "01_PROJECTS", "wrong_body_s1e1", "wb_script_v1.json")
+    out = os.path.join(os.path.dirname(__file__), "..", "..", "01_PROJECTS", "wrong_body_s1e1", "wb_script_v2.json")
     if os.path.exists(out):
         raise SystemExit(f"{out} exists (never overwritten)")
     for i, sc in enumerate(SC, 1):
