@@ -190,5 +190,20 @@
    "v1": "same video, audio -15.0 LUFS (superseded)"
   },
   "part2_todo": "Part 2 promised 'Friday night': switch-back storm at the bus stop; answer 'what if one of us doesn't want to switch back'"
+ },
+ "short_1": {
+  "status": "FINAL v2 delivered 2026-12-10 (v1 superseded: mom hair cap crossed her eyes, bun clipped)",
+  "title": "My Mom's Lie Counter Was Always 0... Until Tonight #shorts",
+  "folder": "01_PROJECTS/short_lie_counter",
+  "format": "1080x1920 30fps 37.7s, -14.2 LUFS, -1.4 dBTP, 9.5 MB",
+  "code": "tools/shorts/lie_counter.py (tts|stills|render|timeline) + tools/shorts/audio_lc.py; reuses wrongbody cast_wb (SWEEP_SOFT=True) + wrong_body plates",
+  "files": {
+   "voices": "10_Audio/lines_v1/L01..L14_v1.wav",
+   "mix": "10_Audio/mix/lc_mix_v2.wav",
+   "export": "12_Exports/lie_counter_SHORT_v2.mp4",
+   "upload_text": "12_Exports/lie_counter_SHORT_UPLOAD_TEXT_v1.md"
+  },
+  "how_to_resume": "cd tools/shorts; OUTV=<next> JOBS=4 python3 lie_counter.py render (refuses to overwrite)",
+  "rig_note": "cast_wb.SWEEP_SOFT=True also fixes the self-crossing hair-cap polygon + adds sprite head-room; S1E1 renders untouched (flag off)"
  }
 }

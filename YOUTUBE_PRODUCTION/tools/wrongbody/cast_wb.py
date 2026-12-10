@@ -21,6 +21,7 @@ def shade(c, k):
 
 
 # body: height m, head (w, h) m, shoulders, hips, colours, hair style, extras
+SWEEP_SOFT = False   # Shorts set this True (soft sweep, hair-cap order fix, head-room); finished S1E1 renders use the originals
 CAST = {
     "big": dict(H=1.86, head=(0.30, 0.33), sh=0.50, hip=0.36, skin="#E7B089", top="#C8323A", top2="#F4F1EA",
                 legs="#3B3F4C", shoes="#F2F2F2", hair="#3A2A22", style="buzz", brows=1.4, scar=True, hood=True),
@@ -110,7 +111,7 @@ def draw_char(name, pose="idle", expr="neutral", mouth=0, blink=False):
     b = CAST[name]
     H = b["H"]
     wpx = int(max(1.6, H * 0.95) * PPM * SS)
-    hpx = int((H + 0.12) * PPM * SS)
+    hpx = int((H + (0.3 if SWEEP_SOFT else 0.12)) * PPM * SS)     # Shorts: headroom so the bun is not clipped
     im = Image.new("RGBA", (wpx, hpx), (0, 0, 0, 0))
     p = Pen(im, ImageDraw.Draw(im))
     skin, top, top2 = rgb(b["skin"]), rgb(b["top"]), rgb(b["top2"])
@@ -252,10 +253,15 @@ def draw_head(p, b, x, y, hw, hh, expr, mouth, blink, pose):
         elif kind == "part":
             line_ = [(xl, ylh - hh * 0.05), (x - hw * 0.15, ylh + hh * 0.06), (x, ylh + hh * 0.2), (x + hw * 0.15, ylh + hh * 0.06),
                      (xr, ylh - hh * 0.05)]
+        elif SWEEP_SOFT:     # opt-in (Shorts): hairline stays above the eyes at big close-up sizes
+            line_ = [(xl, ylh + hh * 0.04), (x - hw * 0.3, ylh + hh * 0.12), (x + hw * 0.1, ylh + hh * 0.16), (xr, ylh + hh * 0.08)]
         else:
             line_ = [(xl, ylh - hh * 0.1), (x - hw * 0.3, ylh + hh * 0.08), (x + hw * 0.1, ylh + hh * 0.16), (xr, ylh + hh * 0.05)]
         col = rgb("#F2C14E") if st == "cap" else hair
-        p.poly(top + line_[::-1] if top[0][0] > top[-1][0] else top + line_, col)
+        if SWEEP_SOFT:       # Shorts: hairline continues from the cap's last point (the old order crossed itself)
+            p.poly(top + line_, col)
+        else:
+            p.poly(top + line_[::-1] if top[0][0] > top[-1][0] else top + line_, col)
         if st == "cap":
             p.rrect(x - hw * 0.56, ylh - hh * 0.02, x + hw * 0.56, ylh + hh * 0.06, 0.01, rgb("#D9A52E"))
     if st == "curly":
