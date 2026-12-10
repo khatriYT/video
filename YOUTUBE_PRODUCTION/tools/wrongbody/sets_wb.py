@@ -482,7 +482,7 @@ def set_street(tod):
         cyl(-12 + i * 5, 1.6, 0, 0.05, 3.0, "#2E2E36")
     world("#F2A77A", 0.9)
     sun((math.radians(80), 0, math.radians(120)), "#FFB37A", 2.5)
-    MARKS.update(center=(0, 0.2))
+    MARKS.update(center=(0, -6.0))
     CAMS.update(run=((0.0, -13.0, 1.6), (0.0, 2.0, 2.6), 30))
 
 
