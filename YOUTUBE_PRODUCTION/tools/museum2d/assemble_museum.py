@@ -107,7 +107,8 @@ def export(kind):
     if os.path.exists(out):
         raise SystemExit(f"{out} exists (versioned files are never overwritten)")
     run(["ffmpeg", "-hide_banner", *pin, "-i", mix, "-map", "0:v", "-map", "1:a", *v, "-pix_fmt", "yuv420p",
-         "-r", "24", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out])
+         "-r", "24", *(["-af", f"volume={os.environ['ATRIM']}dB"] if os.environ.get("ATRIM") else []),
+         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out])
     print(out)
 
 

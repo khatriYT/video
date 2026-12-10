@@ -382,7 +382,7 @@ T["S11"] = [S("g0e", cast=[O(700, 1040, 1.2, a="sit", f=1, e="fear"), Zo(1000, 1
               cast=[Zo(520, 970, 1.25, f=1)], texts=[dict(text="ZOE", x=960, y=150, size=110, t0=0.15)]),
             S("g0e", cast=four(1040, 1.05), c=PUSH, texts=[])]
 T["S12"] = [S("g0e", soft=(0, 0, 1920, 1080),
-              custom=lambda cv, t, u: cards.phone(cv, 960, 560, 1.2, ["STAY WHERE YOU ARE", "RESCUE FLIGHTS: DAY 30"], t),
+              custom=lambda cv, t, u: cards.phone(cv, 960, 560, 1.2, ["STAY WHERE", "YOU ARE.", "RESCUE FLIGHTS", "START DAY 30"], t, size=21, step=0.12, gap=40),
               c=cam((1.0, 960, 540), (1.05, 960, 540))),
             S("g0e", cast=four(1040, 1.05, "shock"), fx=[("phone", dict(lines=("",), x=1500, y=700, s=0.4))], c=PUSH)]
 T["S13"] = [S("g0e", custom=wander_glass(7, 600, 0.42), c=PUSH),

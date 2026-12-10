@@ -80,7 +80,7 @@ def calendar(cv, x0, y0, t, lit, total=30, cell=86, cols=10, lit_col="#3FA9F5", 
                 ctext(cv, text, cx, cy + 22, 15, "#FFFFFF", kind="xbold")
 
 
-def phone(cv, cx, cy, s, lines, t=1.0, header="EMERGENCY ALERT", glow=True):
+def phone(cv, cx, cy, s, lines, t=1.0, header="EMERGENCY ALERT", glow=True, size=25, step=0.25, gap=46):
     """Phone in portrait with an alert banner; lines appear one by one."""
     w, h = 300 * s, 600 * s
     if glow:
@@ -92,7 +92,7 @@ def phone(cv, cx, cy, s, lines, t=1.0, header="EMERGENCY ALERT", glow=True):
     cv.flat([("rrect", cx - 40 * s, cy - h / 2 + 24 * s, cx + 40 * s, cy - h / 2 + 38 * s, 7 * s)], "#0E1018")
     k = ease_out(t / 0.3)
     by = cy - h / 2 + 70 * s + (1 - k) * -60 * s
-    bh = 120 * s + 46 * s * len(lines)
+    bh = 120 * s + gap * s * len(lines)
     cv.paint([("rrect", cx - w / 2 + 26 * s, by, cx + w / 2 - 26 * s, by + bh, 20 * s)], "#F4F1EA", None,
              outline=3 * s, flat=True, alpha=k)
     if k > 0.6:
@@ -100,8 +100,8 @@ def phone(cv, cx, cy, s, lines, t=1.0, header="EMERGENCY ALERT", glow=True):
                  outline=0, flat=True)
         ctext(cv, header, cx, by + 28 * s, 22 * s, "#FFFFFF", kind="black")
         for i, ln in enumerate(lines):
-            if t > 0.35 + i * 0.25:
-                ctext(cv, ln, cx, by + 92 * s + i * 46 * s, 25 * s, INK, kind="black")
+            if t > 0.35 + i * step:
+                ctext(cv, ln, cx, by + 92 * s + i * gap * s, size * s, INK, kind="black")
 
 
 def choice_cards(cv, t, a_text, b_text, ill_a=None, ill_b=None, chosen=None, hold_from=None):

@@ -58,3 +58,13 @@ Reused from S1E3: food court, washroom, corridor (night with glow sticks), servi
 
 ## 6. Review log
 (Passes are added below as the episode is rendered and watched.)
+
+### Pass 1: stills, all 106 scenes (before the full render)
+- S02a too dark → plate ap_run_n (lit runway at night). S14b crop cut the "14" sign → camera reframed. S20 REAL stamp covered the title → stamp moved to (480, 280). S87b tower cab cropped → camera lowered. S03b reframed.
+
+### Pass 2: full watch of upload v1 (frames every 3 s, hook at 1 fps)
+- Hook OK: 400 dead at the glass by 0:01, the four survivors by 0:03, runway 27 by 0:09.
+- **S12a (1:36)**: the emergency alert lines ran past the phone screen ("TAY WHERE YOU AR"). Fixed: 4 shorter lines at a smaller size ("STAY WHERE / YOU ARE. / RESCUE FLIGHTS / START DAY 30"). Re-rendered as S12 v2.
+- Audio: upload v1 measured −14.2 LUFS and −0.9 dBTP after AAC (spec ≤ −1). Fixed with a −0.4 dB trim on export: −14.6 LUFS, −1.3 dBTP.
+- Every other shot checked: no missing art, no text below y 918, the hero's red scarf is in every shot, no gore, the fact cards show REAL stamps, the choice cards hold.
+- Final cut = upload v3 (S12 fix + audio trim).
