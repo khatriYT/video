@@ -205,5 +205,21 @@
   },
   "how_to_resume": "cd tools/shorts; OUTV=<next> JOBS=4 python3 lie_counter.py render (refuses to overwrite)",
   "rig_note": "cast_wb.SWEEP_SOFT=True also fixes the self-crossing hair-cap polygon + adds sprite head-room; S1E1 renders untouched (flag off)"
+ },
+ "short_2": {
+  "status": "FINAL v2 delivered 2026-12-10 (true story with a twist, 'Ricks Clips'-style format)",
+  "title": "He Thought It Was Homework... It Was Unsolved Math #shorts",
+  "folder": "01_PROJECTS/short_unsolved_homework",
+  "format": "1080x1920 30fps 58.1s, -14.3 LUFS, -1.2 dBTP, 11.7 MB",
+  "facts": "facts_v1.json (F1-F7 with sources; unverified details listed and not used)",
+  "code": "tools/shorts/homework_short.py (tts|timeline|stills|render) + audio_hw.py; new CAST keys george, george_robe, george_old, neyman",
+  "files": {
+   "voices": "10_Audio/lines_v1/N01..N14_v1.wav (am_michael 1.06)",
+   "mix": "10_Audio/mix/hw_mix_v2.wav",
+   "export": "12_Exports/unsolved_homework_SHORT_v2.mp4",
+   "upload_text": "12_Exports/unsolved_homework_SHORT_UPLOAD_TEXT_v1.md",
+   "bible": "VISUAL_BIBLE_v1.md"
+  },
+  "how_to_resume": "cd tools/shorts; OUTV=<next> JOBS=4 python3 homework_short.py render"
  }
 }

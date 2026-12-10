@@ -40,6 +40,18 @@ CAST = {
     "osei": dict(H=1.76, head=(0.29, 0.31), sh=0.46, hip=0.40, skin="#5E3A26", top="#E8E2D6", top2="#2F5DA8",
                  legs="#3B3F4C", shoes="#2A2A30", hair="#2A2222", style="short", brows=1.0, beard="#9A9AA2",
                  apron=True),
+    # Shorts cast (added for "The Unsolved Homework"; nothing above changes)
+    "george": dict(H=1.80, head=(0.27, 0.31), sh=0.44, hip=0.34, skin="#EDBE98", top="#8A5A3C", top2="#F4F1EA",
+                   legs="#4A4F5C", shoes="#3A2A22", hair="#2B211C", style="short", brows=1.1, cardigan=True,
+                   tie="#7A2E2E"),
+    "george_robe": dict(H=1.80, head=(0.27, 0.31), sh=0.46, hip=0.36, skin="#EDBE98", top="#7A2E3A", top2="#E8E2D6",
+                        legs="#9AA3B8", shoes="#6B4A33", hair="#2B211C", style="short", brows=1.1, cardigan=True),
+    "george_old": dict(H=1.78, head=(0.27, 0.31), sh=0.44, hip=0.36, skin="#E6B28E", top="#4F6B8A", top2="#F4F1EA",
+                       legs="#55555F", shoes="#3A2A22", hair="#C9C9D0", style="short", brows=1.0, glasses="rect",
+                       cardigan=True),
+    "neyman": dict(H=1.76, head=(0.28, 0.31), sh=0.44, hip=0.38, skin="#E8B48E", top="#5E636E", top2="#F4F1EA",
+                   legs="#4A4E58", shoes="#2A2A30", hair="#8E8A84", style="bald", brows=1.1, glasses="rect",
+                   tie="#8C2F2F", mustache=True),
     "ruth": dict(H=1.66, head=(0.26, 0.30), sh=0.38, hip=0.34, skin="#B87A55", top="#E2793A", top2="#F4F1EA",
                  legs="#3B3F4C", shoes="#6B4A33", hair="#1E1A1A", style="puff", brows=0.9, cardigan=True),
 }

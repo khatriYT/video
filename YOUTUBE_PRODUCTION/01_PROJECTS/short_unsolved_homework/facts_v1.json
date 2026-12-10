@@ -1,0 +1,21 @@
+{
+ "_rule": "Only these sourced facts may appear in narration or on screen. Visuals (rooms, clothes, desk at night) are illustration, not claims.",
+ "story": "George B. Dantzig, UC Berkeley, 1939",
+ "facts": {
+  "F1": {"claim": "In 1939 George Dantzig, a statistics grad student at UC Berkeley, arrived late to a class taught by Jerzy Neyman.",
+         "src": ["https://www.nationalacademies.org/read/12473/chapter/18", "https://www.wikipedia.com/wiki/G._B._Dantzig"]},
+  "F2": {"claim": "Two problems were written on the blackboard; he assumed they were homework and copied them down.",
+         "src": ["https://www.nationalacademies.org/read/12473/chapter/18", "https://pubsonline.informs.org/do/10.1287/orms.2005.04.15/full/"]},
+  "F3": {"claim": "He solved both and handed them in.", "src": ["https://www.wikipedia.com/wiki/G._B._Dantzig"]},
+  "F4": {"claim": "About six weeks later, on a Sunday morning, an excited Neyman came banging on his front door.",
+         "src": ["https://blog.computationalcomplexity.org/2014/11/george-dantzig-100.html", "https://www.snopes.com/college/homework/unsolvable.asp"],
+         "note": "Door/Sunday detail is from Dantzig's 1986 College Mathematics Journal interview as retold by these sources; the original text was not read here."},
+  "F5": {"claim": "The 'homework' was two famous unsolved problems in statistics.",
+         "src": ["https://www.wikipedia.com/wiki/G._B._Dantzig", "https://www.nationalacademies.org/read/12473/chapter/18"]},
+  "F6": {"claim": "Neyman told him to put the two problems in a binder and he would accept them as his PhD thesis.",
+         "src": ["https://www.wikipedia.com/wiki/G._B._Dantzig", "https://www.nationalacademies.org/read/12473/chapter/18"]},
+  "F7": {"claim": "It is often treated as an urban legend, but it is true; Dantzig told it himself in interviews (1986 College Mathematics Journal; 2005 INFORMS).",
+         "src": ["https://www.snopes.com/college/homework/unsolvable.asp", "https://www.nationalacademies.org/read/12473/page/100", "https://pubsonline.informs.org/do/10.1287/orms.2005.04.15/full/"]}
+ },
+ "not_used_unverified": ["exact quotes from the 1986 interview", "8 a.m. time", "'a little harder than usual'", "how long he worked on them", "Wald co-publication", "simplex method uses"]
+}
