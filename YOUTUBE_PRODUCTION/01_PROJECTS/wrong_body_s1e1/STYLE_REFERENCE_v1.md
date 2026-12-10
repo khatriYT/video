@@ -71,3 +71,7 @@
 - **Voices:** Kokoro TTS, one distinct voice per character. Inner thoughts get a soft room echo so they read as thoughts.
 - **On-screen text:** burned-in subtitles bottom centre, inside the safe area above y 918. Phone-app inserts use a fictional app.
 - **Thumbnail:** a different composition. The hero holds his phone in selfie mode and the screen shows the bully's face. Text: "HIS BODY?!"
+
+## Review log
+- 2026-12-10 stills pass: door camera sat on the kitchen table (foreground blob, listener off-frame) → camera moved, `doorin` mark added (script v2). Street runner too small → mark moved to y=-6. Old plates kept as `_old`.
+- 2026-12-10 watch pass on UPLOAD v1 (frame every 3 s + hook at 2 fps): framing, subtitles, inserts and end card OK. Audio -15.0 LUFS / -1.6 dBTP → v2 remux +0.5 dB = -14.5 LUFS / -1.0 dBTP. Weakest spot: the hole-in-wall insert holds ~6 s in the hook; animate it or split it in Part 2.

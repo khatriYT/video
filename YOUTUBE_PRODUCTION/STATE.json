@@ -180,9 +180,15 @@
   "reference_study": "01_PROJECTS/wrong_body_s1e1/STYLE_REFERENCE_v1.md (learned from captions, storyboards, thumbnail via yt-dlp; video streams blocked, so no full-motion watch). Nothing copied.",
   "code": "tools/wrongbody: script_wb (-> wb_script_v2.json), tts_wb, sets_wb (Blender EEVEE), plates_wb, cast_wb, inserts_wb, ep_wb (timeline|stills|render|audio|final), audio_wb, thumbs_wb",
   "spec": "10:59, 221 shots, longest set shot 4.83 s, mix v2 -14.6 LUFS / -1.4 dBTP before AAC",
-  "status": "rendering final",
+  "status": "FINAL. Upload file ready; owner to upload.",
   "upload_text": "01_PROJECTS/wrong_body_s1e1/12_Exports/wrong_body_s1e1_UPLOAD_TEXT_v1.md",
   "thumbnail": "01_PROJECTS/wrong_body_s1e1/13_Thumbnails/thumb_A_his_body_v2.png (B v2 for A/B)",
-  "render_notes": "full shot render ~2h10m on 4 cores; Blender plate ~1 min each at 2304x1296"
+  "render_notes": "full shot render ~2h10m on 4 cores; Blender plate ~1 min each at 2304x1296",
+  "final": {
+   "upload": "01_PROJECTS/wrong_body_s1e1/12_Exports/wrong_body_s1e1_UPLOAD_1080p_v2.mp4 (LFS, 1080p24, 10:59, 129 MB, -14.5 LUFS, -1.0 dBTP)",
+   "captions": "12_Exports/wrong_body_s1e1_captions_v1.srt",
+   "v1": "same video, audio -15.0 LUFS (superseded)"
+  },
+  "part2_todo": "Part 2 promised 'Friday night': switch-back storm at the bus stop; answer 'what if one of us doesn't want to switch back'"
  }
 }
