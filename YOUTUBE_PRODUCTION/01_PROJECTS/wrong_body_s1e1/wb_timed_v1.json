@@ -1,0 +1,4239 @@
+{
+ "title": "I Woke Up as My School Bully",
+ "scenes": [
+  {
+   "id": "S01",
+   "set": "flat",
+   "cam": "couch",
+   "tod": "night",
+   "cast": {
+    "OWEN": "couch"
+   },
+   "music": "tense",
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Ugh. My head.",
+     "e": "pain",
+     "sfx": "groan",
+     "id": "L001",
+     "t0": 0.35,
+     "t1": 1.523
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Why is my bed so lumpy?",
+     "id": "L002",
+     "t0": 1.823,
+     "t1": 3.7
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "This isn't my room.",
+     "e": "shock",
+     "id": "L003",
+     "t0": 4.0,
+     "t1": 5.515
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Pizza boxes. Energy drinks. A hole punched in the wall.",
+     "insert": "hole_wall",
+     "id": "L004",
+     "t0": 5.815,
+     "t1": 9.804
+    }
+   ],
+   "t0": 0.0,
+   "t1": 10.554,
+   "shots": [
+    {
+     "id": "S01_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 0,
+     "f1": 44
+    },
+    {
+     "id": "S01_02",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 44,
+     "f1": 96
+    },
+    {
+     "id": "S01_03",
+     "kind": "close",
+     "arg": "OWEN",
+     "f0": 96,
+     "f1": 140
+    },
+    {
+     "id": "S01_04",
+     "kind": "insert",
+     "arg": "hole_wall",
+     "f0": 140,
+     "f1": 253
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "set": "flat",
+   "cam": "couch",
+   "tod": "night",
+   "cast": {
+    "OWEN": "couch",
+    "MIA": "hall"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "Cole? You didn't come home last night.",
+     "id": "L005",
+     "t0": 10.904,
+     "t1": 13.199
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Cole?",
+     "e": "shock",
+     "id": "L006",
+     "t0": 13.499,
+     "t1": 14.246
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "I'm sorry. I'm sorry. I didn't eat the last noodles, I promise.",
+     "e": "scared",
+     "id": "L007",
+     "t0": 14.546,
+     "t1": 18.609
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "Please don't yell.",
+     "id": "L008",
+     "t0": 18.909,
+     "t1": 20.214
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Hey. Hey, I'm not going to yell.",
+     "e": "worried",
+     "id": "L009",
+     "t0": 20.514,
+     "t1": 22.562
+    },
+    {
+     "who": "MIA",
+     "mode": "t",
+     "text": "He always yells when he wakes up.",
+     "e": "scared",
+     "id": "L010",
+     "t0": 22.862,
+     "t1": 24.924
+    }
+   ],
+   "t0": 10.554,
+   "t1": 25.674,
+   "shots": [
+    {
+     "id": "S02_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 253,
+     "f1": 324
+    },
+    {
+     "id": "S02_02",
+     "kind": "close",
+     "arg": "OWEN",
+     "f0": 324,
+     "f1": 349
+    },
+    {
+     "id": "S02_03",
+     "kind": "med",
+     "arg": "MIA",
+     "f0": 349,
+     "f1": 454
+    },
+    {
+     "id": "S02_04",
+     "kind": "wide",
+     "arg": null,
+     "f0": 454,
+     "f1": 492
+    },
+    {
+     "id": "S02_05",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 492,
+     "f1": 549
+    },
+    {
+     "id": "S02_06",
+     "kind": "med",
+     "arg": "MIA",
+     "f0": 549,
+     "f1": 616
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "set": "flat",
+   "cam": "mirror",
+   "tod": "night",
+   "cast": {
+    "OWEN": "mirror"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Bathroom. Mirror. Please be me.",
+     "sfx": "footsteps",
+     "id": "L011",
+     "t0": 26.024,
+     "t1": 28.115
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "No.",
+     "insert": "mirror_reveal",
+     "sfx": "sting",
+     "id": "L012",
+     "t0": 28.415,
+     "t1": 29.098
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "No, no, no.",
+     "insert": "mirror_reveal",
+     "id": "L013",
+     "t0": 29.398,
+     "t1": 30.635
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "That's Cole Ramsey's face.",
+     "id": "L014",
+     "t0": 30.935,
+     "t1": 32.642
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Yesterday this guy shoved my head into a locker.",
+     "insert": "flash_locker",
+     "id": "L015",
+     "t0": 32.942,
+     "t1": 36.078
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "In front of the whole school.",
+     "insert": "flash_locker",
+     "id": "L016",
+     "t0": 36.378,
+     "t1": 37.999
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "And today... I am him.",
+     "e": "shock",
+     "sfx": "boom",
+     "id": "L017",
+     "t0": 38.299,
+     "t1": 39.984
+    }
+   ],
+   "t0": 25.674,
+   "t1": 40.734,
+   "shots": [
+    {
+     "id": "S03_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 616,
+     "f1": 682
+    },
+    {
+     "id": "S03_02",
+     "kind": "insert",
+     "arg": "mirror_reveal",
+     "f0": 682,
+     "f1": 742
+    },
+    {
+     "id": "S03_03",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 742,
+     "f1": 791
+    },
+    {
+     "id": "S03_04",
+     "kind": "flash_locker",
+     "arg": null,
+     "f0": 791,
+     "f1": 873
+    },
+    {
+     "id": "S03_05",
+     "kind": "flash_locker",
+     "arg": null,
+     "f0": 873,
+     "f1": 919
+    },
+    {
+     "id": "S03_06",
+     "kind": "close",
+     "arg": "OWEN",
+     "f0": 919,
+     "f1": 978
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "set": "flat",
+   "cam": "kitchen",
+   "tod": "night",
+   "cast": {
+    "OWEN": "kitchen"
+   },
+   "music": "tense",
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Okay. Breathe. Think like a scientist.",
+     "id": "L018",
+     "t0": 41.084,
+     "t1": 43.708
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "If I'm in Cole's body...",
+     "id": "L019",
+     "t0": 44.008,
+     "t1": 45.843
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "then who's in mine?",
+     "e": "worried",
+     "id": "L020",
+     "t0": 46.143,
+     "t1": 47.466
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "His phone. Forty missed calls.",
+     "id": "L021",
+     "t0": 47.766,
+     "t1": 49.771
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "From... my number?",
+     "insert": "phone_calls",
+     "sfx": "buzz",
+     "id": "L022",
+     "t0": 50.071,
+     "t1": 51.308
+    }
+   ],
+   "t0": 40.734,
+   "t1": 52.058,
+   "shots": [
+    {
+     "id": "S04_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 978,
+     "f1": 1056
+    },
+    {
+     "id": "S04_02",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 1056,
+     "f1": 1146
+    },
+    {
+     "id": "S04_03",
+     "kind": "wide",
+     "arg": null,
+     "f0": 1146,
+     "f1": 1202
+    },
+    {
+     "id": "S04_04",
+     "kind": "insert",
+     "arg": "phone_calls",
+     "f0": 1202,
+     "f1": 1249
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "set": "owen_room",
+   "cam": "desk",
+   "tod": "night",
+   "cast": {
+    "COLE": "desk"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Price! What did you do to me?!",
+     "e": "angry",
+     "pose": "phone",
+     "id": "L023",
+     "t0": 52.408,
+     "t1": 54.072
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "I woke up with glasses. And a cardigan. A cardigan, Price!",
+     "pose": "phone",
+     "id": "L024",
+     "t0": 54.372,
+     "t1": 57.551
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I didn't do anything. I woke up on your couch.",
+     "insert": "split_call",
+     "id": "L025",
+     "t0": 57.851,
+     "t1": 60.838
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Then fix it!",
+     "pose": "phone",
+     "e": "angry",
+     "id": "L026",
+     "t0": 61.138,
+     "t1": 62.183
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I don't know how! Do you?",
+     "insert": "split_call",
+     "id": "L027",
+     "t0": 62.483,
+     "t1": 64.147
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "Of course he doesn't. Nobody knows.",
+     "e": "worried",
+     "pose": "phone",
+     "id": "L028",
+     "t0": 64.447,
+     "t1": 66.644
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Fine. Rules. You don't tell anybody.",
+     "pose": "phone",
+     "id": "L029",
+     "t0": 66.944,
+     "t1": 69.312
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "And you stay away from my sister.",
+     "pose": "phone",
+     "e": "angry",
+     "id": "L030",
+     "t0": 69.612,
+     "t1": 71.617
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Your sister is hungry, Cole.",
+     "insert": "split_call",
+     "id": "L031",
+     "t0": 71.917,
+     "t1": 73.901
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "...",
+     "e": "sad",
+     "pose": "phone",
+     "id": "L032",
+     "t0": 74.201,
+     "t1": 75.401
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "There's rice. Top shelf.",
+     "pose": "phone",
+     "e": "sad",
+     "id": "L033",
+     "t0": 75.701,
+     "t1": 77.365
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "And don't you dare touch my stuff.",
+     "pose": "phone",
+     "id": "L034",
+     "t0": 77.665,
+     "t1": 79.628
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Then don't you dare upset my mom.",
+     "insert": "split_call",
+     "id": "L035",
+     "t0": 79.928,
+     "t1": 82.104
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "His mom made the bed. With me in it. Who does that?",
+     "e": "confused",
+     "pose": "phone",
+     "id": "L036",
+     "t0": 82.404,
+     "t1": 85.092
+    }
+   ],
+   "t0": 52.058,
+   "t1": 85.842,
+   "shots": [
+    {
+     "id": "S05_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 1249,
+     "f1": 1305
+    },
+    {
+     "id": "S05_02",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 1305,
+     "f1": 1388
+    },
+    {
+     "id": "S05_03",
+     "kind": "split_call",
+     "arg": null,
+     "f0": 1388,
+     "f1": 1467
+    },
+    {
+     "id": "S05_04",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 1467,
+     "f1": 1500
+    },
+    {
+     "id": "S05_05",
+     "kind": "split_call",
+     "arg": null,
+     "f0": 1500,
+     "f1": 1547
+    },
+    {
+     "id": "S05_06",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 1547,
+     "f1": 1607
+    },
+    {
+     "id": "S05_07",
+     "kind": "wide",
+     "arg": null,
+     "f0": 1607,
+     "f1": 1671
+    },
+    {
+     "id": "S05_08",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 1671,
+     "f1": 1726
+    },
+    {
+     "id": "S05_09",
+     "kind": "split_call",
+     "arg": null,
+     "f0": 1726,
+     "f1": 1781
+    },
+    {
+     "id": "S05_10",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 1781,
+     "f1": 1864
+    },
+    {
+     "id": "S05_11",
+     "kind": "wide",
+     "arg": null,
+     "f0": 1864,
+     "f1": 1918
+    },
+    {
+     "id": "S05_12",
+     "kind": "split_call",
+     "arg": null,
+     "f0": 1918,
+     "f1": 1978
+    },
+    {
+     "id": "S05_13",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 1978,
+     "f1": 2060
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "set": "flat",
+   "cam": "kitchen",
+   "tod": "night",
+   "cast": {
+    "OWEN": "kitchen"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Empty fridge. One egg. Half a bag of rice.",
+     "insert": "fridge",
+     "id": "L037",
+     "t0": 86.192,
+     "t1": 89.392
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "And this.",
+     "sfx": "paper",
+     "id": "L038",
+     "t0": 89.692,
+     "t1": 90.631
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Final notice. Power off on Friday. One hundred eighty-six dollars.",
+     "insert": "notice",
+     "id": "L039",
+     "t0": 90.931,
+     "t1": 95.582
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Cole wears two-hundred-dollar sneakers to school every day.",
+     "id": "L040",
+     "t0": 95.882,
+     "t1": 99.551
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "And his fridge is empty?",
+     "e": "confused",
+     "id": "L041",
+     "t0": 99.851,
+     "t1": 101.558
+    }
+   ],
+   "t0": 85.842,
+   "t1": 102.308,
+   "shots": [
+    {
+     "id": "S06_01",
+     "kind": "insert",
+     "arg": "fridge",
+     "f0": 2060,
+     "f1": 2153
+    },
+    {
+     "id": "S06_02",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 2153,
+     "f1": 2182
+    },
+    {
+     "id": "S06_03",
+     "kind": "insert",
+     "arg": "notice",
+     "f0": 2182,
+     "f1": 2301
+    },
+    {
+     "id": "S06_04",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 2301,
+     "f1": 2396
+    },
+    {
+     "id": "S06_05",
+     "kind": "wide",
+     "arg": null,
+     "f0": 2396,
+     "f1": 2455
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "set": "flat",
+   "cam": "kitchen",
+   "tod": "dawn",
+   "cast": {
+    "OWEN": "stove"
+   },
+   "music": "warm",
+   "title": "DAY 1",
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Okay. Egg fried rice. My mom's recipe.",
+     "sfx": "sizzle",
+     "id": "L042",
+     "t0": 102.658,
+     "t1": 106.05
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "One egg, stretched as far as it goes.",
+     "id": "L043",
+     "t0": 106.35,
+     "t1": 108.718
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Little bit of soy sauce. Little bit of love.",
+     "e": "happy",
+     "sfx": "sizzle",
+     "id": "L044",
+     "t0": 109.018,
+     "t1": 111.941
+    }
+   ],
+   "t0": 102.308,
+   "t1": 112.691,
+   "shots": [
+    {
+     "id": "S07_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 2455,
+     "f1": 2552
+    },
+    {
+     "id": "S07_02",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 2552,
+     "f1": 2616
+    },
+    {
+     "id": "S07_03",
+     "kind": "wide",
+     "arg": null,
+     "f0": 2616,
+     "f1": 2705
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "set": "flat",
+   "cam": "table",
+   "tod": "dawn",
+   "cast": {
+    "OWEN": "stove",
+    "MIA": "table"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "MIA",
+     "mode": "t",
+     "text": "Cole is... cooking?",
+     "e": "confused",
+     "id": "L045",
+     "t0": 113.041,
+     "t1": 114.559
+    },
+    {
+     "who": "MIA",
+     "mode": "t",
+     "text": "Cole never cooks. Cole eats my cereal and slams the door.",
+     "id": "L046",
+     "t0": 114.859,
+     "t1": 118.645
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Morning. You hungry?",
+     "e": "happy",
+     "id": "L047",
+     "t0": 118.945,
+     "t1": 120.225
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "Is that for me?",
+     "e": "scared",
+     "id": "L048",
+     "t0": 120.525,
+     "t1": 121.903
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "All of it. Eat slow, it's hot.",
+     "id": "L049",
+     "t0": 122.203,
+     "t1": 124.144
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "You're not gonna take it back?",
+     "id": "L050",
+     "t0": 124.444,
+     "t1": 126.243
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Why would I take it back?",
+     "e": "sad",
+     "id": "L051",
+     "t0": 126.543,
+     "t1": 128.186
+    },
+    {
+     "who": "MIA",
+     "mode": "t",
+     "text": "Last time he took it back and laughed.",
+     "e": "sad",
+     "id": "L052",
+     "t0": 128.486,
+     "t1": 130.731
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "What did you do to this kid, Cole?",
+     "e": "angry",
+     "id": "L053",
+     "t0": 131.031,
+     "t1": 132.93
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "It's so good. It's really, really good!",
+     "e": "happy",
+     "sfx": "cute",
+     "id": "L054",
+     "t0": 133.23,
+     "t1": 135.533
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "Cole, you have some too.",
+     "id": "L055",
+     "t0": 135.833,
+     "t1": 137.51
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I already ate.",
+     "e": "happy",
+     "id": "L056",
+     "t0": 137.81,
+     "t1": 139.133
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "I haven't eaten. But she needs it more.",
+     "id": "L057",
+     "t0": 139.433,
+     "t1": 141.886
+    }
+   ],
+   "t0": 112.691,
+   "t1": 142.636,
+   "shots": [
+    {
+     "id": "S08_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 2705,
+     "f1": 2757
+    },
+    {
+     "id": "S08_02",
+     "kind": "med",
+     "arg": "MIA",
+     "f0": 2757,
+     "f1": 2855
+    },
+    {
+     "id": "S08_03",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 2855,
+     "f1": 2893
+    },
+    {
+     "id": "S08_04",
+     "kind": "med",
+     "arg": "MIA",
+     "f0": 2893,
+     "f1": 2933
+    },
+    {
+     "id": "S08_05",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 2933,
+     "f1": 2987
+    },
+    {
+     "id": "S08_06",
+     "kind": "med",
+     "arg": "MIA",
+     "f0": 2987,
+     "f1": 3037
+    },
+    {
+     "id": "S08_07",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 3037,
+     "f1": 3084
+    },
+    {
+     "id": "S08_08",
+     "kind": "med",
+     "arg": "MIA",
+     "f0": 3084,
+     "f1": 3145
+    },
+    {
+     "id": "S08_09",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 3145,
+     "f1": 3198
+    },
+    {
+     "id": "S08_10",
+     "kind": "med",
+     "arg": "MIA",
+     "f0": 3198,
+     "f1": 3307
+    },
+    {
+     "id": "S08_11",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 3307,
+     "f1": 3346
+    },
+    {
+     "id": "S08_12",
+     "kind": "wide",
+     "arg": null,
+     "f0": 3346,
+     "f1": 3423
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "set": "flat",
+   "cam": "door",
+   "tod": "dawn",
+   "cast": {
+    "DANA": "door",
+    "OWEN": "table"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "I'm home.",
+     "sfx": "door",
+     "e": "tired",
+     "id": "L058",
+     "t0": 142.986,
+     "t1": 143.839
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "Twelve-hour shift. My feet are on fire.",
+     "e": "tired",
+     "id": "L059",
+     "t0": 144.139,
+     "t1": 146.656
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "Wait. The dishes are done.",
+     "e": "confused",
+     "id": "L060",
+     "t0": 146.956,
+     "t1": 148.513
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "And Cole is awake before noon?",
+     "id": "L061",
+     "t0": 148.813,
+     "t1": 150.669
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Hi, Mrs. Ram-- Hi, Mom.",
+     "e": "worried",
+     "id": "L062",
+     "t0": 150.969,
+     "t1": 153.294
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I saved you some rice. It's not much.",
+     "id": "L063",
+     "t0": 153.594,
+     "t1": 156.367
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "What do you want, Cole?",
+     "e": "tired",
+     "id": "L064",
+     "t0": 156.667,
+     "t1": 157.968
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Nothing. You must be tired. Sit down.",
+     "id": "L065",
+     "t0": 158.268,
+     "t1": 160.785
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "Last time he was nice, he wanted forty dollars for a game.",
+     "e": "tired",
+     "id": "L066",
+     "t0": 161.085,
+     "t1": 164.712
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "Don't get your hopes up, Dana.",
+     "id": "L067",
+     "t0": 165.012,
+     "t1": 166.612
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "I'm going to bed. Don't break anything.",
+     "sfx": "door",
+     "id": "L068",
+     "t0": 166.912,
+     "t1": 169.131
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "She didn't even look at me.",
+     "e": "sad",
+     "id": "L069",
+     "t0": 169.431,
+     "t1": 171.223
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Okay. I guess Cole earned that.",
+     "e": "sad",
+     "id": "L070",
+     "t0": 171.523,
+     "t1": 173.571
+    }
+   ],
+   "t0": 142.636,
+   "t1": 174.321,
+   "shots": [
+    {
+     "id": "S09_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 3423,
+     "f1": 3459
+    },
+    {
+     "id": "S09_02",
+     "kind": "med",
+     "arg": "DANA",
+     "f0": 3459,
+     "f1": 3572
+    },
+    {
+     "id": "S09_03",
+     "kind": "wide",
+     "arg": null,
+     "f0": 3572,
+     "f1": 3623
+    },
+    {
+     "id": "S09_04",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 3623,
+     "f1": 3686
+    },
+    {
+     "id": "S09_05",
+     "kind": "wide",
+     "arg": null,
+     "f0": 3686,
+     "f1": 3760
+    },
+    {
+     "id": "S09_06",
+     "kind": "med",
+     "arg": "DANA",
+     "f0": 3760,
+     "f1": 3798
+    },
+    {
+     "id": "S09_07",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 3798,
+     "f1": 3866
+    },
+    {
+     "id": "S09_08",
+     "kind": "med",
+     "arg": "DANA",
+     "f0": 3866,
+     "f1": 3960
+    },
+    {
+     "id": "S09_09",
+     "kind": "wide",
+     "arg": null,
+     "f0": 3960,
+     "f1": 4066
+    },
+    {
+     "id": "S09_10",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 4066,
+     "f1": 4117
+    },
+    {
+     "id": "S09_11",
+     "kind": "wide",
+     "arg": null,
+     "f0": 4117,
+     "f1": 4184
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "set": "kids_room",
+   "cam": "bed",
+   "tod": "day",
+   "cast": {
+    "OWEN": "floor"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Mia's room. Crayons everywhere.",
+     "e": "neutral",
+     "id": "L071",
+     "t0": 174.671,
+     "t1": 176.847
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "A drawing on the wall. 'My family.'",
+     "insert": "mia_drawing",
+     "id": "L072",
+     "t0": 177.147,
+     "t1": 179.494
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Mom, in a nurse hat. Mia, holding a balloon.",
+     "insert": "mia_drawing",
+     "id": "L073",
+     "t0": 179.794,
+     "t1": 182.823
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "And a black scribble with horns and sharp teeth.",
+     "insert": "mia_drawing",
+     "id": "L074",
+     "t0": 183.123,
+     "t1": 185.832
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Underneath, in purple crayon: 'Cole.'",
+     "insert": "mia_drawing",
+     "sfx": "sting",
+     "id": "L075",
+     "t0": 186.132,
+     "t1": 188.543
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "She's seven. And she draws her brother as a monster.",
+     "e": "sad",
+     "id": "L076",
+     "t0": 188.843,
+     "t1": 192.022
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Okay, Cole. Let's fix your reputation.",
+     "e": "angry",
+     "id": "L077",
+     "t0": 192.322,
+     "t1": 195.159
+    }
+   ],
+   "t0": 174.321,
+   "t1": 195.909,
+   "shots": [
+    {
+     "id": "S10_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 4184,
+     "f1": 4252
+    },
+    {
+     "id": "S10_02",
+     "kind": "insert",
+     "arg": "mia_drawing",
+     "f0": 4252,
+     "f1": 4467
+    },
+    {
+     "id": "S10_03",
+     "kind": "insert",
+     "arg": "mia_drawing",
+     "f0": 4467,
+     "f1": 4532
+    },
+    {
+     "id": "S10_04",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 4532,
+     "f1": 4616
+    },
+    {
+     "id": "S10_05",
+     "kind": "wide",
+     "arg": null,
+     "f0": 4616,
+     "f1": 4702
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "set": "street",
+   "cam": "run",
+   "tod": "dawn",
+   "cast": {
+    "OWEN": "center"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Step one. This body.",
+     "e": "tired",
+     "sfx": "footsteps",
+     "id": "L078",
+     "t0": 196.259,
+     "t1": 197.774
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Cole looks strong. But he lives on chips and energy drinks.",
+     "id": "L079",
+     "t0": 198.074,
+     "t1": 201.765
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Half a mile and my lungs are on fire.",
+     "e": "pain",
+     "id": "L080",
+     "t0": 202.065,
+     "t1": 204.71
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "In my body, I ran every morning before school.",
+     "e": "tired",
+     "id": "L081",
+     "t0": 205.01,
+     "t1": 208.103
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Fine. We go slow. Every day a little farther.",
+     "e": "neutral",
+     "id": "L082",
+     "t0": 208.403,
+     "t1": 211.539
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Water instead of soda. Bed before two a.m.",
+     "e": "neutral",
+     "id": "L083",
+     "t0": 211.839,
+     "t1": 215.018
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "If I'm stuck in here, I'm taking care of it.",
+     "e": "happy",
+     "id": "L084",
+     "t0": 215.318,
+     "t1": 218.006
+    }
+   ],
+   "t0": 195.909,
+   "t1": 218.756,
+   "shots": [
+    {
+     "id": "S11_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 4702,
+     "f1": 4754
+    },
+    {
+     "id": "S11_02",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 4754,
+     "f1": 4850
+    },
+    {
+     "id": "S11_03",
+     "kind": "wide",
+     "arg": null,
+     "f0": 4850,
+     "f1": 4920
+    },
+    {
+     "id": "S11_04",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 4920,
+     "f1": 5002
+    },
+    {
+     "id": "S11_05",
+     "kind": "wide",
+     "arg": null,
+     "f0": 5002,
+     "f1": 5084
+    },
+    {
+     "id": "S11_06",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 5084,
+     "f1": 5168
+    },
+    {
+     "id": "S11_07",
+     "kind": "wide",
+     "arg": null,
+     "f0": 5168,
+     "f1": 5250
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "set": "corridor",
+   "cam": "wide",
+   "tod": "day",
+   "cast": {
+    "OWEN": "center"
+   },
+   "music": "school",
+   "title": "SCHOOL",
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Walking into school as Cole Ramsey.",
+     "sfx": "school",
+     "id": "L085",
+     "t0": 219.106,
+     "t1": 221.303
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Everyone moves out of the way. Like I'm a shark.",
+     "wide": true,
+     "id": "L086",
+     "t0": 221.603,
+     "t1": 224.718
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "A kid just dropped all his books. Because I looked at him.",
+     "id": "L087",
+     "t0": 225.018,
+     "t1": 228.645
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Is this what Cole feels every day?",
+     "e": "worried",
+     "id": "L088",
+     "t0": 228.945,
+     "t1": 231.057
+    }
+   ],
+   "t0": 218.756,
+   "t1": 231.807,
+   "shots": [
+    {
+     "id": "S12_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 5250,
+     "f1": 5318
+    },
+    {
+     "id": "S12_02",
+     "kind": "wide",
+     "arg": null,
+     "f0": 5318,
+     "f1": 5400
+    },
+    {
+     "id": "S12_03",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 5400,
+     "f1": 5495
+    },
+    {
+     "id": "S12_04",
+     "kind": "wide",
+     "arg": null,
+     "f0": 5495,
+     "f1": 5563
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "set": "corridor",
+   "cam": "lockers",
+   "tod": "day",
+   "cast": {
+    "TREY": "left",
+    "COLE": "locker"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "Yo, look who's here. Price.",
+     "e": "smirk",
+     "id": "L089",
+     "t0": 232.157,
+     "t1": 233.586
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "Trey. My best friend. Who's now about to shove me.",
+     "e": "worried",
+     "id": "L090",
+     "t0": 233.886,
+     "t1": 236.659
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "Cole! Perfect timing. Want to do the locker thing again?",
+     "e": "smirk",
+     "id": "L091",
+     "t0": 236.959,
+     "t1": 239.946
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "Oh no. The locker thing. That was my thing.",
+     "e": "scared",
+     "id": "L092",
+     "t0": 240.246,
+     "t1": 242.593
+    }
+   ],
+   "t0": 231.807,
+   "t1": 243.343,
+   "shots": [
+    {
+     "id": "S13_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 5563,
+     "f1": 5613
+    },
+    {
+     "id": "S13_02",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 5613,
+     "f1": 5687
+    },
+    {
+     "id": "S13_03",
+     "kind": "med",
+     "arg": "TREY",
+     "f0": 5687,
+     "f1": 5766
+    },
+    {
+     "id": "S13_04",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 5766,
+     "f1": 5840
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "set": "corridor",
+   "cam": "lockers",
+   "tod": "day",
+   "cast": {
+    "TREY": "left",
+    "COLE": "locker",
+    "OWEN": "right"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Leave him alone, Trey.",
+     "e": "angry",
+     "id": "L093",
+     "t0": 243.693,
+     "t1": 245.336
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "What?",
+     "e": "confused",
+     "id": "L094",
+     "t0": 245.636,
+     "t1": 246.148
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I said leave him alone. Go to class.",
+     "e": "angry",
+     "id": "L095",
+     "t0": 246.448,
+     "t1": 248.901
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "Whatever, man. You're being weird.",
+     "e": "confused",
+     "sfx": "footsteps",
+     "id": "L096",
+     "t0": 249.201,
+     "t1": 250.694
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "He saved me. As me. From my own best friend.",
+     "e": "confused",
+     "id": "L097",
+     "t0": 250.994,
+     "t1": 253.682
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "I didn't need your help.",
+     "e": "angry",
+     "id": "L098",
+     "t0": 253.982,
+     "t1": 255.454
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I know. I didn't need a locker in my face either.",
+     "e": "sad",
+     "id": "L099",
+     "t0": 255.754,
+     "t1": 258.89
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "...Fair.",
+     "e": "sad",
+     "id": "L100",
+     "t0": 259.19,
+     "t1": 259.958
+    }
+   ],
+   "t0": 243.343,
+   "t1": 260.708,
+   "shots": [
+    {
+     "id": "S14_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 5840,
+     "f1": 5895
+    },
+    {
+     "id": "S14_02",
+     "kind": "med",
+     "arg": "TREY",
+     "f0": 5895,
+     "f1": 5915
+    },
+    {
+     "id": "S14_03",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 5915,
+     "f1": 5981
+    },
+    {
+     "id": "S14_04",
+     "kind": "med",
+     "arg": "TREY",
+     "f0": 5981,
+     "f1": 6024
+    },
+    {
+     "id": "S14_05",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 6024,
+     "f1": 6096
+    },
+    {
+     "id": "S14_06",
+     "kind": "wide",
+     "arg": null,
+     "f0": 6096,
+     "f1": 6138
+    },
+    {
+     "id": "S14_07",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 6138,
+     "f1": 6221
+    },
+    {
+     "id": "S14_08",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 6221,
+     "f1": 6257
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "set": "classroom",
+   "cam": "front",
+   "tod": "day",
+   "cast": {
+    "HALE": "board",
+    "OWEN": "desk"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "HALE",
+     "mode": "s",
+     "text": "Ramsey. Since you're awake for once.",
+     "e": "smirk",
+     "id": "L101",
+     "t0": 261.058,
+     "t1": 263.319
+    },
+    {
+     "who": "HALE",
+     "mode": "s",
+     "text": "Question four. Solve for x.",
+     "insert": "board_x",
+     "id": "L102",
+     "t0": 263.619,
+     "t1": 265.966
+    },
+    {
+     "who": "HALE",
+     "mode": "t",
+     "text": "Here comes the shrug. Every single time.",
+     "e": "tired",
+     "id": "L103",
+     "t0": 266.266,
+     "t1": 269.295
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "x equals seven. You divide both sides by three first.",
+     "e": "neutral",
+     "id": "L104",
+     "t0": 269.595,
+     "t1": 273.563
+    },
+    {
+     "who": "HALE",
+     "mode": "s",
+     "text": "...That's correct.",
+     "e": "shock",
+     "id": "L105",
+     "t0": 273.863,
+     "t1": 275.143
+    },
+    {
+     "who": "HALE",
+     "mode": "t",
+     "text": "Twelve years teaching, and Cole Ramsey just showed his work.",
+     "e": "shock",
+     "id": "L106",
+     "t0": 275.443,
+     "t1": 279.454
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Oops. Cole doesn't know algebra. Note to self.",
+     "e": "worried",
+     "id": "L107",
+     "t0": 279.754,
+     "t1": 282.933
+    }
+   ],
+   "t0": 260.708,
+   "t1": 283.683,
+   "shots": [
+    {
+     "id": "S15_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 6257,
+     "f1": 6327
+    },
+    {
+     "id": "S15_02",
+     "kind": "insert",
+     "arg": "board_x",
+     "f0": 6327,
+     "f1": 6390
+    },
+    {
+     "id": "S15_03",
+     "kind": "med",
+     "arg": "HALE",
+     "f0": 6390,
+     "f1": 6470
+    },
+    {
+     "id": "S15_04",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 6470,
+     "f1": 6573
+    },
+    {
+     "id": "S15_05",
+     "kind": "med",
+     "arg": "HALE",
+     "f0": 6573,
+     "f1": 6611
+    },
+    {
+     "id": "S15_06",
+     "kind": "close",
+     "arg": "HALE",
+     "f0": 6611,
+     "f1": 6714
+    },
+    {
+     "id": "S15_07",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 6714,
+     "f1": 6808
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "set": "cafeteria",
+   "cam": "table",
+   "tod": "day",
+   "cast": {
+    "OWEN": "table",
+    "TREY": "stand"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Lunch. Cole's lunch is... nothing. A bag of chips.",
+     "e": "neutral",
+     "sfx": "school",
+     "id": "L108",
+     "t0": 284.033,
+     "t1": 287.318
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "The kid who dropped his books is eating alone.",
+     "e": "sad",
+     "id": "L109",
+     "t0": 287.618,
+     "t1": 290.157
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Hey. You want half? Sorry about this morning.",
+     "e": "happy",
+     "id": "L110",
+     "t0": 290.457,
+     "t1": 293.508
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "Bro. Are you sick or something?",
+     "e": "confused",
+     "id": "L111",
+     "t0": 293.808,
+     "t1": 295.344
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "You stood up for Price. You did math. Now you're sharing chips?",
+     "e": "confused",
+     "id": "L112",
+     "t0": 295.644,
+     "t1": 298.737
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Maybe I'm just tired of being a jerk, Trey.",
+     "e": "neutral",
+     "id": "L113",
+     "t0": 299.037,
+     "t1": 301.725
+    },
+    {
+     "who": "TREY",
+     "mode": "t",
+     "text": "Something's wrong with him. Cole doesn't get tired of anything.",
+     "e": "angry",
+     "id": "L114",
+     "t0": 302.025,
+     "t1": 305.204
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "The whole school's talking about you, man.",
+     "e": "smirk",
+     "id": "L115",
+     "t0": 305.504,
+     "t1": 307.424
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Good. Let them talk.",
+     "e": "happy",
+     "id": "L116",
+     "t0": 307.724,
+     "t1": 309.111
+    }
+   ],
+   "t0": 283.683,
+   "t1": 309.861,
+   "shots": [
+    {
+     "id": "S16_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 6808,
+     "f1": 6903
+    },
+    {
+     "id": "S16_02",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 6903,
+     "f1": 6971
+    },
+    {
+     "id": "S16_03",
+     "kind": "wide",
+     "arg": null,
+     "f0": 6971,
+     "f1": 7051
+    },
+    {
+     "id": "S16_04",
+     "kind": "med",
+     "arg": "TREY",
+     "f0": 7051,
+     "f1": 7095
+    },
+    {
+     "id": "S16_05",
+     "kind": "wide",
+     "arg": null,
+     "f0": 7095,
+     "f1": 7177
+    },
+    {
+     "id": "S16_06",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 7177,
+     "f1": 7249
+    },
+    {
+     "id": "S16_07",
+     "kind": "med",
+     "arg": "TREY",
+     "f0": 7249,
+     "f1": 7332
+    },
+    {
+     "id": "S16_08",
+     "kind": "wide",
+     "arg": null,
+     "f0": 7332,
+     "f1": 7385
+    },
+    {
+     "id": "S16_09",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 7385,
+     "f1": 7437
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "set": "park",
+   "cam": "bench",
+   "tod": "dusk",
+   "cast": {
+    "COLE": "bench_l",
+    "OWEN": "bench_r"
+   },
+   "music": "sad",
+   "title": "DAY 1, EVENING",
+   "lines": [
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Your mom made me pancakes.",
+     "e": "confused",
+     "id": "L117",
+     "t0": 310.211,
+     "t1": 312.024
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "With a smiley face. Out of blueberries.",
+     "e": "confused",
+     "id": "L118",
+     "t0": 312.324,
+     "t1": 314.628
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "She does that.",
+     "e": "happy",
+     "id": "L119",
+     "t0": 314.928,
+     "t1": 316.037
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Then she asked about my day. Twice.",
+     "e": "sad",
+     "id": "L120",
+     "t0": 316.337,
+     "t1": 318.492
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Nobody asks about my day.",
+     "e": "sad",
+     "id": "L121",
+     "t0": 318.792,
+     "t1": 320.733
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Cole. Where's your dad?",
+     "e": "worried",
+     "id": "L122",
+     "t0": 321.033,
+     "t1": 322.42
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Left two years ago. Took the car and the savings.",
+     "e": "sad",
+     "id": "L123",
+     "t0": 322.72,
+     "t1": 325.344
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Mom works nights now. I'm supposed to watch Mia.",
+     "e": "sad",
+     "id": "L124",
+     "t0": 325.644,
+     "t1": 328.439
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "And the power bill?",
+     "id": "L125",
+     "t0": 328.739,
+     "t1": 330.104
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "I was gonna fix it.",
+     "e": "angry",
+     "id": "L126",
+     "t0": 330.404,
+     "t1": 331.919
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "How?",
+     "e": "neutral",
+     "id": "L127",
+     "t0": 332.219,
+     "t1": 332.966
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "...I don't know.",
+     "e": "sad",
+     "id": "L128",
+     "t0": 333.266,
+     "t1": 334.311
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "And the sneakers?",
+     "id": "L129",
+     "t0": 334.611,
+     "t1": 335.955
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Fakes. Twelve bucks online. Taped up inside.",
+     "e": "sad",
+     "insert": "sneakers",
+     "id": "L130",
+     "t0": 336.255,
+     "t1": 339.007
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "If you look tough, nobody asks why your lunch is empty.",
+     "e": "sad",
+     "id": "L131",
+     "t0": 339.307,
+     "t1": 342.315
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "For two years, I thought Cole Ramsey had everything.",
+     "e": "sad",
+     "id": "L132",
+     "t0": 342.615,
+     "t1": 345.687
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "He was hiding the same way I was. Just louder.",
+     "id": "L133",
+     "t0": 345.987,
+     "t1": 349.315
+    }
+   ],
+   "t0": 309.861,
+   "t1": 350.065,
+   "shots": [
+    {
+     "id": "S17_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 7437,
+     "f1": 7496
+    },
+    {
+     "id": "S17_02",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 7496,
+     "f1": 7558
+    },
+    {
+     "id": "S17_03",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 7558,
+     "f1": 7592
+    },
+    {
+     "id": "S17_04",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 7592,
+     "f1": 7705
+    },
+    {
+     "id": "S17_05",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 7705,
+     "f1": 7745
+    },
+    {
+     "id": "S17_06",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 7745,
+     "f1": 7815
+    },
+    {
+     "id": "S17_07",
+     "kind": "wide",
+     "arg": null,
+     "f0": 7815,
+     "f1": 7890
+    },
+    {
+     "id": "S17_08",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 7890,
+     "f1": 7930
+    },
+    {
+     "id": "S17_09",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 7930,
+     "f1": 7973
+    },
+    {
+     "id": "S17_10",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 7973,
+     "f1": 7998
+    },
+    {
+     "id": "S17_11",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 7998,
+     "f1": 8031
+    },
+    {
+     "id": "S17_12",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 8031,
+     "f1": 8070
+    },
+    {
+     "id": "S17_13",
+     "kind": "insert",
+     "arg": "sneakers",
+     "f0": 8070,
+     "f1": 8143
+    },
+    {
+     "id": "S17_14",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 8143,
+     "f1": 8223
+    },
+    {
+     "id": "S17_15",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 8223,
+     "f1": 8304
+    },
+    {
+     "id": "S17_16",
+     "kind": "wide",
+     "arg": null,
+     "f0": 8304,
+     "f1": 8402
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "set": "owen_room",
+   "cam": "door",
+   "tod": "night",
+   "cast": {
+    "COLE": "desk",
+    "RUTH": "door"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "RUTH",
+     "mode": "s",
+     "text": "Owen, honey? I made cocoa. Can I come in?",
+     "e": "happy",
+     "sfx": "knock",
+     "id": "L134",
+     "t0": 350.415,
+     "t1": 353.103
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "She knocks. She actually knocks before she comes in.",
+     "e": "confused",
+     "id": "L135",
+     "t0": 353.403,
+     "t1": 356.155
+    },
+    {
+     "who": "RUTH",
+     "mode": "s",
+     "text": "You were quiet at dinner. Is it the boy at school again?",
+     "e": "worried",
+     "id": "L136",
+     "t0": 356.455,
+     "t1": 359.442
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "The boy at school. She means me.",
+     "e": "sad",
+     "id": "L137",
+     "t0": 359.742,
+     "t1": 361.662
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Mom. Is that boy... really bad?",
+     "e": "sad",
+     "id": "L138",
+     "t0": 361.962,
+     "t1": 364.01
+    },
+    {
+     "who": "RUTH",
+     "mode": "s",
+     "text": "I think he's a boy nobody is looking after.",
+     "e": "sad",
+     "id": "L139",
+     "t0": 364.31,
+     "t1": 366.785
+    },
+    {
+     "who": "RUTH",
+     "mode": "s",
+     "text": "Hurt people hurt people, honey. It's not an excuse. But it's a reason.",
+     "e": "neutral",
+     "id": "L140",
+     "t0": 367.085,
+     "t1": 371.181
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "Nobody has ever said anything nice about me. Not even my teachers.",
+     "e": "cry",
+     "id": "L141",
+     "t0": 371.481,
+     "t1": 375.278
+    },
+    {
+     "who": "RUTH",
+     "mode": "s",
+     "text": "Drink your cocoa before it gets cold. Love you.",
+     "e": "happy",
+     "sfx": "door",
+     "id": "L142",
+     "t0": 375.578,
+     "t1": 378.501
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "Love you. She just says it. Like it's easy.",
+     "e": "cry",
+     "id": "L143",
+     "t0": 378.801,
+     "t1": 381.062
+    }
+   ],
+   "t0": 350.065,
+   "t1": 381.812,
+   "shots": [
+    {
+     "id": "S18_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 8402,
+     "f1": 8482
+    },
+    {
+     "id": "S18_02",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 8482,
+     "f1": 8555
+    },
+    {
+     "id": "S18_03",
+     "kind": "med",
+     "arg": "RUTH",
+     "f0": 8555,
+     "f1": 8634
+    },
+    {
+     "id": "S18_04",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 8634,
+     "f1": 8743
+    },
+    {
+     "id": "S18_05",
+     "kind": "med",
+     "arg": "RUTH",
+     "f0": 8743,
+     "f1": 8810
+    },
+    {
+     "id": "S18_06",
+     "kind": "wide",
+     "arg": null,
+     "f0": 8810,
+     "f1": 8916
+    },
+    {
+     "id": "S18_07",
+     "kind": "close",
+     "arg": "COLE",
+     "f0": 8916,
+     "f1": 9014
+    },
+    {
+     "id": "S18_08",
+     "kind": "med",
+     "arg": "RUTH",
+     "f0": 9014,
+     "f1": 9091
+    },
+    {
+     "id": "S18_09",
+     "kind": "close",
+     "arg": "COLE",
+     "f0": 9091,
+     "f1": 9163
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "set": "kids_room",
+   "cam": "bed",
+   "tod": "night",
+   "cast": {
+    "OWEN": "floor",
+    "MIA": "bed"
+   },
+   "music": "warm",
+   "title": "DAY 2",
+   "lines": [
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "Cole? Can you read me a story?",
+     "e": "scared",
+     "id": "L144",
+     "t0": 382.162,
+     "t1": 384.172
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Better. I'll draw you one.",
+     "e": "happy",
+     "pose": "draw",
+     "id": "L145",
+     "t0": 384.472,
+     "t1": 386.136
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "In my real life, I draw comics. I never showed anyone.",
+     "pose": "draw",
+     "id": "L146",
+     "t0": 386.436,
+     "t1": 390.468
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Cole's hands are shaky. But they'll do.",
+     "pose": "draw",
+     "sfx": "pencil",
+     "id": "L147",
+     "t0": 390.768,
+     "t1": 393.285
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Once upon a time, there was a hero named Captain Mia.",
+     "insert": "comic_1",
+     "id": "L148",
+     "t0": 393.585,
+     "t1": 397.084
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "That's me!",
+     "e": "happy",
+     "sfx": "cute",
+     "id": "L149",
+     "t0": 397.384,
+     "t1": 398.458
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "She could fly. And she was never, ever hungry.",
+     "insert": "comic_1",
+     "id": "L150",
+     "t0": 398.758,
+     "t1": 401.83
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "Does Captain Mia have a big brother?",
+     "e": "happy",
+     "id": "L151",
+     "t0": 402.13,
+     "t1": 404.23
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "She does. He used to be a monster.",
+     "insert": "comic_2",
+     "id": "L152",
+     "t0": 404.53,
+     "t1": 406.685
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "But he's trying to be a hero now.",
+     "insert": "comic_2",
+     "id": "L153",
+     "t0": 406.985,
+     "t1": 409.076
+    },
+    {
+     "who": "MIA",
+     "mode": "t",
+     "text": "I like this Cole.",
+     "e": "happy",
+     "id": "L154",
+     "t0": 409.376,
+     "t1": 410.924
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "Can I keep it?",
+     "e": "happy",
+     "id": "L155",
+     "t0": 411.224,
+     "t1": 412.571
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "It's yours.",
+     "e": "happy",
+     "id": "L156",
+     "t0": 412.871,
+     "t1": 413.916
+    }
+   ],
+   "t0": 381.812,
+   "t1": 414.666,
+   "shots": [
+    {
+     "id": "S19_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 9163,
+     "f1": 9227
+    },
+    {
+     "id": "S19_02",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 9227,
+     "f1": 9274
+    },
+    {
+     "id": "S19_03",
+     "kind": "wide",
+     "arg": null,
+     "f0": 9274,
+     "f1": 9378
+    },
+    {
+     "id": "S19_04",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 9378,
+     "f1": 9446
+    },
+    {
+     "id": "S19_05",
+     "kind": "insert",
+     "arg": "comic_1",
+     "f0": 9446,
+     "f1": 9537
+    },
+    {
+     "id": "S19_06",
+     "kind": "med",
+     "arg": "MIA",
+     "f0": 9537,
+     "f1": 9570
+    },
+    {
+     "id": "S19_07",
+     "kind": "insert",
+     "arg": "comic_1",
+     "f0": 9570,
+     "f1": 9651
+    },
+    {
+     "id": "S19_08",
+     "kind": "med",
+     "arg": "MIA",
+     "f0": 9651,
+     "f1": 9709
+    },
+    {
+     "id": "S19_09",
+     "kind": "insert",
+     "arg": "comic_2",
+     "f0": 9709,
+     "f1": 9825
+    },
+    {
+     "id": "S19_10",
+     "kind": "med",
+     "arg": "MIA",
+     "f0": 9825,
+     "f1": 9909
+    },
+    {
+     "id": "S19_11",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 9909,
+     "f1": 9952
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "set": "flat",
+   "cam": "couch",
+   "tod": "night",
+   "cast": {
+    "OWEN": "couch"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Four days until the power goes off.",
+     "e": "worried",
+     "id": "L157",
+     "t0": 415.016,
+     "t1": 417.299
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "I can't get a job by Friday. I'm seventeen.",
+     "id": "L158",
+     "t0": 417.599,
+     "t1": 420.97
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "But I can draw.",
+     "e": "happy",
+     "id": "L159",
+     "t0": 421.27,
+     "t1": 422.593
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Panelly. The comic app. Account name: Captain Mia.",
+     "insert": "app_post",
+     "id": "L160",
+     "t0": 422.893,
+     "t1": 426.2
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Title: My little sister thinks I'm a monster.",
+     "insert": "app_post",
+     "id": "L161",
+     "t0": 426.5,
+     "t1": 429.401
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Post.",
+     "insert": "app_post",
+     "sfx": "click",
+     "id": "L162",
+     "t0": 429.701,
+     "t1": 430.405
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Eleven views. Okay. Go to sleep, Owen.",
+     "e": "tired",
+     "insert": "app_views_low",
+     "id": "L163",
+     "t0": 430.705,
+     "t1": 433.734
+    }
+   ],
+   "t0": 414.666,
+   "t1": 434.484,
+   "shots": [
+    {
+     "id": "S20_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 9952,
+     "f1": 10022
+    },
+    {
+     "id": "S20_02",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 10022,
+     "f1": 10110
+    },
+    {
+     "id": "S20_03",
+     "kind": "wide",
+     "arg": null,
+     "f0": 10110,
+     "f1": 10149
+    },
+    {
+     "id": "S20_04",
+     "kind": "insert",
+     "arg": "app_post",
+     "f0": 10149,
+     "f1": 10337
+    },
+    {
+     "id": "S20_05",
+     "kind": "insert",
+     "arg": "app_views_low",
+     "f0": 10337,
+     "f1": 10428
+    }
+   ]
+  },
+  {
+   "id": "S21",
+   "set": "flat",
+   "cam": "couch",
+   "tod": "day",
+   "cast": {
+    "OWEN": "couch"
+   },
+   "music": "rise",
+   "title": "DAY 3",
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "My phone won't stop buzzing.",
+     "sfx": "buzz",
+     "id": "L164",
+     "t0": 434.834,
+     "t1": 436.69
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Four hundred eighty thousand views?!",
+     "insert": "app_views_high",
+     "sfx": "sting",
+     "id": "L165",
+     "t0": 436.99,
+     "t1": 439.209
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Comments. Hundreds of them.",
+     "insert": "app_comments",
+     "id": "L166",
+     "t0": 439.509,
+     "t1": 441.258
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "'This made me call my brother.' 'Draw my family, I'll pay.'",
+     "insert": "app_comments",
+     "id": "L167",
+     "t0": 441.558,
+     "t1": 444.886
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Forty dollars a portrait. Twelve orders already.",
+     "insert": "app_orders",
+     "sfx": "cash",
+     "id": "L168",
+     "t0": 445.186,
+     "t1": 448.493
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "That's four hundred eighty dollars.",
+     "e": "shock",
+     "id": "L169",
+     "t0": 448.793,
+     "t1": 450.734
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "The lights stay on.",
+     "e": "happy",
+     "id": "L170",
+     "t0": 451.034,
+     "t1": 452.421
+    }
+   ],
+   "t0": 434.484,
+   "t1": 453.171,
+   "shots": [
+    {
+     "id": "S21_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 10428,
+     "f1": 10488
+    },
+    {
+     "id": "S21_02",
+     "kind": "insert",
+     "arg": "app_views_high",
+     "f0": 10488,
+     "f1": 10548
+    },
+    {
+     "id": "S21_03",
+     "kind": "insert",
+     "arg": "app_comments",
+     "f0": 10548,
+     "f1": 10684
+    },
+    {
+     "id": "S21_04",
+     "kind": "insert",
+     "arg": "app_orders",
+     "f0": 10684,
+     "f1": 10771
+    },
+    {
+     "id": "S21_05",
+     "kind": "close",
+     "arg": "OWEN",
+     "f0": 10771,
+     "f1": 10825
+    },
+    {
+     "id": "S21_06",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 10825,
+     "f1": 10876
+    }
+   ]
+  },
+  {
+   "id": "S22",
+   "set": "flat",
+   "cam": "door",
+   "tod": "day",
+   "cast": {
+    "TREY": "door",
+    "OWEN": "table"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "Cole! Let's go. The mall. Same as always.",
+     "e": "smirk",
+     "sfx": "knock",
+     "id": "L171",
+     "t0": 453.521,
+     "t1": 455.654
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Same as always. Cole fills his pockets and walks out.",
+     "e": "worried",
+     "id": "L172",
+     "t0": 455.954,
+     "t1": 459.559
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I'm not going, Trey.",
+     "e": "neutral",
+     "id": "L173",
+     "t0": 459.859,
+     "t1": 461.352
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "You're kidding. You've been weird all week.",
+     "e": "angry",
+     "id": "L174",
+     "t0": 461.652,
+     "t1": 463.423
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I've got work. Twelve portraits to draw.",
+     "e": "neutral",
+     "id": "L175",
+     "t0": 463.723,
+     "t1": 466.432
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "Portraits. You.",
+     "e": "confused",
+     "id": "L176",
+     "t0": 466.732,
+     "t1": 467.735
+    },
+    {
+     "who": "TREY",
+     "mode": "t",
+     "text": "Captain Mia. Everyone at school shares that comic. No way...",
+     "e": "confused",
+     "id": "L177",
+     "t0": 468.035,
+     "t1": 471.384
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "Whatever, man. Call me when you're normal again.",
+     "e": "angry",
+     "sfx": "door",
+     "id": "L178",
+     "t0": 471.684,
+     "t1": 473.924
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Sorry, Cole. I think your normal just changed.",
+     "e": "happy",
+     "id": "L179",
+     "t0": 474.224,
+     "t1": 477.339
+    }
+   ],
+   "t0": 453.171,
+   "t1": 478.089,
+   "shots": [
+    {
+     "id": "S22_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 10876,
+     "f1": 10943
+    },
+    {
+     "id": "S22_02",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 10943,
+     "f1": 11037
+    },
+    {
+     "id": "S22_03",
+     "kind": "wide",
+     "arg": null,
+     "f0": 11037,
+     "f1": 11080
+    },
+    {
+     "id": "S22_04",
+     "kind": "med",
+     "arg": "TREY",
+     "f0": 11080,
+     "f1": 11129
+    },
+    {
+     "id": "S22_05",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 11129,
+     "f1": 11202
+    },
+    {
+     "id": "S22_06",
+     "kind": "med",
+     "arg": "TREY",
+     "f0": 11202,
+     "f1": 11233
+    },
+    {
+     "id": "S22_07",
+     "kind": "wide",
+     "arg": null,
+     "f0": 11233,
+     "f1": 11320
+    },
+    {
+     "id": "S22_08",
+     "kind": "med",
+     "arg": "TREY",
+     "f0": 11320,
+     "f1": 11381
+    },
+    {
+     "id": "S22_09",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 11381,
+     "f1": 11474
+    }
+   ]
+  },
+  {
+   "id": "S23",
+   "set": "flat",
+   "cam": "door",
+   "tod": "dawn",
+   "cast": {
+    "DANA": "door",
+    "OWEN": "table"
+   },
+   "music": "sad",
+   "title": "DAY 4",
+   "lines": [
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "Cole. What is this?",
+     "e": "angry",
+     "insert": "notice_paid",
+     "sfx": "paper",
+     "id": "L180",
+     "t0": 478.439,
+     "t1": 479.676
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "Paid in full. One hundred eighty-six dollars.",
+     "insert": "notice_paid",
+     "id": "L181",
+     "t0": 479.976,
+     "t1": 482.707
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "Where did you get this money?",
+     "e": "angry",
+     "id": "L182",
+     "t0": 483.007,
+     "t1": 484.394
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "Please don't let it be stolen. Please. Not again.",
+     "e": "sad",
+     "id": "L183",
+     "t0": 484.694,
+     "t1": 487.617
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I earned it, Mom. Look.",
+     "e": "worried",
+     "pose": "phone",
+     "id": "L184",
+     "t0": 487.917,
+     "t1": 489.645
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I drew comics. People pay me for portraits.",
+     "insert": "app_orders",
+     "id": "L185",
+     "t0": 489.945,
+     "t1": 493.081
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "You... drew?",
+     "e": "confused",
+     "id": "L186",
+     "t0": 493.381,
+     "t1": 494.256
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "This one's for you. I didn't post it.",
+     "insert": "comic_mom",
+     "id": "L187",
+     "t0": 494.556,
+     "t1": 496.881
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "It's me. Asleep at the kitchen table. Still in my scrubs.",
+     "insert": "comic_mom",
+     "id": "L188",
+     "t0": 497.181,
+     "t1": 500.552
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "'My mom's real superpower: she never stops.'",
+     "insert": "comic_mom",
+     "id": "L189",
+     "t0": 500.852,
+     "t1": 503.689
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "Baby...",
+     "e": "cry",
+     "id": "L190",
+     "t0": 503.989,
+     "t1": 504.736
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "When did you start seeing me?",
+     "e": "cry",
+     "id": "L191",
+     "t0": 505.036,
+     "t1": 506.529
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "I didn't. Cole never did. But I see you now.",
+     "e": "sad",
+     "id": "L192",
+     "t0": 506.829,
+     "t1": 509.709
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I'm sorry, Mom. For all of it.",
+     "e": "sad",
+     "id": "L193",
+     "t0": 510.009,
+     "t1": 512.313
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "Thank you, sweetheart.",
+     "e": "cry",
+     "id": "L194",
+     "t0": 512.613,
+     "t1": 514.021
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "My boy came back.",
+     "e": "cry",
+     "id": "L195",
+     "t0": 514.321,
+     "t1": 515.558
+    }
+   ],
+   "t0": 478.089,
+   "t1": 516.308,
+   "shots": [
+    {
+     "id": "S23_01",
+     "kind": "insert",
+     "arg": "notice_paid",
+     "f0": 11474,
+     "f1": 11592
+    },
+    {
+     "id": "S23_02",
+     "kind": "med",
+     "arg": "DANA",
+     "f0": 11592,
+     "f1": 11633
+    },
+    {
+     "id": "S23_03",
+     "kind": "wide",
+     "arg": null,
+     "f0": 11633,
+     "f1": 11710
+    },
+    {
+     "id": "S23_04",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 11710,
+     "f1": 11759
+    },
+    {
+     "id": "S23_05",
+     "kind": "insert",
+     "arg": "app_orders",
+     "f0": 11759,
+     "f1": 11841
+    },
+    {
+     "id": "S23_06",
+     "kind": "med",
+     "arg": "DANA",
+     "f0": 11841,
+     "f1": 11869
+    },
+    {
+     "id": "S23_07",
+     "kind": "insert",
+     "arg": "comic_mom",
+     "f0": 11869,
+     "f1": 12020
+    },
+    {
+     "id": "S23_08",
+     "kind": "insert",
+     "arg": "comic_mom",
+     "f0": 12020,
+     "f1": 12096
+    },
+    {
+     "id": "S23_09",
+     "kind": "med",
+     "arg": "DANA",
+     "f0": 12096,
+     "f1": 12164
+    },
+    {
+     "id": "S23_10",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 12164,
+     "f1": 12240
+    },
+    {
+     "id": "S23_11",
+     "kind": "wide",
+     "arg": null,
+     "f0": 12240,
+     "f1": 12303
+    },
+    {
+     "id": "S23_12",
+     "kind": "med",
+     "arg": "DANA",
+     "f0": 12303,
+     "f1": 12344
+    },
+    {
+     "id": "S23_13",
+     "kind": "close",
+     "arg": "DANA",
+     "f0": 12344,
+     "f1": 12391
+    }
+   ]
+  },
+  {
+   "id": "S24",
+   "set": "flat",
+   "cam": "table",
+   "tod": "night",
+   "cast": {
+    "DANA": "table2",
+    "OWEN": "table"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "I made tea. Sit with me a minute.",
+     "e": "happy",
+     "id": "L196",
+     "t0": 516.658,
+     "t1": 518.727
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "You used to draw all the time, you know. When you were five.",
+     "e": "happy",
+     "id": "L197",
+     "t0": 519.027,
+     "t1": 522.056
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "Dinosaurs on every wall. Your dad hated it. I loved it.",
+     "e": "sad",
+     "id": "L198",
+     "t0": 522.356,
+     "t1": 525.812
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "After he left, you stopped. You stopped everything.",
+     "e": "sad",
+     "id": "L199",
+     "t0": 526.112,
+     "t1": 528.949
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "So Cole drew too. Before it all broke.",
+     "e": "sad",
+     "id": "L200",
+     "t0": 529.249,
+     "t1": 531.958
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Maybe I'll start again.",
+     "e": "happy",
+     "id": "L201",
+     "t0": 532.258,
+     "t1": 534.029
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "I'd like that. I'd like that a lot.",
+     "e": "happy",
+     "id": "L202",
+     "t0": 534.329,
+     "t1": 536.398
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "First time in two years he's sat at this table with me.",
+     "e": "cry",
+     "id": "L203",
+     "t0": 536.698,
+     "t1": 539.813
+    }
+   ],
+   "t0": 516.308,
+   "t1": 540.563,
+   "shots": [
+    {
+     "id": "S24_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 12391,
+     "f1": 12457
+    },
+    {
+     "id": "S24_02",
+     "kind": "med",
+     "arg": "DANA",
+     "f0": 12457,
+     "f1": 12537
+    },
+    {
+     "id": "S24_03",
+     "kind": "wide",
+     "arg": null,
+     "f0": 12537,
+     "f1": 12627
+    },
+    {
+     "id": "S24_04",
+     "kind": "med",
+     "arg": "DANA",
+     "f0": 12627,
+     "f1": 12702
+    },
+    {
+     "id": "S24_05",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 12702,
+     "f1": 12774
+    },
+    {
+     "id": "S24_06",
+     "kind": "wide",
+     "arg": null,
+     "f0": 12774,
+     "f1": 12824
+    },
+    {
+     "id": "S24_07",
+     "kind": "med",
+     "arg": "DANA",
+     "f0": 12824,
+     "f1": 12881
+    },
+    {
+     "id": "S24_08",
+     "kind": "close",
+     "arg": "DANA",
+     "f0": 12881,
+     "f1": 12974
+    }
+   ]
+  },
+  {
+   "id": "S25",
+   "set": "owen_room",
+   "cam": "desk",
+   "tod": "night",
+   "cast": {
+    "COLE": "desk"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "Price's drawer. Notebooks. Dozens of them.",
+     "e": "neutral",
+     "sfx": "paper",
+     "id": "L204",
+     "t0": 540.913,
+     "t1": 543.409
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "Comics. Really good comics.",
+     "e": "shock",
+     "id": "L205",
+     "t0": 543.709,
+     "t1": 545.629
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "And one about a big kid who shoves a small kid into a locker.",
+     "insert": "comic_locker",
+     "id": "L206",
+     "t0": 545.929,
+     "t1": 549.065
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "He drew me as a giant with no face.",
+     "insert": "comic_locker",
+     "sfx": "sting",
+     "id": "L207",
+     "t0": 549.365,
+     "t1": 551.584
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "That's what I am to him. A shape with no face.",
+     "e": "cry",
+     "id": "L208",
+     "t0": 551.884,
+     "t1": 554.529
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "He never showed anyone. Not even his mom.",
+     "e": "sad",
+     "id": "L209",
+     "t0": 554.829,
+     "t1": 557.154
+    }
+   ],
+   "t0": 540.563,
+   "t1": 557.904,
+   "shots": [
+    {
+     "id": "S25_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 12974,
+     "f1": 13049
+    },
+    {
+     "id": "S25_02",
+     "kind": "close",
+     "arg": "COLE",
+     "f0": 13049,
+     "f1": 13102
+    },
+    {
+     "id": "S25_03",
+     "kind": "insert",
+     "arg": "comic_locker",
+     "f0": 13102,
+     "f1": 13245
+    },
+    {
+     "id": "S25_04",
+     "kind": "close",
+     "arg": "COLE",
+     "f0": 13245,
+     "f1": 13316
+    },
+    {
+     "id": "S25_05",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 13316,
+     "f1": 13390
+    }
+   ]
+  },
+  {
+   "id": "S26",
+   "set": "shop",
+   "cam": "counter",
+   "tod": "day",
+   "cast": {
+    "OSEI": "counter",
+    "OWEN": "aisle",
+    "MIA": "aisle2"
+   },
+   "music": "warm",
+   "title": "DAY 5",
+   "lines": [
+    {
+     "who": "OSEI",
+     "mode": "s",
+     "text": "Ramsey. Hands where I can see them.",
+     "e": "angry",
+     "sfx": "bell",
+     "id": "L210",
+     "t0": 558.254,
+     "t1": 560.963
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Mr. Osei. Cole stole from him for a year.",
+     "e": "worried",
+     "id": "L211",
+     "t0": 561.263,
+     "t1": 564.484
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Sneakers for her. Size twelve kids. The real ones.",
+     "e": "neutral",
+     "id": "L212",
+     "t0": 564.784,
+     "t1": 568.133
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "The pink ones?!",
+     "e": "happy",
+     "sfx": "cute",
+     "id": "L213",
+     "t0": 568.433,
+     "t1": 569.728
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "And this. For the candy bars I took. Every one of them.",
+     "insert": "cash_counter",
+     "sfx": "cash",
+     "id": "L214",
+     "t0": 570.028,
+     "t1": 573.655
+    },
+    {
+     "who": "OSEI",
+     "mode": "t",
+     "text": "In twenty years, no kid has ever come back to pay.",
+     "e": "shock",
+     "id": "L215",
+     "t0": 573.955,
+     "t1": 577.475
+    },
+    {
+     "who": "OSEI",
+     "mode": "s",
+     "text": "...Keep the change for the little one.",
+     "e": "happy",
+     "id": "L216",
+     "t0": 577.775,
+     "t1": 580.356
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "They fit! They actually fit!",
+     "e": "happy",
+     "sfx": "cute",
+     "id": "L217",
+     "t0": 580.656,
+     "t1": 582.611
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Her old ones were two sizes too small. She never said a word.",
+     "e": "sad",
+     "id": "L218",
+     "t0": 582.911,
+     "t1": 586.986
+    }
+   ],
+   "t0": 557.904,
+   "t1": 587.736,
+   "shots": [
+    {
+     "id": "S26_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 13390,
+     "f1": 13470
+    },
+    {
+     "id": "S26_02",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 13470,
+     "f1": 13555
+    },
+    {
+     "id": "S26_03",
+     "kind": "wide",
+     "arg": null,
+     "f0": 13555,
+     "f1": 13642
+    },
+    {
+     "id": "S26_04",
+     "kind": "med",
+     "arg": "MIA",
+     "f0": 13642,
+     "f1": 13681
+    },
+    {
+     "id": "S26_05",
+     "kind": "insert",
+     "arg": "cash_counter",
+     "f0": 13681,
+     "f1": 13775
+    },
+    {
+     "id": "S26_06",
+     "kind": "close",
+     "arg": "OSEI",
+     "f0": 13775,
+     "f1": 13867
+    },
+    {
+     "id": "S26_07",
+     "kind": "med",
+     "arg": "OSEI",
+     "f0": 13867,
+     "f1": 13936
+    },
+    {
+     "id": "S26_08",
+     "kind": "med",
+     "arg": "MIA",
+     "f0": 13936,
+     "f1": 13990
+    },
+    {
+     "id": "S26_09",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 13990,
+     "f1": 14106
+    }
+   ]
+  },
+  {
+   "id": "S27",
+   "set": "flat",
+   "cam": "door",
+   "tod": "night",
+   "cast": {
+    "COLE": "door",
+    "OWEN": "table"
+   },
+   "music": "tense",
+   "title": "DAY 5, NIGHT",
+   "lines": [
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Price. We need to talk.",
+     "sfx": "knock",
+     "e": "worried",
+     "id": "L219",
+     "t0": 588.086,
+     "t1": 589.622
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "My own face. Standing at Cole's door.",
+     "e": "shock",
+     "id": "L220",
+     "t0": 589.922,
+     "t1": 592.674
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "I found something in your comic folder. An old story about two kids who swap.",
+     "e": "worried",
+     "id": "L221",
+     "t0": 592.974,
+     "t1": 597.07
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Same lightning storm. Same night. Same bus stop.",
+     "insert": "comic_swap",
+     "id": "L222",
+     "t0": 597.37,
+     "t1": 600.293
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "I think we can switch back. Friday night.",
+     "e": "neutral",
+     "id": "L223",
+     "t0": 600.593,
+     "t1": 602.961
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Friday. Two days.",
+     "e": "worried",
+     "id": "L224",
+     "t0": 603.261,
+     "t1": 604.648
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Five days ago I would have given anything to get out of this body.",
+     "e": "sad",
+     "id": "L225",
+     "t0": 604.948,
+     "t1": 608.98
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Now Mia sleeps with her new shoes on. Dana smiles when she comes home.",
+     "insert": "mia_shoes",
+     "id": "L226",
+     "t0": 609.28,
+     "t1": 613.931
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "But there's a problem.",
+     "e": "sad",
+     "id": "L227",
+     "t0": 614.231,
+     "t1": 615.639
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "When we switch back, they'll get the old me.",
+     "e": "sad",
+     "id": "L228",
+     "t0": 615.939,
+     "t1": 618.136
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "The guy who yells. The guy who takes the rice back.",
+     "e": "cry",
+     "id": "L229",
+     "t0": 618.436,
+     "t1": 621.167
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "So teach me.",
+     "e": "cry",
+     "id": "L230",
+     "t0": 621.467,
+     "t1": 622.555
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Teach you what?",
+     "e": "confused",
+     "id": "L231",
+     "t0": 622.855,
+     "t1": 623.964
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "How to be him. The brother she sees now.",
+     "e": "cry",
+     "id": "L232",
+     "t0": 624.264,
+     "t1": 626.547
+    }
+   ],
+   "t0": 587.736,
+   "t1": 627.297,
+   "shots": [
+    {
+     "id": "S27_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 14106,
+     "f1": 14158
+    },
+    {
+     "id": "S27_02",
+     "kind": "close",
+     "arg": "OWEN",
+     "f0": 14158,
+     "f1": 14231
+    },
+    {
+     "id": "S27_03",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 14231,
+     "f1": 14337
+    },
+    {
+     "id": "S27_04",
+     "kind": "insert",
+     "arg": "comic_swap",
+     "f0": 14337,
+     "f1": 14414
+    },
+    {
+     "id": "S27_05",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 14414,
+     "f1": 14478
+    },
+    {
+     "id": "S27_06",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 14478,
+     "f1": 14519
+    },
+    {
+     "id": "S27_07",
+     "kind": "wide",
+     "arg": null,
+     "f0": 14519,
+     "f1": 14623
+    },
+    {
+     "id": "S27_08",
+     "kind": "insert",
+     "arg": "mia_shoes",
+     "f0": 14623,
+     "f1": 14742
+    },
+    {
+     "id": "S27_09",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 14742,
+     "f1": 14842
+    },
+    {
+     "id": "S27_10",
+     "kind": "wide",
+     "arg": null,
+     "f0": 14842,
+     "f1": 14949
+    },
+    {
+     "id": "S27_11",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 14949,
+     "f1": 14982
+    },
+    {
+     "id": "S27_12",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 14982,
+     "f1": 15055
+    }
+   ]
+  },
+  {
+   "id": "S28",
+   "set": "flat",
+   "cam": "door",
+   "tod": "night",
+   "cast": {
+    "COLE": "door",
+    "OWEN": "table"
+   },
+   "music": "tense",
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Okay. Lesson one.",
+     "e": "happy",
+     "id": "L233",
+     "t0": 627.647,
+     "t1": 629.14
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "One egg. Half a bag of rice. And you share it.",
+     "e": "happy",
+     "id": "L234",
+     "t0": 629.44,
+     "t1": 632.619
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "That's it?",
+     "e": "confused",
+     "id": "L235",
+     "t0": 632.919,
+     "t1": 633.73
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "That's the hardest one.",
+     "e": "happy",
+     "id": "L236",
+     "t0": 634.03,
+     "t1": 635.566
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Two days. Two days to teach a bully how to be a brother.",
+     "wide": true,
+     "id": "L237",
+     "t0": 635.866,
+     "t1": 639.194
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "And somewhere in my real house, my mom just made pancakes for the wrong kid.",
+     "e": "worried",
+     "id": "L238",
+     "t0": 639.494,
+     "t1": 644.465
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "What happens if one of us doesn't want to switch back?",
+     "e": "worried",
+     "sfx": "boom",
+     "id": "L239",
+     "t0": 644.765,
+     "t1": 647.858
+    }
+   ],
+   "t0": 627.297,
+   "t1": 648.608,
+   "shots": [
+    {
+     "id": "S28_01",
+     "kind": "wide",
+     "arg": null,
+     "f0": 15055,
+     "f1": 15107
+    },
+    {
+     "id": "S28_02",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 15107,
+     "f1": 15190
+    },
+    {
+     "id": "S28_03",
+     "kind": "med",
+     "arg": "COLE",
+     "f0": 15190,
+     "f1": 15217
+    },
+    {
+     "id": "S28_04",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 15217,
+     "f1": 15261
+    },
+    {
+     "id": "S28_05",
+     "kind": "wide",
+     "arg": null,
+     "f0": 15261,
+     "f1": 15348
+    },
+    {
+     "id": "S28_06",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 15348,
+     "f1": 15411
+    },
+    {
+     "id": "S28_07",
+     "kind": "wide",
+     "arg": null,
+     "f0": 15411,
+     "f1": 15474
+    },
+    {
+     "id": "S28_08",
+     "kind": "med",
+     "arg": "OWEN",
+     "f0": 15474,
+     "f1": 15567
+    }
+   ]
+  },
+  {
+   "id": "S29",
+   "set": "flat",
+   "cam": "end",
+   "tod": "night",
+   "cast": {},
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Part two. Friday night.",
+     "insert": "end_card",
+     "id": "L240",
+     "t0": 648.958,
+     "t1": 650.686
+    }
+   ],
+   "t0": 648.608,
+   "t1": 659.436,
+   "shots": [
+    {
+     "id": "S29_01",
+     "kind": "insert",
+     "arg": "end_card",
+     "f0": 15567,
+     "f1": 15697
+    },
+    {
+     "id": "S29_02",
+     "kind": "insert",
+     "arg": "end_card",
+     "f0": 15697,
+     "f1": 15826
+    }
+   ]
+  }
+ ],
+ "total": 659.436
+}

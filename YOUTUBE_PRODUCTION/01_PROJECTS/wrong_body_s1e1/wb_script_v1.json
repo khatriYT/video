@@ -1,0 +1,1855 @@
+{
+ "title": "I Woke Up as My School Bully",
+ "scenes": [
+  {
+   "id": "S01",
+   "set": "flat",
+   "cam": "couch",
+   "tod": "night",
+   "cast": {
+    "OWEN": "couch"
+   },
+   "music": "tense",
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Ugh. My head.",
+     "e": "pain",
+     "sfx": "groan"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Why is my bed so lumpy?"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "This isn't my room.",
+     "e": "shock"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Pizza boxes. Energy drinks. A hole punched in the wall.",
+     "insert": "hole_wall"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "set": "flat",
+   "cam": "couch",
+   "tod": "night",
+   "cast": {
+    "OWEN": "couch",
+    "MIA": "hall"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "Cole? You didn't come home last night."
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Cole?",
+     "e": "shock"
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "I'm sorry. I'm sorry. I didn't eat the last noodles, I promise.",
+     "e": "scared"
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "Please don't yell."
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Hey. Hey, I'm not going to yell.",
+     "e": "worried"
+    },
+    {
+     "who": "MIA",
+     "mode": "t",
+     "text": "He always yells when he wakes up.",
+     "e": "scared"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "set": "flat",
+   "cam": "mirror",
+   "tod": "night",
+   "cast": {
+    "OWEN": "mirror"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Bathroom. Mirror. Please be me.",
+     "sfx": "footsteps"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "No.",
+     "insert": "mirror_reveal",
+     "sfx": "sting"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "No, no, no.",
+     "insert": "mirror_reveal"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "That's Cole Ramsey's face."
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Yesterday this guy shoved my head into a locker.",
+     "insert": "flash_locker"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "In front of the whole school.",
+     "insert": "flash_locker"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "And today... I am him.",
+     "e": "shock",
+     "sfx": "boom"
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "set": "flat",
+   "cam": "kitchen",
+   "tod": "night",
+   "cast": {
+    "OWEN": "kitchen"
+   },
+   "music": "tense",
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Okay. Breathe. Think like a scientist."
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "If I'm in Cole's body..."
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "then who's in mine?",
+     "e": "worried"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "His phone. Forty missed calls."
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "From... my number?",
+     "insert": "phone_calls",
+     "sfx": "buzz"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "set": "owen_room",
+   "cam": "desk",
+   "tod": "night",
+   "cast": {
+    "COLE": "desk"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Price! What did you do to me?!",
+     "e": "angry",
+     "pose": "phone"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "I woke up with glasses. And a cardigan. A cardigan, Price!",
+     "pose": "phone"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I didn't do anything. I woke up on your couch.",
+     "insert": "split_call"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Then fix it!",
+     "pose": "phone",
+     "e": "angry"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I don't know how! Do you?",
+     "insert": "split_call"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "Of course he doesn't. Nobody knows.",
+     "e": "worried",
+     "pose": "phone"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Fine. Rules. You don't tell anybody.",
+     "pose": "phone"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "And you stay away from my sister.",
+     "pose": "phone",
+     "e": "angry"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Your sister is hungry, Cole.",
+     "insert": "split_call"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "...",
+     "e": "sad",
+     "pose": "phone"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "There's rice. Top shelf.",
+     "pose": "phone",
+     "e": "sad"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "And don't you dare touch my stuff.",
+     "pose": "phone"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Then don't you dare upset my mom.",
+     "insert": "split_call"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "His mom made the bed. With me in it. Who does that?",
+     "e": "confused",
+     "pose": "phone"
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "set": "flat",
+   "cam": "kitchen",
+   "tod": "night",
+   "cast": {
+    "OWEN": "kitchen"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Empty fridge. One egg. Half a bag of rice.",
+     "insert": "fridge"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "And this.",
+     "sfx": "paper"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Final notice. Power off on Friday. One hundred eighty-six dollars.",
+     "insert": "notice"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Cole wears two-hundred-dollar sneakers to school every day."
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "And his fridge is empty?",
+     "e": "confused"
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "set": "flat",
+   "cam": "kitchen",
+   "tod": "dawn",
+   "cast": {
+    "OWEN": "stove"
+   },
+   "music": "warm",
+   "title": "DAY 1",
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Okay. Egg fried rice. My mom's recipe.",
+     "sfx": "sizzle"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "One egg, stretched as far as it goes."
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Little bit of soy sauce. Little bit of love.",
+     "e": "happy",
+     "sfx": "sizzle"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "set": "flat",
+   "cam": "table",
+   "tod": "dawn",
+   "cast": {
+    "OWEN": "stove",
+    "MIA": "table"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "MIA",
+     "mode": "t",
+     "text": "Cole is... cooking?",
+     "e": "confused"
+    },
+    {
+     "who": "MIA",
+     "mode": "t",
+     "text": "Cole never cooks. Cole eats my cereal and slams the door."
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Morning. You hungry?",
+     "e": "happy"
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "Is that for me?",
+     "e": "scared"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "All of it. Eat slow, it's hot."
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "You're not gonna take it back?"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Why would I take it back?",
+     "e": "sad"
+    },
+    {
+     "who": "MIA",
+     "mode": "t",
+     "text": "Last time he took it back and laughed.",
+     "e": "sad"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "What did you do to this kid, Cole?",
+     "e": "angry"
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "It's so good. It's really, really good!",
+     "e": "happy",
+     "sfx": "cute"
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "Cole, you have some too."
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I already ate.",
+     "e": "happy"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "I haven't eaten. But she needs it more."
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "set": "flat",
+   "cam": "door",
+   "tod": "dawn",
+   "cast": {
+    "DANA": "door",
+    "OWEN": "table"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "I'm home.",
+     "sfx": "door",
+     "e": "tired"
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "Twelve-hour shift. My feet are on fire.",
+     "e": "tired"
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "Wait. The dishes are done.",
+     "e": "confused"
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "And Cole is awake before noon?"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Hi, Mrs. Ram-- Hi, Mom.",
+     "e": "worried"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I saved you some rice. It's not much."
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "What do you want, Cole?",
+     "e": "tired"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Nothing. You must be tired. Sit down."
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "Last time he was nice, he wanted forty dollars for a game.",
+     "e": "tired"
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "Don't get your hopes up, Dana."
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "I'm going to bed. Don't break anything.",
+     "sfx": "door"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "She didn't even look at me.",
+     "e": "sad"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Okay. I guess Cole earned that.",
+     "e": "sad"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "set": "kids_room",
+   "cam": "bed",
+   "tod": "day",
+   "cast": {
+    "OWEN": "floor"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Mia's room. Crayons everywhere.",
+     "e": "neutral"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "A drawing on the wall. 'My family.'",
+     "insert": "mia_drawing"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Mom, in a nurse hat. Mia, holding a balloon.",
+     "insert": "mia_drawing"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "And a black scribble with horns and sharp teeth.",
+     "insert": "mia_drawing"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Underneath, in purple crayon: 'Cole.'",
+     "insert": "mia_drawing",
+     "sfx": "sting"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "She's seven. And she draws her brother as a monster.",
+     "e": "sad"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Okay, Cole. Let's fix your reputation.",
+     "e": "angry"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "set": "street",
+   "cam": "run",
+   "tod": "dawn",
+   "cast": {
+    "OWEN": "center"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Step one. This body.",
+     "e": "tired",
+     "sfx": "footsteps"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Cole looks strong. But he lives on chips and energy drinks."
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Half a mile and my lungs are on fire.",
+     "e": "pain"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "In my body, I ran every morning before school.",
+     "e": "tired"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Fine. We go slow. Every day a little farther.",
+     "e": "neutral"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Water instead of soda. Bed before two a.m.",
+     "e": "neutral"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "If I'm stuck in here, I'm taking care of it.",
+     "e": "happy"
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "set": "corridor",
+   "cam": "wide",
+   "tod": "day",
+   "cast": {
+    "OWEN": "center"
+   },
+   "music": "school",
+   "title": "SCHOOL",
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Walking into school as Cole Ramsey.",
+     "sfx": "school"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Everyone moves out of the way. Like I'm a shark.",
+     "wide": true
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "A kid just dropped all his books. Because I looked at him."
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Is this what Cole feels every day?",
+     "e": "worried"
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "set": "corridor",
+   "cam": "lockers",
+   "tod": "day",
+   "cast": {
+    "TREY": "left",
+    "COLE": "locker"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "Yo, look who's here. Price.",
+     "e": "smirk"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "Trey. My best friend. Who's now about to shove me.",
+     "e": "worried"
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "Cole! Perfect timing. Want to do the locker thing again?",
+     "e": "smirk"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "Oh no. The locker thing. That was my thing.",
+     "e": "scared"
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "set": "corridor",
+   "cam": "lockers",
+   "tod": "day",
+   "cast": {
+    "TREY": "left",
+    "COLE": "locker",
+    "OWEN": "right"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Leave him alone, Trey.",
+     "e": "angry"
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "What?",
+     "e": "confused"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I said leave him alone. Go to class.",
+     "e": "angry"
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "Whatever, man. You're being weird.",
+     "e": "confused",
+     "sfx": "footsteps"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "He saved me. As me. From my own best friend.",
+     "e": "confused"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "I didn't need your help.",
+     "e": "angry"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I know. I didn't need a locker in my face either.",
+     "e": "sad"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "...Fair.",
+     "e": "sad"
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "set": "classroom",
+   "cam": "front",
+   "tod": "day",
+   "cast": {
+    "HALE": "board",
+    "OWEN": "desk"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "HALE",
+     "mode": "s",
+     "text": "Ramsey. Since you're awake for once.",
+     "e": "smirk"
+    },
+    {
+     "who": "HALE",
+     "mode": "s",
+     "text": "Question four. Solve for x.",
+     "insert": "board_x"
+    },
+    {
+     "who": "HALE",
+     "mode": "t",
+     "text": "Here comes the shrug. Every single time.",
+     "e": "tired"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "x equals seven. You divide both sides by three first.",
+     "e": "neutral"
+    },
+    {
+     "who": "HALE",
+     "mode": "s",
+     "text": "...That's correct.",
+     "e": "shock"
+    },
+    {
+     "who": "HALE",
+     "mode": "t",
+     "text": "Twelve years teaching, and Cole Ramsey just showed his work.",
+     "e": "shock"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Oops. Cole doesn't know algebra. Note to self.",
+     "e": "worried"
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "set": "cafeteria",
+   "cam": "table",
+   "tod": "day",
+   "cast": {
+    "OWEN": "table",
+    "TREY": "stand"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Lunch. Cole's lunch is... nothing. A bag of chips.",
+     "e": "neutral",
+     "sfx": "school"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "The kid who dropped his books is eating alone.",
+     "e": "sad"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Hey. You want half? Sorry about this morning.",
+     "e": "happy"
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "Bro. Are you sick or something?",
+     "e": "confused"
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "You stood up for Price. You did math. Now you're sharing chips?",
+     "e": "confused"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Maybe I'm just tired of being a jerk, Trey.",
+     "e": "neutral"
+    },
+    {
+     "who": "TREY",
+     "mode": "t",
+     "text": "Something's wrong with him. Cole doesn't get tired of anything.",
+     "e": "angry"
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "The whole school's talking about you, man.",
+     "e": "smirk"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Good. Let them talk.",
+     "e": "happy"
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "set": "park",
+   "cam": "bench",
+   "tod": "dusk",
+   "cast": {
+    "COLE": "bench_l",
+    "OWEN": "bench_r"
+   },
+   "music": "sad",
+   "title": "DAY 1, EVENING",
+   "lines": [
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Your mom made me pancakes.",
+     "e": "confused"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "With a smiley face. Out of blueberries.",
+     "e": "confused"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "She does that.",
+     "e": "happy"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Then she asked about my day. Twice.",
+     "e": "sad"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Nobody asks about my day.",
+     "e": "sad"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Cole. Where's your dad?",
+     "e": "worried"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Left two years ago. Took the car and the savings.",
+     "e": "sad"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Mom works nights now. I'm supposed to watch Mia.",
+     "e": "sad"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "And the power bill?"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "I was gonna fix it.",
+     "e": "angry"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "How?",
+     "e": "neutral"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "...I don't know.",
+     "e": "sad"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "And the sneakers?"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Fakes. Twelve bucks online. Taped up inside.",
+     "e": "sad",
+     "insert": "sneakers"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "If you look tough, nobody asks why your lunch is empty.",
+     "e": "sad"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "For two years, I thought Cole Ramsey had everything.",
+     "e": "sad"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "He was hiding the same way I was. Just louder."
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "set": "owen_room",
+   "cam": "door",
+   "tod": "night",
+   "cast": {
+    "COLE": "desk",
+    "RUTH": "door"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "RUTH",
+     "mode": "s",
+     "text": "Owen, honey? I made cocoa. Can I come in?",
+     "e": "happy",
+     "sfx": "knock"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "She knocks. She actually knocks before she comes in.",
+     "e": "confused"
+    },
+    {
+     "who": "RUTH",
+     "mode": "s",
+     "text": "You were quiet at dinner. Is it the boy at school again?",
+     "e": "worried"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "The boy at school. She means me.",
+     "e": "sad"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Mom. Is that boy... really bad?",
+     "e": "sad"
+    },
+    {
+     "who": "RUTH",
+     "mode": "s",
+     "text": "I think he's a boy nobody is looking after.",
+     "e": "sad"
+    },
+    {
+     "who": "RUTH",
+     "mode": "s",
+     "text": "Hurt people hurt people, honey. It's not an excuse. But it's a reason.",
+     "e": "neutral"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "Nobody has ever said anything nice about me. Not even my teachers.",
+     "e": "cry"
+    },
+    {
+     "who": "RUTH",
+     "mode": "s",
+     "text": "Drink your cocoa before it gets cold. Love you.",
+     "e": "happy",
+     "sfx": "door"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "Love you. She just says it. Like it's easy.",
+     "e": "cry"
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "set": "kids_room",
+   "cam": "bed",
+   "tod": "night",
+   "cast": {
+    "OWEN": "floor",
+    "MIA": "bed"
+   },
+   "music": "warm",
+   "title": "DAY 2",
+   "lines": [
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "Cole? Can you read me a story?",
+     "e": "scared"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Better. I'll draw you one.",
+     "e": "happy",
+     "pose": "draw"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "In my real life, I draw comics. I never showed anyone.",
+     "pose": "draw"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Cole's hands are shaky. But they'll do.",
+     "pose": "draw",
+     "sfx": "pencil"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Once upon a time, there was a hero named Captain Mia.",
+     "insert": "comic_1"
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "That's me!",
+     "e": "happy",
+     "sfx": "cute"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "She could fly. And she was never, ever hungry.",
+     "insert": "comic_1"
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "Does Captain Mia have a big brother?",
+     "e": "happy"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "She does. He used to be a monster.",
+     "insert": "comic_2"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "But he's trying to be a hero now.",
+     "insert": "comic_2"
+    },
+    {
+     "who": "MIA",
+     "mode": "t",
+     "text": "I like this Cole.",
+     "e": "happy"
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "Can I keep it?",
+     "e": "happy"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "It's yours.",
+     "e": "happy"
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "set": "flat",
+   "cam": "couch",
+   "tod": "night",
+   "cast": {
+    "OWEN": "couch"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Four days until the power goes off.",
+     "e": "worried"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "I can't get a job by Friday. I'm seventeen."
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "But I can draw.",
+     "e": "happy"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Panelly. The comic app. Account name: Captain Mia.",
+     "insert": "app_post"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Title: My little sister thinks I'm a monster.",
+     "insert": "app_post"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Post.",
+     "insert": "app_post",
+     "sfx": "click"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Eleven views. Okay. Go to sleep, Owen.",
+     "e": "tired",
+     "insert": "app_views_low"
+    }
+   ]
+  },
+  {
+   "id": "S21",
+   "set": "flat",
+   "cam": "couch",
+   "tod": "day",
+   "cast": {
+    "OWEN": "couch"
+   },
+   "music": "rise",
+   "title": "DAY 3",
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "My phone won't stop buzzing.",
+     "sfx": "buzz"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Four hundred eighty thousand views?!",
+     "insert": "app_views_high",
+     "sfx": "sting"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Comments. Hundreds of them.",
+     "insert": "app_comments"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "'This made me call my brother.' 'Draw my family, I'll pay.'",
+     "insert": "app_comments"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Forty dollars a portrait. Twelve orders already.",
+     "insert": "app_orders",
+     "sfx": "cash"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "That's four hundred eighty dollars.",
+     "e": "shock"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "The lights stay on.",
+     "e": "happy"
+    }
+   ]
+  },
+  {
+   "id": "S22",
+   "set": "flat",
+   "cam": "door",
+   "tod": "day",
+   "cast": {
+    "TREY": "door",
+    "OWEN": "table"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "Cole! Let's go. The mall. Same as always.",
+     "e": "smirk",
+     "sfx": "knock"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Same as always. Cole fills his pockets and walks out.",
+     "e": "worried"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I'm not going, Trey.",
+     "e": "neutral"
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "You're kidding. You've been weird all week.",
+     "e": "angry"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I've got work. Twelve portraits to draw.",
+     "e": "neutral"
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "Portraits. You.",
+     "e": "confused"
+    },
+    {
+     "who": "TREY",
+     "mode": "t",
+     "text": "Captain Mia. Everyone at school shares that comic. No way...",
+     "e": "confused"
+    },
+    {
+     "who": "TREY",
+     "mode": "s",
+     "text": "Whatever, man. Call me when you're normal again.",
+     "e": "angry",
+     "sfx": "door"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Sorry, Cole. I think your normal just changed.",
+     "e": "happy"
+    }
+   ]
+  },
+  {
+   "id": "S23",
+   "set": "flat",
+   "cam": "door",
+   "tod": "dawn",
+   "cast": {
+    "DANA": "door",
+    "OWEN": "table"
+   },
+   "music": "sad",
+   "title": "DAY 4",
+   "lines": [
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "Cole. What is this?",
+     "e": "angry",
+     "insert": "notice_paid",
+     "sfx": "paper"
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "Paid in full. One hundred eighty-six dollars.",
+     "insert": "notice_paid"
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "Where did you get this money?",
+     "e": "angry"
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "Please don't let it be stolen. Please. Not again.",
+     "e": "sad"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I earned it, Mom. Look.",
+     "e": "worried",
+     "pose": "phone"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I drew comics. People pay me for portraits.",
+     "insert": "app_orders"
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "You... drew?",
+     "e": "confused"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "This one's for you. I didn't post it.",
+     "insert": "comic_mom"
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "It's me. Asleep at the kitchen table. Still in my scrubs.",
+     "insert": "comic_mom"
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "'My mom's real superpower: she never stops.'",
+     "insert": "comic_mom"
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "Baby...",
+     "e": "cry"
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "When did you start seeing me?",
+     "e": "cry"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "I didn't. Cole never did. But I see you now.",
+     "e": "sad"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "I'm sorry, Mom. For all of it.",
+     "e": "sad"
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "Thank you, sweetheart.",
+     "e": "cry"
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "My boy came back.",
+     "e": "cry"
+    }
+   ]
+  },
+  {
+   "id": "S24",
+   "set": "flat",
+   "cam": "table",
+   "tod": "night",
+   "cast": {
+    "DANA": "table2",
+    "OWEN": "table"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "I made tea. Sit with me a minute.",
+     "e": "happy"
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "You used to draw all the time, you know. When you were five.",
+     "e": "happy"
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "Dinosaurs on every wall. Your dad hated it. I loved it.",
+     "e": "sad"
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "After he left, you stopped. You stopped everything.",
+     "e": "sad"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "So Cole drew too. Before it all broke.",
+     "e": "sad"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Maybe I'll start again.",
+     "e": "happy"
+    },
+    {
+     "who": "DANA",
+     "mode": "s",
+     "text": "I'd like that. I'd like that a lot.",
+     "e": "happy"
+    },
+    {
+     "who": "DANA",
+     "mode": "t",
+     "text": "First time in two years he's sat at this table with me.",
+     "e": "cry"
+    }
+   ]
+  },
+  {
+   "id": "S25",
+   "set": "owen_room",
+   "cam": "desk",
+   "tod": "night",
+   "cast": {
+    "COLE": "desk"
+   },
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "Price's drawer. Notebooks. Dozens of them.",
+     "e": "neutral",
+     "sfx": "paper"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "Comics. Really good comics.",
+     "e": "shock"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "And one about a big kid who shoves a small kid into a locker.",
+     "insert": "comic_locker"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "He drew me as a giant with no face.",
+     "insert": "comic_locker",
+     "sfx": "sting"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "That's what I am to him. A shape with no face.",
+     "e": "cry"
+    },
+    {
+     "who": "COLE",
+     "mode": "t",
+     "text": "He never showed anyone. Not even his mom.",
+     "e": "sad"
+    }
+   ]
+  },
+  {
+   "id": "S26",
+   "set": "shop",
+   "cam": "counter",
+   "tod": "day",
+   "cast": {
+    "OSEI": "counter",
+    "OWEN": "aisle",
+    "MIA": "aisle2"
+   },
+   "music": "warm",
+   "title": "DAY 5",
+   "lines": [
+    {
+     "who": "OSEI",
+     "mode": "s",
+     "text": "Ramsey. Hands where I can see them.",
+     "e": "angry",
+     "sfx": "bell"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Mr. Osei. Cole stole from him for a year.",
+     "e": "worried"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Sneakers for her. Size twelve kids. The real ones.",
+     "e": "neutral"
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "The pink ones?!",
+     "e": "happy",
+     "sfx": "cute"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "And this. For the candy bars I took. Every one of them.",
+     "insert": "cash_counter",
+     "sfx": "cash"
+    },
+    {
+     "who": "OSEI",
+     "mode": "t",
+     "text": "In twenty years, no kid has ever come back to pay.",
+     "e": "shock"
+    },
+    {
+     "who": "OSEI",
+     "mode": "s",
+     "text": "...Keep the change for the little one.",
+     "e": "happy"
+    },
+    {
+     "who": "MIA",
+     "mode": "s",
+     "text": "They fit! They actually fit!",
+     "e": "happy",
+     "sfx": "cute"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Her old ones were two sizes too small. She never said a word.",
+     "e": "sad"
+    }
+   ]
+  },
+  {
+   "id": "S27",
+   "set": "flat",
+   "cam": "door",
+   "tod": "night",
+   "cast": {
+    "COLE": "door",
+    "OWEN": "table"
+   },
+   "music": "tense",
+   "title": "DAY 5, NIGHT",
+   "lines": [
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Price. We need to talk.",
+     "sfx": "knock",
+     "e": "worried"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "My own face. Standing at Cole's door.",
+     "e": "shock"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "I found something in your comic folder. An old story about two kids who swap.",
+     "e": "worried"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "Same lightning storm. Same night. Same bus stop.",
+     "insert": "comic_swap"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "I think we can switch back. Friday night.",
+     "e": "neutral"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Friday. Two days.",
+     "e": "worried"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Five days ago I would have given anything to get out of this body.",
+     "e": "sad"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Now Mia sleeps with her new shoes on. Dana smiles when she comes home.",
+     "insert": "mia_shoes"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "But there's a problem.",
+     "e": "sad"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "When we switch back, they'll get the old me.",
+     "e": "sad"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "The guy who yells. The guy who takes the rice back.",
+     "e": "cry"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "So teach me.",
+     "e": "cry"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Teach you what?",
+     "e": "confused"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "How to be him. The brother she sees now.",
+     "e": "cry"
+    }
+   ]
+  },
+  {
+   "id": "S28",
+   "set": "flat",
+   "cam": "door",
+   "tod": "night",
+   "cast": {
+    "COLE": "door",
+    "OWEN": "table"
+   },
+   "music": "tense",
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "Okay. Lesson one.",
+     "e": "happy"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "One egg. Half a bag of rice. And you share it.",
+     "e": "happy"
+    },
+    {
+     "who": "COLE",
+     "mode": "s",
+     "text": "That's it?",
+     "e": "confused"
+    },
+    {
+     "who": "OWEN",
+     "mode": "s",
+     "text": "That's the hardest one.",
+     "e": "happy"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Two days. Two days to teach a bully how to be a brother.",
+     "wide": true
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "And somewhere in my real house, my mom just made pancakes for the wrong kid.",
+     "e": "worried"
+    },
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "What happens if one of us doesn't want to switch back?",
+     "e": "worried",
+     "sfx": "boom"
+    }
+   ]
+  },
+  {
+   "id": "S29",
+   "set": "flat",
+   "cam": "end",
+   "tod": "night",
+   "cast": {},
+   "music": null,
+   "title": null,
+   "lines": [
+    {
+     "who": "OWEN",
+     "mode": "t",
+     "text": "Part two. Friday night.",
+     "insert": "end_card"
+    }
+   ]
+  }
+ ]
+}
