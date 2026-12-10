@@ -171,5 +171,18 @@
    "lean_mode": "disk ~1 GB free: no 1080p master, no scene clips, no audio stems; upload v1/v2 superseded (untracked, gitignored)",
    "rebuild": "EP=airport python3 episode.py render S01..S106; EP=airport OUTV=N ATRIM=-0.4 python3 assemble_museum.py upload"
   }
+ },
+ "next_video_5": {
+  "title": "I Woke Up as My School Bully",
+  "series": "Wrong Body S1E1 (new fiction format; Part 2 promised 'Friday night')",
+  "folder": "01_PROJECTS/wrong_body_s1e1",
+  "owner_instruction_2026-12-10": "study reference https://youtu.be/TFxHq9jI-7k (HalfTheMan body-swap story) and make our first best video in that style; owner chose: bully's body, 3D rooms + flat 2D, ~11-12 min",
+  "reference_study": "01_PROJECTS/wrong_body_s1e1/STYLE_REFERENCE_v1.md (learned from captions, storyboards, thumbnail via yt-dlp; video streams blocked, so no full-motion watch). Nothing copied.",
+  "code": "tools/wrongbody: script_wb (-> wb_script_v2.json), tts_wb, sets_wb (Blender EEVEE), plates_wb, cast_wb, inserts_wb, ep_wb (timeline|stills|render|audio|final), audio_wb, thumbs_wb",
+  "spec": "10:59, 221 shots, longest set shot 4.83 s, mix v2 -14.6 LUFS / -1.4 dBTP before AAC",
+  "status": "rendering final",
+  "upload_text": "01_PROJECTS/wrong_body_s1e1/12_Exports/wrong_body_s1e1_UPLOAD_TEXT_v1.md",
+  "thumbnail": "01_PROJECTS/wrong_body_s1e1/13_Thumbnails/thumb_A_his_body_v2.png (B v2 for A/B)",
+  "render_notes": "full shot render ~2h10m on 4 cores; Blender plate ~1 min each at 2304x1296"
  }
 }
