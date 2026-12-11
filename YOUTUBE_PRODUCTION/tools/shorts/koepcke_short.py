@@ -105,6 +105,26 @@ def plate(name):
         g = Image.linear_gradient("L").resize((PW, PH)).point(lambda v: int(255 * clamp01(1 - v / 255 / 0.22) ** 1.4))
         tint = ImageChops.multiply(im.convert("RGB"), Image.new("RGB", (PW, PH), (128, 170, 232)))
         im = Image.composite(tint, im.convert("RGB"), g).convert("RGBA")
+    if name == "station_day":                                   # dappled leaf shadows so the open lawn is not flat
+        import random
+        rnd = random.Random(11)
+        m = Image.new("L", (PW, PH), 0)
+        d = ImageDraw.Draw(m)
+        for _ in range(70):
+            y = rnd.uniform(1560, PH)
+            k = (y - 1480) / (PH - 1480)                            # nearer the camera: bigger blotches
+            w = rnd.uniform(60, 200) * (0.5 + 1.6 * k)
+            x = rnd.uniform(-100, PW + 100)
+            d.ellipse([x - w, y - w * 0.28, x + w, y + w * 0.28], fill=int(rnd.uniform(120, 255)))
+        m = m.filter(ImageFilter.GaussianBlur(16)).point(lambda v: int(v * 0.5))
+        rgb = im.convert("RGB")
+        im = Image.composite(ImageChops.multiply(rgb, Image.new("RGB", (PW, PH), (120, 150, 125))), rgb, m).convert("RGBA")
+    if name == "river_dusk":                                    # grey sky gaps in the canopy read as white holes: warm them to dusk
+        rgb = im.convert("RGB")
+        top = Image.linear_gradient("L").resize((PW, PH)).point(lambda v: int(255 * clamp01((0.36 - v / 255) / 0.04)))
+        m = ImageChops.multiply(rgb.getchannel("B").point(lambda v: 255 if v > 60 else 0), top).filter(ImageFilter.GaussianBlur(2))
+        tint = ImageChops.multiply(rgb, Image.new("RGB", (PW, PH), (250, 158, 128)))
+        im = Image.composite(tint, rgb, m).convert("RGBA")
     return im
 
 
@@ -1062,26 +1082,34 @@ def r_walk(sh, t, u):
     return scene, "jungle", [lambda img: day_counter(img, t, day_value(t))]
 
 
+def water_pt(px, py):
+    """A point on the jungle_mid stream surface; its scale (ppm) is linear in y on a ground plane, fitted to two stream marks."""
+    _, y0, p0 = mk("jungle_mid", "juliane")
+    _, y1, p1 = mk("jungle_mid", "s0")
+    return px, py, p0 + (py - y0) * (p1 - p0) / (y1 - y0)
+
+
 def r_wade(sh, t, u):
-    jx, jy, ppm = mk("jungle_mid", "juliane")
-    cam = Cam(PW / 2 + 40, PH / 2 + 80, lerp(1.08, 1.16, u))
+    jx, jy, ppm = water_pt(930, 1450)                          # nearer + left of the bank mark: bigger, off the frame edge
+    cam = Cam(lerp(700, 760, u), PH / 2 + 80, lerp(1.08, 1.16, u))
     scene = bgshot(cam, "jungle_mid")
     x, y = cam.pt(jx, jy)
     h = jungle_actor_h("juliane", ppm, cam.z) * 1.15
-    x += lerp(-60, 60, u)
-    put_actor(scene, "juliane", "tired", x, y + 6 * math.sin(t * 9), h, "jungle", t, crop=0.7, shadow=False)
-    ripples(scene, x, y - 0.3 * h, h * 0.24, t)
-    splash(scene, x, y - 0.3 * h, h * 0.25, t, seed=2)
+    x += lerp(-40, 40, u)
+    wl = y + 4 * math.sin(t * 9)                                # waterline = stream surface at the mark
+    put_actor(scene, "juliane", "tired", x, wl + 0.3 * h, h, "jungle", t, crop=0.7, shadow=False)
+    ripples(scene, x, wl, h * 0.24, t)
+    splash(scene, x, wl, h * 0.25, t, seed=2)
     return scene, "jungle", [lambda img: day_counter(img, t, day_value(t))]
 
 
 def r_swim(sh, t, u):
-    jx, jy, ppm = mk("jungle_mid", "juliane")
+    jx, jy, ppm = water_pt(980, 1380)
     cam = Cam(jx, jy - 0.6 * ppm, lerp(1.25, 1.35, u))
     scene = bgshot(cam, "jungle_mid")
     x, y = cam.pt(jx, jy)
     h = jungle_actor_h("juliane", ppm, cam.z) * 1.3
-    wl = y - 0.66 * h + 8 * math.sin(t * 6)
+    wl = y + 6 * math.sin(t * 6)                                # waterline = stream surface at the mark
     x += lerp(-40, 40, u)
     put_actor(scene, "juliane", "worried", x, wl + 0.78 * h, h, "jungle", t, crop=0.24, shadow=False)
     d = ImageDraw.Draw(scene, "RGBA")
@@ -1090,8 +1118,13 @@ def r_swim(sh, t, u):
         ph = math.sin(a + (0 if s > 0 else math.pi))
         if ph > 0:
             cx, cy = x + s * h * 0.2, wl - ph * h * 0.12
-            d.line([(x + s * h * 0.08, wl), (cx, cy), (cx + s * h * 0.08, wl - ph * 0.04 * h)], fill=(214, 168, 132, 255), width=int(h * 0.035),
-                   joint="curve")
+            arm = [(x + s * h * 0.08, wl), (cx, cy), (cx + s * h * 0.08, wl - ph * 0.04 * h)]
+            aw = int(h * 0.04)
+            d.line(arm, fill=(40, 30, 26, 255), width=aw + 6, joint="curve")          # ink outline like the cast
+            d.line(arm, fill=(214, 168, 132, 255), width=aw, joint="curve")
+            hx, hy = arm[-1]
+            d.ellipse([hx - aw * 0.8 - 3, hy - aw * 0.8 - 3, hx + aw * 0.8 + 3, hy + aw * 0.8 + 3], fill=(40, 30, 26, 255))
+            d.ellipse([hx - aw * 0.8, hy - aw * 0.8, hx + aw * 0.8, hy + aw * 0.8], fill=(214, 168, 132, 255))
     ripples(scene, x, wl, h * 0.3, t, 4)
     splash(scene, x + 50, wl, h * 0.3, t, seed=7)
     return scene, "jungle", [lambda img: day_counter(img, t, day_value(t))]
@@ -1118,7 +1151,7 @@ def lantern_xy():
 def r_rescue(sh, t, u):
     jx, jy, ppm = mk("river_dusk", "juliane")
     mx_, my_, mppm = mk("river_dusk", "men")
-    cam = Cam(lerp(PW / 2 + 60, jx, 0.3 * u), PH / 2 + 40, lerp(0.98, 1.1, ease(u)))
+    cam = Cam(lerp(PW / 2 + 20, 560, ease(u)), PH / 2 + 40, lerp(0.98, 1.1, ease(u)))   # pans left with the arrivals
     scene = bgshot(cam, "river_dusk")
     lx, ly = cam.pt(*lantern_xy())
     screen_at(scene, glow(190, (255, 170, 70)), lx, ly, 0.55 + 0.1 * math.sin(t * 13) + 0.05 * math.sin(t * 31))
@@ -1129,15 +1162,20 @@ def r_rescue(sh, t, u):
     k = ease((t - tr) / 1.0)
     if k > 0:                                                   # two figures arrive (generic silhouettes)
         for j, name in enumerate(("osei", "hale")):
-            ex, ey = cam.pt(mx_ - (0.6 - 1.2 * j) * mppm, my_)
+            ex, ey = cam.pt(mx_ - (0.5 - 0.8 * j) * mppm, my_)      # both stop left of her, clear of her face
             sx = lerp(-200 - 140 * j, ex, k)
+            ey -= abs(math.sin(t * 2 * math.pi * 1.8 + j)) * 10 * (1 - k)   # walking bob until they stop
             hh = C.CAST[name]["H"] * mppm * cam.z
             sp = actor(name, "idle", "neutral", False, int(hh) // 4 * 4, j == 1, "dusk")
-            sil = Image.new("RGBA", sp.size, (18, 16, 20, 255))
-            sil.putalpha(sp.getchannel("A"))
-            rim = actor(name, "idle", "neutral", False, int(hh) // 4 * 4, j == 1, "dusk")
-            scene.paste(rim, (int(sx - sp.width / 2), int(ey - sp.height)), rim)
-            scene.paste(sil, (int(sx - sp.width / 2) + 6, int(ey - sp.height) + 2), sil.getchannel("A").point(lambda v: int(v * 0.86)))
+            a = sp.getchannel("A")
+            sil = Image.new("RGBA", sp.size, (20, 16, 20, 255))       # solid silhouette: no faces (who found her is not shown)
+            sil.putalpha(a)
+            rim_a = ImageChops.subtract(a, ImageChops.offset(a, -5, 0)).point(lambda v: int(v * 0.85))
+            rim = Image.new("RGBA", sp.size, (255, 166, 84, 255))       # warm lantern rim on the side facing the light
+            rim.putalpha(rim_a)
+            pos = (int(sx - sp.width / 2), int(ey - sp.height))
+            scene.paste(sil, pos, sil)
+            scene.paste(rim, pos, rim)
     return scene, "dusk", []
 
 
@@ -1186,7 +1224,7 @@ def r_station(sh, t, u):
         if t >= te:
             k = clamp01((t - te) / 0.4)
             img.paste(ImageChops.multiply(img, solid((90, 90, 96))), (0, 0), Image.new("L", (W, H), int(255 * k)))
-            text_pop(img, "COULD YOU SURVIVE", W / 2, 760, 104, t, te)
+            text_pop(img, "COULD YOU SURVIVE", W / 2, 770, 84, t, te)            # 84 px: fits 1080 with the pop overshoot
             text_pop(img, "11 DAYS?", W / 2, 930, 200, t, te + 0.15, col=YEL, stroke=14)
     return scene, "today", [ui]
 

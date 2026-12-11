@@ -533,15 +533,16 @@ def set_station(var):
     box((lx, ly - 2.9, 2.3), (10.6, 0.08, 0.08), wood)
     for k in range(5):                                                                            # steps
         box((lx + 3.2, ly - 3.4 - k * 0.32, 1.1 - k * 0.24), (1.4, 0.32, 0.08), wood)
-    bpy.ops.object.text_add(location=(lx - 4.4, ly - 4.66, 1.24), rotation=(math.radians(90), 0, math.radians(8)))
+    sx = lx - 3.7                                                                                 # sign: fully inside the frame
+    bpy.ops.object.text_add(location=(sx, ly - 4.66, 1.24), rotation=(math.radians(90), 0, math.radians(8)))
     t = bpy.context.object
     t.data.body = "RESEARCH\nSTATION"
-    t.data.size = 0.36
+    t.data.size = 0.32
     t.data.align_x = "CENTER"
     t.data.extrude = 0.01
     put(t, mat("#F4EBD8", 0.6))
-    box((lx - 4.4, ly - 4.55, 1.45), (1.9, 0.08, 1.0), wood, rot=(0, 0, math.radians(8)))
-    cyl((lx - 4.4, ly - 4.5, 0.6), 0.07, 1.2, wood, verts=8)
+    box((sx, ly - 4.55, 1.45), (1.7, 0.08, 0.9), wood, rot=(0, 0, math.radians(8)))
+    cyl((sx, ly - 4.5, 0.6), 0.07, 1.2, wood, verts=8)
     bark = mat("#5A4A38", 0.9)
     for k in range(60):
         a = R.uniform(0, 3.14)
@@ -555,7 +556,7 @@ def set_station(var):
         ball((x, y, R.uniform(0.6, 1.4)), 0.18, hel, scale=(0.6, 0.6, 1.6), sub=1)
         ball((x, y, 0.5), 0.6, mat(GREENS[k % 7], 0.8), scale=(1, 1, 0.8), sub=2)
     sun((42, 0, 150), 5.0, "#FFF4DD", angle=1.5)
-    MARKS["juliane"] = (lx - 2.6, ly - 6.0, 0.0)
+    MARKS["juliane"] = (lx - 1.4, ly - 6.0, 0.0)                                                  # centred, clear of the sign
     return camera((-1.2, -1.0, 1.75), (-0.6, ly, 3.6), 26)
 
 
