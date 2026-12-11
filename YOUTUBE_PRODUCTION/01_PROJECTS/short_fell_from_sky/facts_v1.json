@@ -1,0 +1,18 @@
+{
+ "_rule": "Only these sourced facts may be narrated or shown as claims. Sets, clothes, weather look, plane design and rescue staging are illustration.",
+ "story": "Juliane Koepcke (now Diller), LANSA Flight 508, Peru, 24 Dec 1971",
+ "facts": {
+  "F1": {"claim": "On 24 December 1971, 17-year-old Juliane Koepcke and her mother boarded LANSA Flight 508 from Lima to Pucallpa, to spend Christmas with her father.",
+         "src": ["https://www.nzherald.co.nz/world/she-fell-3000-metres-and-walked-away-the-17-year-old-sole-survivor-of-amazon-plane-crash/R5ULJHN6ONWTYEOM57SCZRIRGE", "https://wikipedia.com/wiki/Juliane_Koepcke"]},
+  "F2": {"claim": "Over the rainforest the plane was struck by lightning and broke apart in mid-air.",
+         "src": ["https://history.howstuffworks.com/historical-figures/juliane-koepcke.htm", "https://wikipedia.com/wiki/Juliane_Koepcke"]},
+  "F3": {"claim": "She fell about 3,000 m (about 10,000 ft) still strapped into her seat row, which landed in dense foliage.",
+         "src": ["https://www.irishtimes.com/life-and-style/people/she-fell-3km-out-of-the-sky-and-walked-away-1.4600329", "https://allthatsinteresting.com/why-crashing-a-plane-isnt-so-easy"]},
+  "F4": {"claim": "Her father had taught her to follow water downstream because it leads to people.", "src": ["https://wikipedia.com/wiki/Juliane_Koepcke", "https://history.howstuffworks.com/historical-figures/juliane-koepcke.htm"]},
+  "F5": {"claim": "For 11 days she walked, waded and swam before she was rescued.", "src": ["https://inkl.com/news/how-teenager-juliane-koepcke-survived-a-plane-crash-and-solo-11-day-trek-out-of-the-amazon", "https://wikipedia.com/wiki/Juliane_Koepcke"]},
+  "F6": {"claim": "She was the only survivor; her mother was among those killed.", "src": ["https://www.snopes.com/fact-check/juliane-koepcke-plane-crash/", "https://wikipedia.com/wiki/Juliane_Koepcke"]},
+  "F7": {"claim": "She became a biologist (mammalogist, bats); in 2000 she took over the Panguana research station in the Peruvian rainforest that her parents founded, still runs it, and works to protect it.",
+         "src": ["https://wikipedia.com/wiki/Juliane_Koepcke", "https://panguana.de/wp-content/uploads/2023/09/Panguana-and-Juliane-Diller-in-NYT.pdf", "https://peru21.pe/peru/juliane-koepcke-ese-bosque-me-salvo-la-vida/"]}
+ },
+ "not_used_unverified_or_disputed": ["who found her (loggers vs fishermen)", "exact death toll (91 vs 92 aboard)", "time she regained consciousness", "her injuries in detail", "maggots/petrol detail"]
+}

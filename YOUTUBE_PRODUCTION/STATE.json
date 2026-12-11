@@ -1,6 +1,6 @@
 {
  "_read_me_first": "Compact project state. Read this file instead of re-reading code/docs. Update it after each step.",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "repo": {
   "name": "khatriYT/video",
   "branch": "ccr-82bff6bd-fiyrgo",
@@ -221,5 +221,21 @@
    "bible": "VISUAL_BIBLE_v1.md"
   },
   "how_to_resume": "cd tools/shorts; OUTV=<next> JOBS=4 python3 homework_short.py render"
+ },
+ "short_3": {
+  "status": "IN PROGRESS 2026-12-11: plates rendering, compositor + audio written, stills reviewed (fall, cabin, strike, breakup, landing, days, protect)",
+  "request": "generate 1 more 40 seconds but use more high graphics and visuals, designs",
+  "title": "She Fell 10,000 Feet... and Survived #shorts",
+  "story": "Juliane Koepcke, LANSA 508, 24 Dec 1971 (true story; facts_v1.json F1-F7 with sources; disputed details listed as not used)",
+  "folder": "01_PROJECTS/short_fell_from_sky",
+  "look": "native vertical Blender EEVEE plates 1242x2208 (volumetrics, god rays, AgX Punchy, fg layers) + lit 2D cast (cel shadow, rim, contact shadow) + particles, lightning, plane break-up, grade/bloom/vignette/grain, karaoke captions",
+  "code": "tools/shorts/sets_jk.py + plates_jk.sh (Blender sets), koepcke_short.py (tts|timeline|stills|render), audio_jk.py, jk_lines.py; new CAST keys juliane, maria, hans, juliane_old",
+  "files": {
+   "voices": "10_Audio/lines_v1/J01..J11_v1.wav (am_michael 1.06)",
+   "plates": "renders/plates/*.png + *.json marks (gitignored; rebuild with tools/shorts/plates_jk.sh, ~25 min)",
+   "bible": "VISUAL_BIBLE_v1.md",
+   "upload_text": "12_Exports/she_fell_from_the_sky_SHORT_UPLOAD_TEXT_v1.md"
+  },
+  "how_to_resume": "cd tools/shorts; ./plates_jk.sh (skips existing); SCRATCH=<dir> python3 koepcke_short.py stills; OUTV=<next> JOBS=4 python3 koepcke_short.py render"
  }
 }

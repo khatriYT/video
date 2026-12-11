@@ -52,6 +52,16 @@ CAST = {
     "neyman": dict(H=1.76, head=(0.28, 0.31), sh=0.44, hip=0.38, skin="#E8B48E", top="#5E636E", top2="#F4F1EA",
                    legs="#4A4E58", shoes="#2A2A30", hair="#8E8A84", style="bald", brows=1.1, glasses="rect",
                    tie="#8C2F2F", mustache=True),
+    # "She Fell From the Sky" Short (illustrations, not likenesses)
+    "juliane": dict(H=1.66, head=(0.26, 0.30), sh=0.38, hip=0.31, skin="#F0C4A0", top="#E9E2CF", top2="#C9B48A",
+                    legs="#F0C4A0", shoes="#8A6A4A", hair="#C49A5C", style="long", brows=0.9, dress=True, bare_arms=True),
+    "maria": dict(H=1.68, head=(0.26, 0.30), sh=0.38, hip=0.34, skin="#EDC3A0", top="#5E7F9A", top2="#F4F1EA",
+                  legs="#3B3F4C", shoes="#4A3A30", hair="#4A3528", style="bun", brows=0.9, glasses="round"),
+    "hans": dict(H=1.80, head=(0.27, 0.31), sh=0.44, hip=0.36, skin="#E8B890", top="#9A8A5A", top2="#E8E2D6",
+                 legs="#5A5244", shoes="#3A2A22", hair="#6B5A48", style="short", brows=1.1, glasses="rect", cardigan=True),
+    "juliane_old": dict(H=1.64, head=(0.26, 0.30), sh=0.38, hip=0.34, skin="#EDBE9C", top="#6E7E52", top2="#E8E2D6",
+                        legs="#5A5244", shoes="#4A3A30", hair="#D9D3C6", style="long", brows=0.9, glasses="rect",
+                        cardigan=True),
     "ruth": dict(H=1.66, head=(0.26, 0.30), sh=0.38, hip=0.34, skin="#B87A55", top="#E2793A", top2="#F4F1EA",
                  legs="#3B3F4C", shoes="#6B4A33", hair="#1E1A1A", style="puff", brows=0.9, cardigan=True),
 }
@@ -142,6 +152,10 @@ def draw_char(name, pose="idle", expr="neutral", mouth=0, blink=False):
     for s in (-1, 1):
         p.rrect(s * hip * 0.55 - leg_w * 0.72 + s * 0.02, 0.0, s * hip * 0.55 + leg_w * 0.72 + s * 0.02, 0.09, 0.04,
                 rgb(b["shoes"]))
+    if b["style"] == "long":     # Shorts: long hair hangs behind the shoulders (torso and arms drawn over it)
+        hy_ = neck_y + hh / 2 + 0.02
+        p.ell(0, hy_ - hh * 0.05, hw * 0.6, hh * 0.56, rgb(b["hair"]))
+        p.rrect(-hw * 0.56, hy_ - hh * 0.98, hw * 0.56, hy_ - hh * 0.05, hw * 0.2, rgb(b["hair"]))
     # torso
     if b.get("dress"):
         p.poly([(-sh, torso_top), (sh, torso_top), (hip * 1.6, torso_bot - 0.08), (-hip * 1.6, torso_bot - 0.08)], top)
@@ -190,7 +204,7 @@ def draw_char(name, pose="idle", expr="neutral", mouth=0, blink=False):
         if pose == "shock":
             hy0_ = neck_y + hh / 2 + 0.02
             E, Hh = (s * (sh + hw * 0.45), torso_top + hh * 0.35), (s * hw * 0.5, hy0_ + hh * 0.3)
-        p.cap([S0, E, Hh], arm_w, sleeve if name != "mia" else skin)
+        p.cap([S0, E, Hh], arm_w, sleeve if name != "mia" and not b.get("bare_arms") else skin)
         p.ell(Hh[0], Hh[1], arm_w * 0.72, arm_w * 0.72, skin)
     if pose == "phone":
         hx, hy = ARMS["phone"]["R"][1]
@@ -251,7 +265,7 @@ def draw_head(p, b, x, y, hw, hh, expr, mouth, blink, pose):
         p.ell(x + s * hw * 0.5, y - hh * 0.02, hw * 0.09, hh * 0.1, skin)
     p.poly(head_pts(x, y, hw, hh), skin)
     # hair cap: head outline between two angles, pushed out a little, closed by a hairline
-    caps = {"buzz": (8, 172, 0.22, "flat"), "curly": None, "pigtails": (0, 180, 0.12, "part"), "bun": (0, 180, 0.18, "sweep"),
+    caps = {"buzz": (8, 172, 0.22, "flat"), "curly": None, "pigtails": (0, 180, 0.12, "part"), "long": (0, 180, 0.16, "sweep"), "bun": (0, 180, 0.18, "sweep"),
             "puff": (0, 180, 0.16, "sweep"), "cap": (12, 168, 0.26, "flat"), "bald": None, "short": (10, 170, 0.28, "flat")}
     cfg = caps[st]
     if cfg:
