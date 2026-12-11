@@ -1107,8 +1107,10 @@ def r_days(sh, t, u):
 
 @functools.lru_cache(maxsize=1)
 def lantern_xy():
-    a = np.asarray(plate("river_dusk").convert("L")).astype(np.float32)
-    a[: PH // 3] = 0
+    rgb = np.asarray(plate("river_dusk").convert("RGB")).astype(np.float32)
+    a = rgb.sum(2) * (rgb[..., 0] > rgb[..., 2] * 1.4)             # brightest warm spot = the lantern
+    a[: int(PH * 0.35)] = 0
+    a[int(PH * 0.8):] = 0
     i = int(np.argmax(a))
     return float(i % PW), float(i // PW)
 
