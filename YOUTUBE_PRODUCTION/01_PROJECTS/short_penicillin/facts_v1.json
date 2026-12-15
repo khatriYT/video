@@ -1,0 +1,25 @@
+{
+ "_rule": "Only these claims may be narrated or shown. The labs, the suitcase, the dish's look, the hospital room, the calendar and every character's look are illustration (not likenesses). Disputed details (the rose-thorn story, exact doses, the exact September date) are not used.",
+ "story": "Alexander Fleming, the mold on the dish, Florey and Chain, and the first penicillin patient (true story)",
+ "facts": {
+  "F1": {"claim": "In 1928 Alexander Fleming, a bacteriologist in London, was studying Staphylococcus (staph) bacteria; he went away on holiday and left cultures out.",
+         "src": ["https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/", "https://www.livescience.com/health/science-history-alexander-fleming-wakes-up-to-funny-mold-in-his-petri-dish-and-accidentally-discovers-the-first-antibiotic-sept-28-1928", "https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic"]},
+  "F2": {"claim": "When he came back, a mold had grown on one of the staph culture dishes.",
+         "src": ["https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/", "https://www.worldhistory.org/article/2490/discovery_of_penicillin/"]},
+  "F3": {"claim": "Around the mold the bacteria had been killed (a clear zone); the mold was producing something that killed them.",
+         "src": ["https://www.livescience.com/health/science-history-alexander-fleming-wakes-up-to-funny-mold-in-his-petri-dish-and-accidentally-discovers-the-first-antibiotic-sept-28-1928", "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/"]},
+  "F4": {"claim": "He named the substance penicillin.",
+         "src": ["https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/", "https://www.worldhistory.org/article/2490/discovery_of_penicillin/"]},
+  "F5": {"claim": "Interest was slow; Fleming had stopped working on it by about 1931, and it was picked up again roughly a decade later (1938-1940).",
+         "src": ["https://www.ebsco.com/research-starters/history/fleming-discovers-penicillin-molds", "https://pubmed.ncbi.nlm.nih.gov/15175995/"]},
+  "F6": {"claim": "Howard Florey and Ernst Chain at the University of Oxford developed penicillin into a usable medicine.",
+         "src": ["https://pubmed.ncbi.nlm.nih.gov/15175995/", "https://www.ox.ac.uk/news/science-blog/penicillin-oxford-story"]},
+  "F7": {"claim": "In February 1941 the Oxford team treated their first patient, police constable Albert Alexander; within about 24 hours he began to improve.",
+         "src": ["https://www.weforum.org/stories/health-and-healthcare-systems/penicillin-s-first-patient/", "https://www.phc.ox.ac.uk/blog/on-this-site-penicillin-a-historic-first", "https://asbmb.org/asbmb-today/science/041722/guns-not-roses"]},
+  "F8": {"claim": "Supply was too small; penicillin was recovered from his urine and reused, but it ran out and he died in March 1941.",
+         "src": ["https://www.weforum.org/stories/health-and-healthcare-systems/penicillin-s-first-patient/", "https://asbmb.org/asbmb-today/science/041722/guns-not-roses"]},
+  "F9": {"claim": "Fleming, Florey and Chain shared the 1945 Nobel Prize in Physiology or Medicine.",
+         "src": ["https://www.nobelprize.org/prizes/medicine/1945/summary/", "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/"]}
+ },
+ "not_used_unverified_or_disputed": ["rose-thorn scratch story", "exact dose", "exact date in September 1928", "'messy lab' reputation", "number of lives saved"]
+}

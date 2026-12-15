@@ -256,5 +256,36 @@
    "upload_text": "12_Exports/forgot_his_drink_SHORT_UPLOAD_TEXT_v1.md"
   },
   "how_to_resume": "cd tools/shorts; OUTV=<next> MIXV=2 JOBS=4 python3 popsicle_short.py render"
- }
+ },
+ "short_5": {
+  "status": "FINAL v1 delivered 2026-12-15 (short_2 style, open-loop hook + curiosity pop every 1-3 s)",
+  "title": "A Candy Bar Melted in His Pocket... and Now You Have a Microwave #shorts",
+  "folder": "01_PROJECTS/short_microwave",
+  "format": "1080x1920 30fps 62.4s, -14.9 LUFS, -2.6 dBTP, 13.3 MB",
+  "facts": "facts_v1.json F1-F6 ('around 1945'; 'candy bar' not chocolate)",
+  "code": "tools/shorts/microwave_short.py on tools/shorts/story_short.py (shared engine: tts|timeline|stills|render, qpop curiosity pops, punch zooms, drawn lab plates) + audio_story.py (generic mix, TP -3.0); CAST percy, mw_cowork",
+  "files": {
+   "voices": "10_Audio/lines_v1/M01..M14_v1.wav",
+   "mix": "10_Audio/mix/M_mix_v1.wav",
+   "export": "12_Exports/candy_bar_melted_SHORT_v1.mp4",
+   "upload_text": "12_Exports/candy_bar_melted_SHORT_UPLOAD_TEXT_v1.md"
+  },
+  "how_to_resume": "cd tools/shorts; OUTV=<next> MIXV=1 JOBS=4 python3 microwave_short.py render"
+ },
+ "short_6": {
+  "status": "FINAL v1 delivered 2026-12-15 (short_2 style, open-loop hook + curiosity pop every 1-3 s)",
+  "title": "He Went on Holiday and Came Back to a Mold That Changed Medicine #shorts",
+  "folder": "01_PROJECTS/short_penicillin",
+  "format": "1080x1920 30fps 64.7s, -15.0 LUFS, -2.8 dBTP, 12.2 MB",
+  "facts": "facts_v1.json F1-F9 (rose-thorn legend, doses, 'messy lab', lives-saved numbers not used)",
+  "code": "tools/shorts/penicillin_short.py on tools/shorts/story_short.py (shared engine: tts|timeline|stills|render, qpop curiosity pops, punch zooms, drawn lab plates) + audio_story.py (generic mix, TP -3.0); CAST fleming, florey, chain, albert",
+  "files": {
+   "voices": "10_Audio/lines_v1/N01..N14_v1.wav",
+   "mix": "10_Audio/mix/N_mix_v1.wav",
+   "export": "12_Exports/mold_nobody_asked_for_SHORT_v1.mp4",
+   "upload_text": "12_Exports/mold_nobody_asked_for_SHORT_UPLOAD_TEXT_v1.md"
+  },
+  "how_to_resume": "cd tools/shorts; OUTV=<next> MIXV=1 JOBS=4 python3 penicillin_short.py render"
+ },
+ "shorts_recipe": "New Short = copy microwave_short.py: LINES (open question in line 1, re-hook every 2-3 lines), shots with q/punch/titles every 1-3 s, INSERTS, beds, sfx, facts_v1.json. Owner wants open-loop hooks and curiosity every second (2026-12-15)."
 }

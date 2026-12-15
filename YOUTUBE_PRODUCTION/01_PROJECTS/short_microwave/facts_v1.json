@@ -1,0 +1,21 @@
+{
+ "_rule": "Only these claims may be narrated or shown. The lab, coats, colours, the candy bar's look, the kettle, the coworker and every character's look are illustration (not likenesses). Where sources differ we use the common ground and say 'around'.",
+ "story": "Percy Spencer and the microwave oven (true story)",
+ "facts": {
+  "F1": {"claim": "Percy Spencer never finished grammar school, was largely self-taught, and became an engineer at Raytheon working on radar (magnetrons) around World War II.",
+         "src": ["https://en.wikipedia.org/wiki/Percy_Spencer", "https://www.livescience.com/57405-who-invented-microwave-oven.html", "https://spectrum.ieee.org/a-brief-history-of-the-microwave-oven"]},
+  "F2": {"claim": "Around 1945, while standing near an active magnetron, he noticed a candy bar in his pocket had melted.",
+         "src": ["https://www.history.com/news/microwave-oven-invention", "https://www.aps.org/apsnews/2015/10/first-patent-for-microwave", "https://en.wikipedia.org/wiki/Percy_Spencer"],
+         "note": "Accounts say chocolate bar or candy bar (family says a peanut cluster bar; History.com mentions a PAYDAY), so we say 'candy bar'. 1945 vs 1946 differs, so 'around 1945'."},
+  "F3": {"claim": "Curious, he then held popcorn kernels near the magnetron and they popped.",
+         "src": ["https://en.wikipedia.org/wiki/Percy_Spencer", "https://spectrum.ieee.org/a-brief-history-of-the-microwave-oven"]},
+  "F4": {"claim": "He next tried an egg (in a kettle aimed at by the magnetron); it exploded in a coworker's face.",
+         "src": ["https://spectrum.ieee.org/a-brief-history-of-the-microwave-oven", "https://www.history.com/news/microwave-oven-invention"]},
+  "F5": {"claim": "Raytheon filed a patent for a microwave cooking process in 1945 (8 October 1945).",
+         "src": ["https://www.aps.org/apsnews/2015/10/first-patent-for-microwave", "https://www.history.com/this-day-in-history/October/8/microwave-oven-first-patent"]},
+  "F6": {"claim": "The first commercial microwave oven was the Radarange: more than five feet tall and about 750 pounds.",
+         "src": ["https://www.history.com/news/microwave-oven-invention", "https://spectrum.ieee.org/a-brief-history-of-the-microwave-oven"],
+         "note": "Height given as 'more than five feet' or '6-foot'; we say 'over 5 feet'."}
+ },
+ "not_used_unverified_or_disputed": ["orphan childhood", "exact candy brand", "price of the Radarange", "number of patents", "how many kitchens own one today"]
+}
