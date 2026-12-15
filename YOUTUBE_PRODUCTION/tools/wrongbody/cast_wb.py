@@ -62,6 +62,18 @@ CAST = {
     "juliane_old": dict(H=1.64, head=(0.26, 0.30), sh=0.38, hip=0.34, skin="#EDBE9C", top="#6E7E52", top2="#E8E2D6",
                         legs="#5A5244", shoes="#4A3A30", hair="#D9D3C6", style="long", brows=0.9, glasses="rect",
                         cardigan=True),
+    # "The Boy Who Forgot His Drink" Short (illustrations, not likenesses)
+    "frank": dict(H=1.42, head=(0.28, 0.30), sh=0.31, hip=0.27, skin="#F0C4A0", top="#3F6EA8", top2="#F4F1EA",
+                  legs="#6B5A48", shoes="#4A3426", hair="#8A5A2E", style="short", brows=1.0),
+    "frank_adult": dict(H=1.78, head=(0.27, 0.31), sh=0.44, hip=0.36, skin="#EDBE98", top="#E8E2D6", top2="#F4F1EA",
+                        legs="#4A4F5C", shoes="#3A2A22", hair="#6B4A2E", style="short", brows=1.1, apron=True,
+                        tie="#B23A3A", mustache=True),
+    "pop_boy": dict(H=1.20, head=(0.28, 0.29), sh=0.27, hip=0.24, skin="#F0C4A0", top="#D9822B", top2="#F4F1EA",
+                    legs="#4A4F5C", shoes="#4A3426", hair="#7A4A22", style="short", brows=0.9),
+    "pop_girl": dict(H=1.14, head=(0.28, 0.29), sh=0.26, hip=0.23, skin="#F0C4A0", top="#3E8E6E", top2="#F2C14E",
+                     legs="#3E8E6E", shoes="#8A3A3A", hair="#8A5A2E", style="pigtails", brows=0.9, dress=True),
+    "buyer": dict(H=1.80, head=(0.28, 0.31), sh=0.46, hip=0.38, skin="#E8B48E", top="#2F3A52", top2="#F4F1EA",
+                  legs="#2F3A52", shoes="#1E1E24", hair="#3A3A3A", style="short", brows=1.1, tie="#7A5A2E"),
     "ruth": dict(H=1.66, head=(0.26, 0.30), sh=0.38, hip=0.34, skin="#B87A55", top="#E2793A", top2="#F4F1EA",
                  legs="#3B3F4C", shoes="#6B4A33", hair="#1E1A1A", style="puff", brows=0.9, cardigan=True),
 }
@@ -125,6 +137,7 @@ ARMS = {   # (shoulder offset factor, elbow, hand) in units of (shoulder half-wi
     "point": dict(L=((-1.15, -0.17), (-1.25, -0.33)), R=((1.6, -0.06), (2.3, -0.02))),
     "wave": dict(L=((-1.15, -0.17), (-1.25, -0.33)), R=((1.7, -0.02), (1.75, 0.16))),
     "hold": dict(L=((-1.0, -0.15), (-0.35, -0.13)), R=((1.0, -0.15), (0.35, -0.13))),
+    "treat": dict(L=((-1.0, -0.15), (-0.35, -0.13)), R=((1.0, -0.15), (0.35, -0.13))),   # hands together, no prop (Shorts)
     "wipe": dict(L=((-1.15, -0.17), (-1.25, -0.33)), R=((0.9, -0.05), (0.25, 0.10))),
 }
 

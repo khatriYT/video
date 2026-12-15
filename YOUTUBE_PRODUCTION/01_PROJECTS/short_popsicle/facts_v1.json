@@ -1,0 +1,24 @@
+{
+ "_rule": "Only these claims may be narrated or shown. Sets, clothes, colours, cup, porch, the stand, the 1925 meeting staging and all characters' looks are illustration (not likenesses). Where sources differ we use the common ground and hedge the origin story ('as the story goes').",
+ "story": "Frank Epperson and the ice pop later sold as the Popsicle (true story; origin anecdote as widely reported)",
+ "facts": {
+  "F1": {"claim": "In 1905, 11-year-old Frank Epperson in the San Francisco Bay Area mixed a soda-powder drink, stirred it with a stick and, as the story goes, left it outside overnight.",
+         "src": ["https://www.npr.org/sections/thesalt/2015/07/22/425294957/how-an-11-year-old-boy-invented-the-popsicle", "https://kqed.org/bayareabites/98186/how-a-bay-area-11-year-old-invented-the-popsicle", "https://www.history.com/news/frozen-history-the-story-of-the-popsicle"],
+         "note": "Most accounts say 11 (one CBS version says 10); Oakland vs San Francisco differ, so we say 'San Francisco Bay Area'."},
+  "F2": {"claim": "By morning it had frozen with the stick in it, and he pulled it out using the stick as a handle.",
+         "src": ["https://www.npr.org/sections/thesalt/2015/07/22/425294957/how-an-11-year-old-boy-invented-the-popsicle", "https://www.cbsnews.com/news/the-cool-story-behind-popsicles"]},
+  "F3": {"claim": "He called it the Epsicle, a blend of his name and 'icicle'.",
+         "src": ["https://en.wikipedia.org/wiki/Popsicle_(brand)", "https://lemelson.mit.edu/resources/frank-epperson"],
+         "note": "Spelled Epsicle or Eppsicle; we show 'EPSICLE'."},
+  "F4": {"claim": "In 1923 he began selling them at Neptune Beach, an amusement park in Alameda, California.",
+         "src": ["https://en.wikipedia.org/wiki/Popsicle_(brand)", "https://kqed.org/bayareabites/98186/how-a-bay-area-11-year-old-invented-the-popsicle"]},
+  "F5": {"claim": "He patented the frozen treat in the 1920s.",
+         "src": ["https://www.npr.org/sections/thesalt/2015/07/22/425294957/how-an-11-year-old-boy-invented-the-popsicle", "https://en.wikipedia.org/wiki/Ice_pop"],
+         "note": "Sources give 1923 (filed/granted) or 1924, so no year is shown or said."},
+  "F6": {"claim": "His children called it 'Pop's 'sicle', which became the name Popsicle (widely told; Wikipedia: supposedly at his children's insistence).",
+         "src": ["https://en.wikipedia.org/wiki/Popsicle_(brand)", "https://www.cbsnews.com/news/the-cool-story-behind-popsicles"]},
+  "F7": {"claim": "In 1925 he sold the rights to the Joe Lowe Company.",
+         "src": ["https://lemelson.mit.edu/resources/frank-epperson", "https://en.wikipedia.org/wiki/Popsicle_(brand)"]}
+ },
+ "not_used_unverified_or_disputed": ["record cold night", "exact patent year or number", "why he sold the rights / being broke", "sales figures", "the flavour of the drink", "his later life"]
+}

@@ -239,6 +239,22 @@
    "mix": "10_Audio/mix/jk_mix_v3.wav"
   },
   "how_to_resume": "cd tools/shorts; ./plates_jk.sh (skips existing); SCRATCH=<dir> python3 koepcke_short.py stills; OUTV=<next> JOBS=4 python3 koepcke_short.py render",
-  "fixes": "v2: removed on-screen numbers the sources do not give (per-day counter now a 11-DAY TREK bar; altimeter now a draining gauge with only the sourced 10K top mark); v3: audio ceiling -3 dBTP before AAC encode (AAC overshoot gave -0.2 dBTP in v1/v2). Superseded and not committed: v1 and v2 exports (kept on disk, untouched)."
+  "fixes": "v2: removed on-screen numbers the sources do not give (per-day counter now a 11-DAY TREK bar; altimeter now a draining gauge with only the sourced 10K top mark); v3: audio ceiling -3 dBTP before AAC encode (AAC overshoot gave -0.2 dBTP in v1/v2). Superseded and not committed: v1 and v2 exports (kept on disk, untouched).",
+  "owner_feedback": "2026-12-15: owner did not like the high-graphics Blender style; prefers short_2 style. Make future Shorts like short_2/short_4."
+ },
+ "short_4": {
+  "status": "FINAL v2 delivered 2026-12-15 (true story with a twist, same format as short_2 at the owner's request: 'your previous video is good not this so create more like previous one')",
+  "title": "An 11-Year-Old Forgot His Drink Outside... and Invented the Popsicle #shorts",
+  "folder": "01_PROJECTS/short_popsicle",
+  "format": "1080x1920 30fps 54.8s, -15.0 LUFS, -2.4 dBTP, 11.9 MB",
+  "facts": "facts_v1.json (F1-F7 with sources; origin told 'as the story goes'; patent year omitted because sources say 1923 or 1924)",
+  "code": "tools/shorts/popsicle_short.py (tts|timeline|stills|render; reuses homework_short helpers) + audio_pop.py (POP_LIM, POP_LIN env); new CAST keys frank, frank_adult, pop_boy, pop_girl, buyer; new ARMS pose 'treat'",
+  "files": {
+   "voices": "10_Audio/lines_v1/P01..P14_v1.wav (am_michael 1.06)",
+   "mix": "10_Audio/mix/pop_mix_v2.wav (POP_LIM=0.4; v1 -15.4 LUFS, v3 dynamic mode same as v2)",
+   "export": "12_Exports/forgot_his_drink_SHORT_v2.mp4 (v1 kept: moon overlapped hook title)",
+   "upload_text": "12_Exports/forgot_his_drink_SHORT_UPLOAD_TEXT_v1.md"
+  },
+  "how_to_resume": "cd tools/shorts; OUTV=<next> MIXV=2 JOBS=4 python3 popsicle_short.py render"
  }
 }
