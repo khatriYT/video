@@ -1,6 +1,6 @@
 {
  "_read_me_first": "Compact project state. Read this file instead of re-reading code/docs. Update it after each step.",
- "updated": "2026-12-11",
+ "updated": "2026-12-15",
  "repo": {
   "name": "khatriYT/video",
   "branch": "ccr-82bff6bd-fiyrgo",
@@ -223,7 +223,7 @@
   "how_to_resume": "cd tools/shorts; OUTV=<next> JOBS=4 python3 homework_short.py render"
  },
  "short_3": {
-  "status": "IN PROGRESS 2026-12-11: plates rendering, compositor + audio written, stills reviewed (fall, cabin, strike, breakup, landing, days, protect)",
+  "status": "FINAL 2026-12-15: export 12_Exports/she_fell_from_the_sky_SHORT_v3.mp4 ready to upload (1080x1920, 30 fps, 38.30 s, H.264 + AAC mono 48 kHz, about 142 MB). Integrated -14.7 LUFS (target -14), LRA 1.6, true peak -2.5 dBTP (limit -1.5).",
   "request": "generate 1 more 40 seconds but use more high graphics and visuals, designs",
   "title": "She Fell 10,000 Feet... and Survived #shorts",
   "story": "Juliane Koepcke, LANSA 508, 24 Dec 1971 (true story; facts_v1.json F1-F7 with sources; disputed details listed as not used)",
@@ -234,8 +234,11 @@
    "voices": "10_Audio/lines_v1/J01..J11_v1.wav (am_michael 1.06)",
    "plates": "renders/plates/*.png + *.json marks (gitignored; rebuild with tools/shorts/plates_jk.sh, ~25 min)",
    "bible": "VISUAL_BIBLE_v1.md",
-   "upload_text": "12_Exports/she_fell_from_the_sky_SHORT_UPLOAD_TEXT_v1.md"
+   "upload_text": "12_Exports/she_fell_from_the_sky_SHORT_UPLOAD_TEXT_v2.md",
+   "export": "12_Exports/she_fell_from_the_sky_SHORT_v3.mp4",
+   "mix": "10_Audio/mix/jk_mix_v3.wav"
   },
-  "how_to_resume": "cd tools/shorts; ./plates_jk.sh (skips existing); SCRATCH=<dir> python3 koepcke_short.py stills; OUTV=<next> JOBS=4 python3 koepcke_short.py render"
+  "how_to_resume": "cd tools/shorts; ./plates_jk.sh (skips existing); SCRATCH=<dir> python3 koepcke_short.py stills; OUTV=<next> JOBS=4 python3 koepcke_short.py render",
+  "fixes": "v2: removed on-screen numbers the sources do not give (per-day counter now a 11-DAY TREK bar; altimeter now a draining gauge with only the sourced 10K top mark); v3: audio ceiling -3 dBTP before AAC encode (AAC overshoot gave -0.2 dBTP in v1/v2). Superseded and not committed: v1 and v2 exports (kept on disk, untouched)."
  }
 }

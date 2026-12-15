@@ -602,32 +602,20 @@ def pill(img, txt, cx, cy, t, t0, size=46, col=(255, 255, 255)):
 
 
 def altimeter(img, alt):
+    """Altitude as a draining gauge. The only figure on it is the sourced top value (about 10,000 ft), never an intermediate reading."""
     d = ImageDraw.Draw(img, "RGBA")
     x0, y0, x1, y1 = 938, 600, 1052, 1240
     glass(img, (x0, y0, x1, y1), r=20, alpha=120, blur=8)
-    cy, pxf = (y0 + y1) / 2, 0.26
-    f = font("Inter-Bold.otf", 24)
-    base = int(alt // 100) * 100
-    for k in range(-14, 15):
-        a = base + k * 100
-        y = cy - (a - alt) * pxf
-        if a < 0 or y < y0 + 14 or y > y1 - 14:
-            continue
-        big = a % 500 == 0
-        d.line([(x1 - (38 if big else 22), y), (x1 - 8, y)], fill=(255, 255, 255, 200 if big else 120), width=3 if big else 2)
-        if a % 1000 == 0:
-            d.text((x1 - 46, y), f"{a // 1000}k", font=f, fill=(255, 255, 255, 200), anchor="rm")
-    d.rounded_rectangle([x0 - 150, cy - 40, x1 - 4, cy + 40], radius=14, fill=(10, 12, 18, 220), outline=YEL + (255,), width=3)
-    s = f"{int(alt):,}"
-    fb = font("Inter-Black.otf", 44)
-    x, prev = x1 - 60, None
-    for ch in reversed(s):                                   # fixed slots: digits do not jitter
-        wch = 27 if ch.isdigit() else 12
-        if prev is not None:
-            x -= (wch + prev) / 2
-        d.text((x, cy + 2), ch, font=fb, fill=(255, 255, 255, 255), anchor="mm")
-        prev = wch
-    d.text((x1 - 26, cy + 4), "FT", font=font("Inter-Bold.otf", 22), fill=YEL + (255,), anchor="mm")
+    cx, ta, tb = (x0 + x1) / 2, y0 + 56, y1 - 56
+    f = max(0.0, min(1.0, alt / 10000.0))
+    d.rounded_rectangle([cx - 9, ta, cx + 9, tb], radius=9, fill=(255, 255, 255, 46))
+    yt = tb - f * (tb - ta)
+    d.rounded_rectangle([cx - 9, yt, cx + 9, tb], radius=9, fill=YEL + (255,))
+    d.ellipse([cx - 13, yt - 13, cx + 13, yt + 13], fill=(255, 255, 255, 255), outline=(0, 0, 0, 255), width=3)
+    for k in range(5):                                          # quarter marks, unlabelled
+        y = tb - k / 4 * (tb - ta)
+        d.line([(cx + 16, y), (cx + 26, y)], fill=(255, 255, 255, 150), width=2)
+    d.text((cx - 16, ta - 4), "10K", font=font("Inter-Bold.otf", 20), fill=(255, 255, 255, 230), anchor="rm")
     d.text(((x0 + x1) / 2, y0 - 26), "ALTITUDE", font=font("Inter-Black.otf", 24), fill=(255, 255, 255, 210), anchor="mm")
 
 
@@ -723,17 +711,21 @@ def shield(img, cx, cy, s, t, t0):
 
 
 def day_counter(img, t, v, big=False, t_big=0.0):
+    """Progress through the 11-day trek (F5). Shows the sourced total only, never a per-day number."""
     d = ImageDraw.Draw(img, "RGBA")
     n = max(1, min(11, int(v)))
     if not big:
-        glass(img, (60, 196, 400, 316), r=60, alpha=160)
-        d.text((112, 256), "DAY", font=font("Inter-Black.otf", 52), fill=(255, 255, 255, 255), anchor="lm")
-        d.text((330, 256), str(n), font=font("Inter-Black.otf", 74), fill=YEL + (255,), anchor="mm")
+        glass(img, (60, 196, 470, 334), r=48, alpha=160)
+        d.text((96, 232), "11-DAY TREK", font=font("Inter-Black.otf", 46), fill=(255, 255, 255, 255), anchor="lm")
+        on = round(max(0.0, min(1.0, (v - 1) / 10)) * 11)
+        for k in range(11):
+            x = 96 + k * 33
+            d.rounded_rectangle([x, 276, x + 25, 296], radius=6, fill=(YEL + (255,)) if k < on else (255, 255, 255, 60))
         return
     k = eout((t - t_big) / 0.3)
-    text_pop(img, "DAY", 540, 600, 120, t, t_big - 0.3)
-    s = 1 + 0.25 * (1 - k)
-    d.text((540, 820), str(n), font=font("Inter-Black.otf", int(330 * s)), fill=YEL + (255,), anchor="mm", stroke_width=16,
+    text_pop(img, "DAYS", 540, 1000, 120, t, t_big - 0.3)
+    sc = 1 + 0.25 * (1 - k)
+    d.text((540, 820), str(n), font=font("Inter-Black.otf", int(330 * sc)), fill=YEL + (255,), anchor="mm", stroke_width=16,
            stroke_fill=(0, 0, 0, 255))
 
 
