@@ -1,0 +1,23 @@
+{
+ "_rule": "Only these claims may be narrated or shown. Rooms, the computer, the medal design, cash, the scale and every character's look are illustration (not likenesses).",
+ "story": "Grigori Perelman, the Poincaré conjecture and the prizes he declined (true story)",
+ "facts": {
+  "F1": {"claim": "The Poincaré conjecture is a problem about shapes (topology) posed by French mathematician Henri Poincaré in 1904; it stayed unproved for nearly a century.",
+         "src": ["https://news.cornell.edu/node/276839", "https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture"]},
+  "F2": {"claim": "In 2000 the Clay Mathematics Institute named it one of seven Millennium Prize Problems, each with a $1 million prize.",
+         "src": ["https://www.claymath.org/millennium-problems/", "https://www.sciencenews.org/?p=26869"]},
+  "F3": {"claim": "Grigori Perelman, a Russian mathematician, posted his proof online (arXiv) starting in November 2002, freely available.",
+         "src": ["https://news.cornell.edu/node/276839", "https://en.wikipedia.org/wiki/Grigori_Perelman"]},
+  "F4": {"claim": "Experts spent years checking the proof, and it was accepted.",
+         "src": ["https://arxiv.org/abs/math/0605667", "https://www.nature.com/news/2006/060821/full/news060821-5.html"]},
+  "F5": {"claim": "In 2006 he was awarded the Fields Medal (often called the Nobel Prize of mathematics) and declined it - the first person to do so.",
+         "src": ["https://www.nature.com/news/2006/060821/full/news060821-5.html", "https://cordis.europa.eu/article/id/26212-russian-genius-solves-million-dollar-problem-but-declines-fields-medal", "https://en.wikipedia.org/wiki/Grigori_Perelman"]},
+  "F6": {"claim": "In 2010 he was awarded the first Clay Millennium Prize ($1 million) and declined it.",
+         "src": ["https://physicstoday.aip.org/news/mathematician-turns-down-1-million-prize-for-proving-the-poincare-conjecture", "https://www.nbcnews.com/id/wbna38039068"]},
+  "F7": {"claim": "He told the Interfax news agency the decision was unjust and that Richard Hamilton's contribution was no less (no greater, in the AP translation) than his own.",
+         "src": ["https://www.nbcnews.com/id/wbna38039068", "https://www.themoscowtimes.com/archive/perelman-rejects-1m-prize"]},
+  "F8": {"claim": "He had quit his job at the Steklov Institute (December 2005) and is famously reclusive.",
+         "src": ["https://en.wikipedia.org/wiki/Grigori_Perelman", "https://news.cornell.edu/node/276839"]}
+ },
+ "not_used_unverified_or_disputed": ["'money or fame' / 'animal in a zoo' quotes", "where or how he lives now", "his finances", "whether any other Millennium Problem has been solved since"]
+}

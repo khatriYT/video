@@ -40,7 +40,8 @@ def build(cfg, v):
     N = int((total + 1.0) * SR)
     voice, music, sfx = np.zeros(N), np.zeros(N), np.zeros(N)
     for ln in L:
-        A.add(voice, voice_line(ln["i"], ln["trim"]), ln["t0"])
+        if ln["i"] not in getattr(cfg, "SKIP", ()):
+            A.add(voice, voice_line(ln["i"], ln["trim"]), ln["t0"])
     for cue, a, b, gain, fi, fo in cfg.beds(L, total):
         gen = getattr(A, f"cue_{cue}")
         m = A.norm(gen(b - a + 0.1)[:int((b - a) * SR)], 1.0)

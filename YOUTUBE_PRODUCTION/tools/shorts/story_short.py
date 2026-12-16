@@ -60,6 +60,8 @@ def timeline():
             a = a.mean(1)
         nz = np.nonzero(np.abs(a) > 0.01)[0]
         d = (nz[-1] - nz[0]) / sr if len(nz) else len(a) / sr
+        if i in getattr(CFG, "SKIP", ()):        # line cut from the edit (its voice file keeps its number)
+            d, pause = 0.0, 0.0
         out.append(dict(i=i, cap=cap or say, t0=t, t1=t + d, end=t + d + pause, trim=(nz[0] if len(nz) else 0) / sr))
         t = t + d + pause
     return out, t
@@ -117,6 +119,12 @@ def qpop(img, txt, t, ts, y=760, size=230, col=(255, 214, 64)):
     img.paste(lay, (0, int(y - 260)), lay)
 
 
+def sparkle(d, x, y, r, fill=(255, 240, 160, 230)):
+    """Four-point star (the Inter font has no star glyph)."""
+    d.polygon([(x, y - r), (x + r * 0.28, y - r * 0.28), (x + r, y), (x + r * 0.28, y + r * 0.28), (x, y + r),
+               (x - r * 0.28, y + r * 0.28), (x - r, y), (x - r * 0.28, y - r * 0.28)], fill=fill)
+
+
 def arrow_label(d, txt, x, y, tx, ty, a=255, size=56):
     """Label with an arrow pointing at (tx, ty)."""
     f = font("Inter-Black.otf", size)
@@ -127,20 +135,42 @@ def arrow_label(d, txt, x, y, tx, ty, a=255, size=56):
     d.text((x, y), txt, font=f, fill=(255, 214, 64, a), anchor="mm", stroke_width=8, stroke_fill=(0, 0, 0, a))
 
 
+def calendar(t, u, y_a, y_b, label=None):
+    """Calendar page flipping from year y_a to y_b over the shot (u 0..1)."""
+    img = grad((214, 206, 192), (176, 166, 150))
+    d = ImageDraw.Draw(img, "RGBA")
+    n = y_b - y_a
+    yr = min(y_b, y_a + int(ease(u * 1.15) * (n + 0.999)))
+    flip = (u * 14) % 1
+    x0, x1, y0, y1 = 220, 860, 520, 1300
+    d.rectangle([x0 + 16, y0 + 16, x1 + 16, y1 + 16], fill=(0, 0, 0, 60))
+    d.rectangle([x0, y0, x1, y1], fill=(250, 248, 240, 255), outline=(120, 110, 100, 255), width=6)
+    d.rectangle([x0, y0, x1, y0 + 160], fill=(200, 52, 48, 255))
+    d.text(((x0 + x1) / 2, y0 + 80), str(yr), font=font("Inter-Black.otf", 120), fill=(255, 255, 255, 255), anchor="mm")
+    for r in range(5):
+        for c in range(7):
+            d.rectangle([x0 + 30 + c * 84, y0 + 200 + r * 96, x0 + 100 + c * 84, y0 + 270 + r * 96], outline=(200, 194, 184, 255), width=3)
+    if yr < y_b and flip < 0.5:
+        k = flip / 0.5
+        d.polygon([(x0, y0), (x1, y0), (x1 - 200 * k, y1 - 700 * k), (x0 + 60 * k, y1 - 760 * k)], fill=(246, 244, 236, int(255 * (1 - k))))
+    return img
+
+
 # ------------------------------------------------------------------ drawn plates (flat 2D sets)
 @functools.lru_cache(None)
 def lab_plate(style="bio"):
     """Flat 2D lab: back wall, window, shelves, bench. style bio (glassware, warm) | radar (equipment racks, cool) |
     oxford (glassware, green-grey)."""
     pal = {"bio": ((232, 222, 200), (206, 192, 166)), "radar": ((178, 192, 204), (140, 156, 170)),
-           "oxford": ((206, 216, 200), (170, 184, 166))}[style]
+           "oxford": ((206, 216, 200), (170, 184, 166)), "office": ((238, 226, 206), (214, 198, 172)),
+           "study": ((196, 194, 186), (156, 152, 144))}[style]
     img = grad(*pal)
     d = ImageDraw.Draw(img, "RGBA")
     d.rectangle([60, 260, 400, 860], fill=(250, 248, 236, 255), outline=(120, 100, 80, 255), width=14)       # window
     d.line([(230, 260), (230, 860)], fill=(120, 100, 80, 255), width=10)
     d.line([(60, 560), (400, 560)], fill=(120, 100, 80, 255), width=10)
     d.polygon([(60, 860), (400, 860), (700, 1500), (260, 1500)], fill=(255, 255, 230, 40))
-    rng = np.random.RandomState({"bio": 1, "radar": 2, "oxford": 3}[style])
+    rng = np.random.RandomState({"bio": 1, "radar": 2, "oxford": 3, "office": 4, "study": 5}[style])
     for sy in (520, 860):
         d.rectangle([470, sy, 1040, sy + 22], fill=(110, 82, 58, 255))
         x = 490
@@ -154,7 +184,7 @@ def lab_plate(style="bio"):
                     d.ellipse([cx - 12, sy - 80, cx + 12, sy - 56], fill=(220, 220, 220, 255))
                 x += w + 14
             else:
-                kind = rng.randint(3)
+                kind = 2 if style in ("office", "study") else rng.randint(3)
                 col = [(120, 180, 210), (230, 150, 90), (150, 200, 120), (200, 120, 160)][rng.randint(4)]
                 if kind == 0:   # conical flask
                     d.polygon([(x + 25, sy - 150), (x + 45, sy - 150), (x + 75, sy), (x - 5, sy)], fill=(240, 248, 255, 150),
@@ -194,7 +224,7 @@ def captions(img, t):
     L, _ = timeline()
     d = ImageDraw.Draw(img, "RGBA")
     for ln in L:
-        if not (ln["t0"] <= t < ln["t1"] + 0.25):
+        if ln["t1"] <= ln["t0"] or not (ln["t0"] <= t < ln["t1"] + 0.25):
             continue
         words = ln["cap"].split()
         starts = [word_t(ln["i"], k) for k in range(len(words))]

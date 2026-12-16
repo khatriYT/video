@@ -1,6 +1,6 @@
 {
  "_read_me_first": "Compact project state. Read this file instead of re-reading code/docs. Update it after each step.",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "repo": {
   "name": "khatriYT/video",
   "branch": "ccr-82bff6bd-fiyrgo",
@@ -287,5 +287,38 @@
   },
   "how_to_resume": "cd tools/shorts; OUTV=<next> MIXV=1 JOBS=4 python3 penicillin_short.py render"
  },
- "shorts_recipe": "New Short = copy microwave_short.py: LINES (open question in line 1, re-hook every 2-3 lines), shots with q/punch/titles every 1-3 s, INSERTS, beds, sfx, facts_v1.json. Owner wants open-loop hooks and curiosity every second (2026-12-15)."
+ "shorts_recipe": "New Short = copy microwave_short.py: LINES (open question in line 1, re-hook every 2-3 lines), shots with q/punch/titles every 1-3 s, INSERTS, beds, sfx, facts_v1.json. Owner wants open-loop hooks and curiosity every second (2026-12-15). Owner (2026-12-16): the math-problem Short got the most views, so make more math true stories.",
+ "short_7": {
+  "status": "FINAL v1 delivered 2026-12-16 (math true story, made because short_2 math video got the most views)",
+  "title": "10,000 People Said She Was Wrong About This Puzzle. She Wasn't. #shorts",
+  "folder": "01_PROJECTS/short_montyhall",
+  "format": "1080x1920 30fps 66.5s, -14.8 LUFS, -2.7 dBTP, 17.3 MB",
+  "facts": "facts_v1.json F1-F5 (letter counts are estimates: 'about', 'around')",
+  "code": "tools/shorts/montyhall_short.py on story_short.py + audio_story.py (SKIP=(i,) cuts a line but keeps voice-file numbering; E.sparkle replaces the missing star glyph); CAST marilyn, host, erdos",
+  "files": {
+   "voices": "10_Audio/lines_v1/V01..V14_v1.wav",
+   "mix": "10_Audio/mix/V_mix_v1.wav",
+   "export": "12_Exports/she_was_right_SHORT_v1.mp4",
+   "upload_text": "12_Exports/she_was_right_SHORT_UPLOAD_TEXT_v1.md"
+  },
+  "how_to_resume": "cd tools/shorts; OUTV=<next> MIXV=1 JOBS=4 python3 montyhall_short.py render"
+ },
+ "short_8": {
+  "status": "FINAL v1 delivered 2026-12-16 (math true story)",
+  "title": "He Solved a 100-Year-Old Math Problem... Then Said No to $1,000,000 #shorts",
+  "folder": "01_PROJECTS/short_perelman",
+  "format": "1080x1920 30fps 68.5s, -15.0 LUFS, -2.7 dBTP, 9.7 MB",
+  "facts": "facts_v1.json F1-F8 (F8 'quit his job' narrated line cut for length: SKIP=(11,))",
+  "code": "tools/shorts/perelman_short.py on story_short.py + audio_story.py (SKIP=(i,) cuts a line but keeps voice-file numbering; E.sparkle replaces the missing star glyph); CAST perelman, poincare",
+  "files": {
+   "voices": "10_Audio/lines_v1/G01..G13_v1.wav (G12 unused)",
+   "mix": "10_Audio/mix/G_mix_v1.wav",
+   "export": "12_Exports/said_no_to_a_million_SHORT_v1.mp4",
+   "upload_text": "12_Exports/said_no_to_a_million_SHORT_UPLOAD_TEXT_v1.md"
+  },
+  "how_to_resume": "cd tools/shorts; OUTV=<next> MIXV=1 JOBS=4 python3 perelman_short.py render"
+ },
+ "known_issues": [
+  "short_4 popsicle v2: frost sparkle '✦' glyph is missing from Inter and renders as thin bars in the pull shot (minor); fix = E.sparkle in a v3"
+ ]
 }

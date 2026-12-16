@@ -87,6 +87,18 @@ CAST = {
                   legs="#3B3F4C", shoes="#2A2A30", hair="#1E1A1A", style="curly", brows=1.1, cardigan=True, mustache=True),
     "albert": dict(H=1.78, head=(0.27, 0.31), sh=0.45, hip=0.37, skin="#EDBE98", top="#1F2A44", top2="#1F2A44",
                    legs="#1F2A44", shoes="#141418", hair="#4A3528", style="short", brows=1.1, badge=True, tie="#141418"),
+    # "She Was Right" (Monty Hall) + "He Said No to a Million" (Perelman) Shorts (illustrations, not likenesses)
+    "marilyn": dict(H=1.68, head=(0.26, 0.30), sh=0.38, hip=0.34, skin="#EDBE9C", top="#7A3E8E", top2="#F4F1EA",
+                    legs="#3B3F4C", shoes="#3A2A30", hair="#8A5A3A", style="long", brows=0.9, cardigan=True),
+    "host": dict(H=1.80, head=(0.27, 0.31), sh=0.46, hip=0.37, skin="#E8B48E", top="#8E2A3A", top2="#F4F1EA",
+                 legs="#2F3A52", shoes="#1E1E24", hair="#3A2E26", style="short", brows=1.1, tie="#E8B84A", cardigan=True),
+    "erdos": dict(H=1.72, head=(0.28, 0.31), sh=0.42, hip=0.36, skin="#E6B28E", top="#5E636E", top2="#F4F1EA",
+                  legs="#4A4E58", shoes="#2A2A30", hair="#B9B9C2", style="bald", brows=1.0, glasses="rect", tie="#4A4E58"),
+    "perelman": dict(H=1.76, head=(0.28, 0.31), sh=0.43, hip=0.36, skin="#EDBE98", top="#5A5244", top2="#5A5244",
+                     legs="#3B3F4C", shoes="#2A2A30", hair="#2B211C", style="long", brows=1.2, beard="#2B211C"),
+    "poincare": dict(H=1.74, head=(0.28, 0.31), sh=0.44, hip=0.37, skin="#E8B48E", top="#2F2F36", top2="#F4F1EA",
+                     legs="#2F2F36", shoes="#1E1E24", hair="#7A7068", style="short", brows=1.1, beard="#7A7068",
+                     glasses="round", tie="#1E1E24", cardigan=True),
     "ruth": dict(H=1.66, head=(0.26, 0.30), sh=0.38, hip=0.34, skin="#B87A55", top="#E2793A", top2="#F4F1EA",
                  legs="#3B3F4C", shoes="#6B4A33", hair="#1E1A1A", style="puff", brows=0.9, cardigan=True),
 }
